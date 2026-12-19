@@ -1,0 +1,1512 @@
+[
+ {
+  "chapters": [
+   1,
+   4
+  ],
+  "term": "coverage",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "20",
+    "text": "Accurate traceability supports coverage evaluation, so it is very useful if measurable coverage criteria are defined in the test basis."
+   },
+   {
+    "page": "40",
+    "text": "Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "debugging",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "16",
+    "text": "When dynamic testing (see chapter 4) triggers a failure, debugging is concerned with finding causes of this failure (defects), analyzing these causes, and eliminating them."
+   },
+   {
+    "page": "16",
+    "text": "When static testing identifies a defect, debugging is concerned with removing it."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "defect",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "17",
+    "text": "Human beings make errors (mistakes), which produce defects (faults, bugs), which in turn may result in failures."
+   },
+   {
+    "page": "17",
+    "text": "Defects can be found in documentation, such as a requirements specification or a test script, in source code, or in a supporting work product such as a build file."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "error",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "17",
+    "text": "Human beings make errors (mistakes), which produce defects (faults, bugs), which in turn may result in failures."
+   },
+   {
+    "page": "17",
+    "text": "Humans make errors for various reasons, such as time pressure, complexity of work products, processes, infrastructure or interactions, or simply because they are tired or lack adequate training."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "failure",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "17",
+    "text": "If a defect in code is executed, the system may fail to do what it should do, or do something it shouldn’t, causing a failure."
+   },
+   {
+    "page": "17",
+    "text": "Errors and defects are not the only cause of failures."
+   },
+   {
+    "page": "17",
+    "text": "Failures can also be caused by environmental conditions, such as when radiation or electromagnetic fields cause defects in firmware."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "quality",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "Software testing assesses software quality and helps reducing the risk of software failure in operation."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "quality assurance",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "17",
+    "text": "QA is a process-oriented, preventive approach that focuses on the implementation and improvement of processes."
+   },
+   {
+    "page": "17",
+    "text": "QA applies to both the development and testing processes, and is the responsibility of everyone on a project."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "root cause",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "17",
+    "text": "A root cause is a fundamental reason for the occurrence of a problem (e.g., a situation that leads to an error)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test analysis",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test analysis includes analyzing the test basis to identify testable features."
+   },
+   {
+    "page": "19",
+    "text": "Test analysis answers the question “what to test?” in terms of measurable coverage criteria."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test basis",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test analysis includes analyzing the test basis to identify testable features."
+   },
+   {
+    "page": "19",
+    "text": "The test basis and the test object are also evaluated to identify defects they may contain and to assess their testability."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test case",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test design includes elaborating the test conditions into test cases and other testware (e.g., test charters)."
+   },
+   {
+    "page": "39",
+    "text": "Test techniques help to develop a relatively small, but sufficient, set of test cases in a systematic way."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test completion",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test completion usually occurs at project milestones (e.g., release, end of iteration, test level completion)."
+   },
+   {
+    "page": "19",
+    "text": "A test completion report is created and communicated to the stakeholders."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test condition",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Associated test conditions are defined and prioritized, taking the related risks and risk levels into account (see section 5.2)."
+   },
+   {
+    "page": "45",
+    "text": "From this perspective, acceptance criteria may be viewed as the test conditions that should be exercised by the tests."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1,
+   5
+  ],
+  "term": "test control",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test control involves taking the actions necessary to meet the test objectives."
+   },
+   {
+    "page": "53",
+    "text": "Test control uses the information from test monitoring to provide, in a form of the control directives, guidance and the necessary corrective actions to achieve the most effective and efficient testing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test data",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test design also includes defining the test data requirements, designing the test environment and identifying the necessary infrastructure and tools."
+   },
+   {
+    "page": "19",
+    "text": "Test implementation includes creating or acquiring the testware necessary for test execution (e.g., test data)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test design",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test design includes elaborating the test conditions into test cases and other testware (e.g., test charters)."
+   },
+   {
+    "page": "19",
+    "text": "Test design answers the question “how to test?”."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test execution",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test execution includes running the tests in accordance with the test execution schedule (test runs)."
+   },
+   {
+    "page": "19",
+    "text": "Actual test results are compared with the expected results."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test implementation",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test implementation includes creating or acquiring the testware necessary for test execution (e.g., test data)."
+   },
+   {
+    "page": "19",
+    "text": "Test cases can be organized into test procedures, which are often assembled into test suites."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1,
+   5
+  ],
+  "term": "test monitoring",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test monitoring involves the ongoing checking of all test activities and the comparison of actual progress against the plan."
+   },
+   {
+    "page": "53",
+    "text": "Test monitoring is concerned with gathering information about testing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1,
+   2
+  ],
+  "term": "test object",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "Software testing is a set of activities to discover defects and evaluate the quality of software work products."
+   },
+   {
+    "page": "15",
+    "text": "These work products, when being tested, are known as test objects."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test objective",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "The typical test objectives are: • Evaluating work products such as requirements, user stories, designs, and code • Causing failures and finding defects • Ensuring required coverage of a test object • Reducing the risk level of inadequate software quality • Verifying whether specified requirements have been fulfilled • Verifying that a test object complies with contractual, legal, and regulatory requirements • Providing information to stakeholders to allow them to make informed decisions • Building confidence in the quality of the test object • Validating whether the test object is complete and works as expected by the stakeholders"
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1,
+   5
+  ],
+  "term": "test planning",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "18",
+    "text": "Test planning consists of defining the test objectives and then selecting an approach that best achieves the objectives within the constraints imposed by the overall context."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test procedure",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Test cases can be organized into test procedures, which are often assembled into test suites."
+   },
+   {
+    "page": "19",
+    "text": "Test procedures are prioritized and arranged within a test execution schedule for efficient test execution (see section 5.1.5)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test process",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "18",
+    "text": "Testing is context dependent, but, at a high level, there are common sets of test activities without which testing is less likely to achieve test objectives."
+   },
+   {
+    "page": "18",
+    "text": "These sets of test activities form a test process."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "test result",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "Actual test results are compared with the expected results."
+   },
+   {
+    "page": "19",
+    "text": "The test results are logged."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "Software testing is a set of activities to discover defects and evaluate the quality of software work products."
+   },
+   {
+    "page": "15",
+    "text": "Dynamic testing involves the execution of software, while static testing does not."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "testware",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "20",
+    "text": "Testware is created as output work products from the test activities described in section 1.4.1."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "traceability",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "20",
+    "text": "To implement effective test monitoring and test control, it is important to establish and maintain traceability throughout the test process between the test basis elements, testware associated with these elements (e.g., test conditions, risks, test cases), test results, and defects."
+   },
+   {
+    "page": "20",
+    "text": "Accurate traceability supports coverage evaluation, so it is very useful if measurable coverage criteria are defined in the test basis."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "validation",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "While testing involves verification, i.e., checking whether the system meets specified requirements, it also involves validation, which means checking whether the system meets users’ and other stakeholders’ needs in its operational environment."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   1
+  ],
+  "term": "verification",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "While testing involves verification, i.e., checking whether the system meets specified requirements, it also involves validation, which means checking whether the system meets users’ and other stakeholders’ needs in its operational environment."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "acceptance testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Acceptance testing focuses on validation and on demonstrating readiness for deployment, which means that the system fulfills the user’s business needs."
+   },
+   {
+    "page": "29",
+    "text": "The main forms of acceptance testing are: user acceptance testing (UAT), operational acceptance testing, contractual acceptance testing and regulatory acceptance testing, alpha testing and beta testing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "black-box testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "30",
+    "text": "Black-box testing (see section 4.2) is specification-based and derives tests from documentation not related to the internal structure of the test object."
+   },
+   {
+    "page": "30",
+    "text": "The main objective of black-box testing is checking the system's behavior against its specifications."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "component integration testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Component integration testing (also known as unit integration testing) focuses on testing the interfaces and interactions between components."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "component testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Component testing (also known as unit testing) focuses on testing components in isolation."
+   },
+   {
+    "page": "29",
+    "text": "Component testing is normally performed by developers in their development environments."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "confirmation testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "30",
+    "text": "Confirmation testing confirms that an original defect has been successfully fixed."
+   },
+   {
+    "page": "16",
+    "text": "Preferably, confirmation testing is done by the same person who performed the initial test."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "functional testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Functional testing evaluates the functions that a component or system should perform."
+   },
+   {
+    "page": "29",
+    "text": "The main objective of functional testing is checking the functional completeness, functional correctness and functional appropriateness."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "integration testing",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Component integration testing (also known as unit integration testing) focuses on testing the interfaces and interactions between components."
+   },
+   {
+    "page": "29",
+    "text": "System integration testing focuses on testing the interfaces of the system under test and other systems and external services."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "maintenance testing",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "31",
+    "text": "Testing the changes to an operational system includes both evaluating the success of the implementation of the change and the checking for possible regressions in parts of the system that remain unchanged (which is usually most of the system)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "non-functional testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "Non-functional testing is the testing of “how well the system behaves”."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "regression testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "30",
+    "text": "Regression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "shift left",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "27",
+    "text": "The principle of early testing (see section 1.3) is sometimes referred to as shift left because it is an approach where testing is performed earlier in the SDLC."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "system integration testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "System integration testing focuses on testing the interfaces of the system under test and other systems and external services."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "system testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "29",
+    "text": "System testing focuses on the overall behavior and capabilities of an entire system or product, often including functional testing of end-to-end tasks and the non-functional testing of quality characteristics."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "test level",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "28",
+    "text": "Test levels are groups of test activities that are organized and managed together."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "test type",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "28",
+    "text": "Test types are groups of test activities related to specific quality characteristics and most of those test activities can be performed at every test level."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   2
+  ],
+  "term": "white-box testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "30",
+    "text": "White-box testing (see section 4.3) is structure-based and derives tests from the system's implementation or internal structure (e.g., code, architecture, work flows, and data flows)."
+   },
+   {
+    "page": "30",
+    "text": "The main objective of white-box testing is to cover the underlying structure by the tests to an acceptable level."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "anomaly",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "35",
+    "text": "Since the anomalies identified during a review are not necessarily defects, all these anomalies need to be analyzed and discussed."
+   },
+   {
+    "page": "56",
+    "text": "Although we refer to \"defects\" here, the reported anomalies may turn out to be real defects or something else (e.g., false–positive result, change request) - this is resolved during the process of dealing with the defect reports."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "dynamic testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "15",
+    "text": "Dynamic testing involves the execution of software, while static testing does not."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "formal review",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "36",
+    "text": "There exist many review types ranging from informal reviews to formal reviews."
+   },
+   {
+    "page": "35",
+    "text": "If the required review is more formal, then more of the tasks described for the different activities will be needed."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "informal review",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "36",
+    "text": "Informal reviews do not follow a defined process and do not require a formal documented output."
+   },
+   {
+    "page": "36",
+    "text": "The main objective is detecting anomalies."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "inspection",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "37",
+    "text": "As inspections are the most formal type of review, they follow the complete generic process (see section 3.2.2)."
+   },
+   {
+    "page": "37",
+    "text": "The main objective is to find the maximum number of anomalies."
+   },
+   {
+    "page": "37",
+    "text": "In inspections, the author cannot act as the review leader or scribe."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "review",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "33",
+    "text": "Code, process specification, system architecture specification or other work products are evaluated through manual examination (e.g., reviews) or with the help of a tool (e.g., static analysis)."
+   },
+   {
+    "page": "33",
+    "text": "Any work product that can be read and understood can be the subject of a review."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "static analysis",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "33",
+    "text": "Code, process specification, system architecture specification or other work products are evaluated through manual examination (e.g., reviews) or with the help of a tool (e.g., static analysis)."
+   },
+   {
+    "page": "33",
+    "text": "Static analysis can identify problems prior to dynamic testing while often requiring less effort, since no test cases are required, and tools (see chapter 6) are typically used."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "static testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "33",
+    "text": "In contrast to dynamic testing, in static testing the software under test does not need to be executed."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "technical review",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "37",
+    "text": "A technical review is performed by technically qualified reviewers and led by a moderator."
+   },
+   {
+    "page": "37",
+    "text": "The objectives of a technical review are to gain consensus and make decisions regarding a technical problem, but also to detect anomalies, evaluate quality and build confidence in the work product, generate new ideas, and to motivate and enable authors to improve."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   3
+  ],
+  "term": "walkthrough",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "36",
+    "text": "A walkthrough, which is led by the author, can serve many objectives, such as evaluating quality and building confidence in the work product, educating reviewers, gaining consensus, generating new ideas, motivating and enabling authors to improve and detecting anomalies."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "acceptance criteria",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "45",
+    "text": "Acceptance criteria for a user story are the conditions that an implementation of the user story must meet to be accepted by stakeholders."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "acceptance test-driven development",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "46",
+    "text": "ATDD is a test-first approach (see section 2.1.3)."
+   },
+   {
+    "page": "46",
+    "text": "Test cases are created prior to implementing the user story."
+   },
+   {
+    "page": "46",
+    "text": "The test cases are based on the acceptance criteria and can be seen as examples of how the software works."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "black-box test technique",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "39",
+    "text": "Black-box test techniques (also known as specification-based techniques) are based on an analysis of the specified behavior of the test object without reference to its internal structure."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "boundary value analysis",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "40",
+    "text": "Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "branch coverage",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "43",
+    "text": "A branch is a transfer of control between two nodes in the control flow graph, which shows the possible sequences in which source code statements are executed in the test object."
+   },
+   {
+    "page": "43",
+    "text": "Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches and is expressed as a percentage."
+   },
+   {
+    "page": "43",
+    "text": "This means that any set of test cases achieving 100% branch coverage also achieves 100% statement coverage (but not vice versa)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "checklist-based testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "44",
+    "text": "In checklist-based testing, a tester designs, implements, and executes tests to cover test conditions from a checklist."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "collaboration-based test approach",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "45",
+    "text": "Collaboration-based approaches, on the other hand, focus also on defect avoidance by collaboration and communication."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "coverage item",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "19",
+    "text": "This activity often involves the identification of coverage items, which serve as a guide to specify test case inputs."
+   },
+   {
+    "page": "40",
+    "text": "In EP, the coverage items are the equivalence partitions."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "decision table testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "41",
+    "text": "Decision tables are used for testing the implementation of requirements that specify how different combinations of conditions result in different outcomes."
+   },
+   {
+    "page": "41",
+    "text": "In decision table testing, the coverage items are the columns containing feasible combinations of conditions."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "equivalence partitioning",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "39",
+    "text": "Equivalence Partitioning (EP) divides data into partitions (known as equivalence partitions) based on the expectation that all the elements of a given partition are to be processed in the same way by the test object."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "error guessing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "43",
+    "text": "Error guessing is a test technique used to anticipate the occurrence of errors, defects, and failures, based on the tester’s knowledge, including: • How the application has worked in the past • The types of errors the developers tend to make and the types of defects that result from these errors • The types of failures that have occurred in other, similar applications"
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "experience-based test technique",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "39",
+    "text": "Experience-based test techniques effectively use the knowledge and experience of testers for the design and implementation of test cases."
+   },
+   {
+    "page": "39",
+    "text": "Hence, experience-based test techniques are complementary to the black-box test techniques and white-box test techniques."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "exploratory testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "44",
+    "text": "In exploratory testing, tests are simultaneously designed, executed, and evaluated while the tester learns about the test object."
+   },
+   {
+    "page": "44",
+    "text": "In a session-based approach, exploratory testing is performed within a defined time box."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "state transition testing",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "41",
+    "text": "A state diagram models the behavior of a system by showing its possible states and valid state transitions."
+   },
+   {
+    "page": "41",
+    "text": "A test case based on a state diagram or state table is usually represented as a sequence of events, which results in a sequence of state changes (and actions, if needed)."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "statement coverage",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "42",
+    "text": "In statement testing, the coverage items are executable statements."
+   },
+   {
+    "page": "42",
+    "text": "Coverage is measured as the number of statements exercised by the test cases divided by the total number of executable statements in the code, and is expressed as a percentage."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "test technique",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "39",
+    "text": "Test techniques support the tester in test analysis (what to test) and in test design (how to test)."
+   },
+   {
+    "page": "39",
+    "text": "Test techniques help to develop a relatively small, but sufficient, set of test cases in a systematic way."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   4
+  ],
+  "term": "white-box test technique",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "39",
+    "text": "White-box test techniques (also known as structure-based techniques) are based on an analysis of the test object’s internal structure and processing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "defect management",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "56",
+    "text": "Since one of the major test objectives is to find defects, an established defect management process is essential."
+   },
+   {
+    "page": "56",
+    "text": "At a minimum, the defect management process includes a workflow for handling individual defects or anomalies from their discovery to their closure and rules for their classification."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "defect report",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "56",
+    "text": "Typical defect reports have the following objectives: • Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue • Provide a means of tracking the quality of the work product • Provide ideas for improvement of the development and test process"
+   },
+   {
+    "page": "57",
+    "text": "Document templates for a defect report and example defect reports can be found in the ISO/IEC/IEEE 29119-3 standard, which refers to defect reports as incident reports."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "entry criteria",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "49",
+    "text": "Entry criteria define the preconditions for undertaking a given activity."
+   },
+   {
+    "page": "49",
+    "text": "Entry criteria that a user story must fulfill to start the development and/or testing activities are called Definition of Ready."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "exit criteria",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "49",
+    "text": "Exit criteria define what must be achieved to declare an activity completed."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "product risk",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "Product risks are related to the product quality characteristics (e.g., described in the ISO 25010 quality model)."
+   },
+   {
+    "page": "52",
+    "text": "Examples of product risks include: missing or wrong functionality, incorrect calculations, runtime errors, poor architecture, inefficient algorithms, inadequate response time, poor user experience, security vulnerabilities."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "project risk",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "Project risks are related to the management and control of the project."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "Risk is a potential event, hazard, threat, or situation whose occurrence causes an adverse effect."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk analysis",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "Product risk analysis consists of risk identification and risk assessment."
+   },
+   {
+    "page": "52",
+    "text": "From a testing perspective, the goal of product risk analysis is to provide an awareness of product risk to focus the test effort in a way that minimizes the residual level of product risk."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk assessment",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52–53",
+    "text": "Risk assessment involves: categorization of identified risks, determining their risk likelihood, risk impact and risk level, prioritizing, and proposing ways to handle them."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk control",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "53",
+    "text": "Product risk control comprises all measures that are taken in response to identified and assessed product risks."
+   },
+   {
+    "page": "53",
+    "text": "Product risk control consists of risk mitigation and risk monitoring."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk identification",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "Risk identification is about generating a comprehensive list of risks."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk level",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "52",
+    "text": "A risk can be characterized by two factors: • Risk likelihood – the probability of the risk occurrence (greater than zero and less than one) • Risk impact (harm) – the consequences of this occurrence These two factors express the risk level, which is a measure for the risk."
+   },
+   {
+    "page": "53",
+    "text": "In the quantitative approach the risk level is calculated as the multiplication of risk likelihood and risk impact."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk management",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "51",
+    "text": "The main risk management activities are: • Risk analysis (consisting of risk identification and risk assessment; see section 5.2.3) • Risk control (consisting of risk mitigation and risk monitoring; see section 5.2.4)"
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk mitigation",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "53",
+    "text": "Risk mitigation involves implementing the actions proposed in risk assessment to reduce the risk level."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk monitoring",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "53",
+    "text": "The aim of risk monitoring is to ensure that the mitigation actions are effective, to obtain further information to improve risk assessment, and to identify emerging risks."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "risk-based testing",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "51",
+    "text": "The test approach, in which test activities are selected, prioritized, and managed based on risk analysis and risk control, is called risk-based testing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test approach",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "48",
+    "text": "Test approach (e.g., test levels, test types, test techniques, test deliverables, entry criteria and exit criteria, independence of testing, metrics to be collected, test data requirements, test environment requirements, deviations from the test policy and test strategy)"
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test completion report",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "55",
+    "text": "A test completion report is prepared during test completion, when a project, test level, or test type is complete and when, ideally, its exit criteria have been met."
+   },
+   {
+    "page": "54",
+    "text": "Test completion reports summarize a specific test activity (e.g., test level, test cycle, iteration) and can give information for subsequent testing."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test plan",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "48",
+    "text": "A test plan describes the test objectives, resources and processes for a test project."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test progress report",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "54",
+    "text": "Test progress reports support the ongoing test control and must provide enough information to make modifications to the test schedule, resources, or test plan, when such changes are needed due to deviation from the plan or changed circumstances."
+   },
+   {
+    "page": "55",
+    "text": "Test progress reporting to others in the same team is often frequent and informal, while test completion reporting follows a set template and occurs only once."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test pyramid",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "50",
+    "text": "The test pyramid is a model showing that different tests may have different granularity."
+   },
+   {
+    "page": "51",
+    "text": "For example, the original test pyramid model (Cohn 2009) defines three layers: “unit tests”, “service tests” and “UI tests”."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "test strategy",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "48",
+    "text": "Demonstrates that testing will adhere to the existing test policy and test strategy (or explains why the testing will deviate from them)"
+   }
+  ]
+ },
+ {
+  "chapters": [
+   5
+  ],
+  "term": "testing quadrants",
+  "direct": true,
+  "quotes": [
+   {
+    "page": "51",
+    "text": "The testing quadrants, defined by Brian Marick (Marick 2003, Crispin 2008), group the test levels with the appropriate test types, activities, test techniques and work products in the Agile software development."
+   }
+  ]
+ },
+ {
+  "chapters": [
+   6
+  ],
+  "term": "test automation",
+  "direct": false,
+  "quotes": [
+   {
+    "page": "59",
+    "text": "Potential benefits of using test automation include: • Time saved by reducing repetitive manual work (e.g., execute regression tests, re-enter the same test data, compare expected results vs actual results, and check against coding standards) • Prevention of simple human errors through greater consistency and repeatability (e.g., tests are consistently derived from requirements, test data is created in a systematic manner, and tests are executed by a tool in the same order with the same frequency) • More objective assessment (e.g., coverage) and providing measures that are too complicated for humans to determine • Easier access to information about testing to support test management and test reporting (e.g., statistics, graphs, and aggregated data about test progress, failure rates, and test execution duration) • Reduced test execution times to provide earlier defect detection, faster feedback and faster time to market • More time for testers to design new, deeper and more effective tests"
+   },
+   {
+    "page": "60",
+    "text": "Potential risks of using test automation include: • Unrealistic expectations about the benefits of a tool (including functionality and ease of use). • Inaccurate estimations of time, costs, effort required to introduce a tool, maintain test scripts and change the existing manual test process. • Using a test tool when manual testing is more appropriate. • Relying on a tool too much, e.g., ignoring the need of human critical thinking. • The dependency on the tool vendor which may go out of business, retire the tool, sell the tool to a different vendor or provide poor support (e.g., responses to queries, upgrades, and defect fixes). • Using an open-source software which may be abandoned, meaning that no further updates are available, or its internal components may require quite frequent updates as a further development. • The automation tool is not compatible with the development platform. • Choosing an unsuitable tool that did not comply with the regulatory requirements and/or safety standards."
+   }
+  ]
+ }
+]

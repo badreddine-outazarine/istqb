@@ -1,0 +1,340 @@
+{
+ "days": [
+  {
+   "n": 1,
+   "en": "Ch 1 · 1.1–1.2",
+   "ch": [
+    1
+   ],
+   "topics": [
+    "Testing and debugging: how they are different",
+    "Testing and QA: how they are different",
+    "Error, defect, failure and root cause",
+    "Why testing is necessary"
+   ],
+   "pages": "15–17",
+   "los": [
+    "1.1.1",
+    "1.1.2",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3"
+   ]
+  },
+  {
+   "n": 2,
+   "en": "Ch 1 · 1.3–1.5",
+   "ch": [
+    1
+   ],
+   "topics": [
+    "The 7 testing principles",
+    "The test activities (planning, monitoring and control, analysis, design, implementation, execution, completion)",
+    "Testware",
+    "Traceability",
+    "Whole team approach",
+    "Independence of testing"
+   ],
+   "pages": "17–23",
+   "los": [
+    "1.3.1",
+    "1.4.1",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "1.4.5",
+    "1.5.1",
+    "1.5.2",
+    "1.5.3"
+   ]
+  },
+  {
+   "n": 3,
+   "en": "Ch 2 · 2.1",
+   "ch": [
+    2
+   ],
+   "topics": [
+    "How the SDLC changes testing",
+    "TDD, ATDD and BDD",
+    "DevOps and testing",
+    "Shift left",
+    "Retrospectives"
+   ],
+   "pages": "25–28",
+   "los": [
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6"
+   ]
+  },
+  {
+   "n": 4,
+   "en": "Ch 2 · 2.2–2.3",
+   "ch": [
+    2
+   ],
+   "topics": [
+    "The 5 test levels",
+    "The 4 test types (ISO 25010)",
+    "Confirmation testing vs regression testing",
+    "Maintenance testing"
+   ],
+   "pages": "28–31",
+   "los": [
+    "2.2.1",
+    "2.2.2",
+    "2.2.3",
+    "2.3.1"
+   ]
+  },
+  {
+   "n": 5,
+   "en": "Ch 3 · 3.1–3.2",
+   "ch": [
+    3
+   ],
+   "topics": [
+    "Static testing vs dynamic testing",
+    "The steps of the review process",
+    "Review roles",
+    "The 4 review types",
+    "Success factors for reviews"
+   ],
+   "pages": "33–37",
+   "los": [
+    "3.1.1",
+    "3.1.2",
+    "3.1.3",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4",
+    "3.2.5"
+   ]
+  },
+  {
+   "n": 6,
+   "en": "Review + questions Ch 1–3",
+   "ch": [
+    1,
+    2,
+    3
+   ],
+   "review": true,
+   "topics": [
+    "Review Chapters 1–3 and answer practice questions"
+   ],
+   "pages": "14–37",
+   "tasks": [
+    "60 min — review similar concepts (e.g. error/defect/failure, verification/validation, confirmation/regression, review types)",
+    "45 min — multiple-choice questions on Chapters 1–3",
+    "15 min — go back to the syllabus for every wrong answer"
+   ],
+   "chprog": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 7,
+   "en": "Ch 4 · 4.1–4.2.2",
+   "ch": [
+    4
+   ],
+   "topics": [
+    "Equivalence partitioning (EP) and Each Choice coverage",
+    "Boundary value analysis (BVA): 2-value and 3-value",
+    "Practise with number examples"
+   ],
+   "pages": "39–40",
+   "los": [
+    "4.1.1",
+    "4.2.1",
+    "4.2.2"
+   ]
+  },
+  {
+   "n": 8,
+   "en": "Ch 4 · 4.2.3–4.3",
+   "ch": [
+    4
+   ],
+   "topics": [
+    "Decision tables",
+    "State transition testing",
+    "Statement coverage",
+    "Branch coverage"
+   ],
+   "pages": "41–43",
+   "los": [
+    "4.2.3",
+    "4.2.4",
+    "4.3.1",
+    "4.3.2",
+    "4.3.3"
+   ]
+  },
+  {
+   "n": 9,
+   "en": "Ch 4 · 4.4–4.5",
+   "ch": [
+    4
+   ],
+   "topics": [
+    "Experience-based techniques: error guessing, exploratory testing, checklist-based testing",
+    "User stories: the 3 C’s and INVEST",
+    "ATDD"
+   ],
+   "pages": "43–46",
+   "los": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3"
+   ]
+  },
+  {
+   "n": 10,
+   "en": "Ch 5 · 5.1–5.2",
+   "ch": [
+    5
+   ],
+   "topics": [
+    "Test plan",
+    "Entry criteria and exit criteria",
+    "Three-point estimation",
+    "Test case prioritization",
+    "Test pyramid and testing quadrants",
+    "Risk: likelihood, impact, project risks and product risks"
+   ],
+   "pages": "48–53",
+   "los": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.1.7",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4"
+   ]
+  },
+  {
+   "n": 11,
+   "en": "Ch 5 · 5.3–5.5 + Ch 6",
+   "ch": [
+    5,
+    6
+   ],
+   "topics": [
+    "Test metrics",
+    "Test progress reports and test completion reports",
+    "Configuration management",
+    "Defect report",
+    "Test tools",
+    "Benefits and risks of test automation"
+   ],
+   "pages": "53–60",
+   "los": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.4.1",
+    "5.5.1",
+    "6.1.1",
+    "6.2.1"
+   ]
+  },
+  {
+   "n": 12,
+   "en": "K3 practice",
+   "ch": [
+    4,
+    5
+   ],
+   "review": true,
+   "topics": [
+    "Practise all the K3 exercises: BVA, decision tables, state transitions, three-point estimation, defect reports"
+   ],
+   "pages": "39–46, 49–50, 56–57",
+   "los": [
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.5.3",
+    "5.1.4",
+    "5.1.5",
+    "5.5.1"
+   ],
+   "tasks": [
+    "Solve full exercises for every K3 goal below",
+    "Check each answer against the syllabus examples"
+   ]
+  },
+  {
+   "n": 13,
+   "en": "Mock exam",
+   "ch": [],
+   "review": true,
+   "topics": [
+    "Full mock exam, then study every wrong answer"
+   ],
+   "pages": "14–60",
+   "tasks": [
+    "60 min — full timed mock exam (40 questions)",
+    "60 min — analyse every wrong answer and find the sentence in the syllabus",
+    "Write your weak topics down for Day 14"
+   ],
+   "chprog": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": 14,
+   "en": "Final review",
+   "ch": [],
+   "review": true,
+   "topics": [
+    "Final review of keywords and your mistakes"
+   ],
+   "pages": "Keywords at the start of each chapter (14, 24, 32, 38, 47, 58) + Appendix C (72)",
+   "tasks": [
+    "Review the keyword list of every chapter",
+    "Read Appendix C – Release Notes (page 72) for the v4.0.1 changes",
+    "Quick review of your mock-exam mistakes"
+   ],
+   "chprog": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "chapterTitles": {
+  "1": "Fundamentals of Testing",
+  "2": "Testing Throughout the SDLC",
+  "3": "Static Testing",
+  "4": "Test Analysis and Design",
+  "5": "Managing the Test Activities",
+  "6": "Test Tools"
+ }
+}

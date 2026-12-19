@@ -1,0 +1,5699 @@
+[
+ {
+  "term": "A/B testing",
+  "version": "Version 2",
+  "page": 2,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-11",
+  "def": "A test approach in which two variants of a test object are statistically evaluated to determine which performs better for specified characteristics."
+ },
+ {
+  "term": "abnormal end",
+  "version": "Version 1",
+  "page": 2,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "abnormal termination"
+  ],
+  "def": "The unintended termination of the execution of a component or system prior to completion."
+ },
+ {
+  "term": "abuse case",
+  "version": "Version 1",
+  "page": 2,
+  "type": "Quality and testing",
+  "def": "A use case in which some actors with malicious intent are causing harm to the system or to other actors."
+ },
+ {
+  "term": "acceptance criteria",
+  "version": "Version 3",
+  "page": 2,
+  "type": "Quality and testing",
+  "ref": "After IREB Glossary",
+  "def": "The criteria that a work product must satisfy to be accepted by the stakeholders."
+ },
+ {
+  "term": "acceptance test-driven development",
+  "version": "Version 1",
+  "page": 2,
+  "abbr": [
+   "ATDD"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "specification by example"
+  ],
+  "def": "A collaboration-based test-first approach that defines acceptance tests in the stakeholders' domain language."
+ },
+ {
+  "term": "acceptance testing",
+  "version": "Version 2",
+  "page": 2,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "user acceptance testing"
+  ],
+  "def": "A test level that focuses on determining whether to accept the system."
+ },
+ {
+  "term": "accessibility",
+  "version": "Version 2",
+  "page": 2,
+  "type": "Quality and testing",
+  "synonyms": [
+   "user assistance"
+  ],
+  "def": "The degree to which a component or system can be used by people with the widest range of characteristics and capabilities to achieve a specified goal in a specified context of use."
+ },
+ {
+  "term": "account harvesting",
+  "version": "Version 1",
+  "page": 2,
+  "type": "Quality and testing",
+  "def": "The process of obtaining user account information based on trial and error with the intention of using that information in a security attack."
+ },
+ {
+  "term": "accountability",
+  "version": "Version 1",
+  "page": 2,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which the actions of an entity can be traced uniquely to that entity."
+ },
+ {
+  "term": "actual result",
+  "version": "Version 1",
+  "page": 2,
+  "type": "Quality and testing",
+  "synonyms": [
+   "actual outcome"
+  ],
+  "def": "The behavior produced/observed when a component or system is tested."
+ },
+ {
+  "term": "ad hoc reviewing",
+  "version": "Version 2",
+  "page": 3,
+  "type": "Quality and testing",
+  "ref": "ISO 20246",
+  "synonyms": [
+   "ad hoc review"
+  ],
+  "seeAlso": [
+   "review technique"
+  ],
+  "def": "A review technique performed informally without a structured process."
+ },
+ {
+  "term": "ad hoc testing",
+  "version": "Version 2",
+  "page": 3,
+  "type": "Quality and testing",
+  "def": "Informal testing performed without test analysis and test design."
+ },
+ {
+  "term": "adaptability",
+  "version": "Version 3",
+  "page": 3,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "portability"
+  ],
+  "def": "The degree to which a component or system can be adapted to various or evolving hardware, software, or other operational or usage environments."
+ },
+ {
+  "term": "adversarial example",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "ref": "ISO 29119-11",
+  "def": "An input to an ML model created by applying small perturbations to a working example that results in the model outputting an incorrect result with high confidence."
+ },
+ {
+  "term": "adversarial testing",
+  "version": "Version 2",
+  "page": 3,
+  "type": "Quality and testing",
+  "def": "A test technique in which tests are designed based on adversarial examples."
+ },
+ {
+  "term": "Agile Manifesto",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "def": "A statement on the values that underpin Agile software development. The values are: individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, responding to change over following a plan."
+ },
+ {
+  "term": "Agile software development",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "feature-driven development"
+  ],
+  "def": "A group of software development lifecycle models based on iterative incremental development, where requirements and solutions evolve through collaboration between self-organizing cross-functional teams."
+ },
+ {
+  "term": "Agile test leader",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "synonyms": [
+   "quality coach",
+   "agile test manager",
+   "quality leader"
+  ],
+  "seeAlso": [
+   "test manager",
+   "Agile test team leader"
+  ],
+  "def": "A leadership role that serves agile teams, championing testing and quality at the organizational level."
+ },
+ {
+  "term": "Agile test team leader",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "Agile test leader"
+  ],
+  "def": "A role that is responsible for maintaining solution quality within an agile delivery team."
+ },
+ {
+  "term": "alpha testing",
+  "version": "Version 3",
+  "page": 3,
+  "type": "Quality and testing",
+  "def": "A type of acceptance testing performed in the developer's test environment by roles outside the development organization."
+ },
+ {
+  "term": "analytical test strategy",
+  "version": "Version 1",
+  "page": 3,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team analyzes the test basis to identify the test conditions to cover."
+ },
+ {
+  "term": "analyzability",
+  "version": "Version 2",
+  "page": 4,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "maintainability"
+  ],
+  "def": "The degree to which an assessment can be made for a component or system of either the impact of one or more intended changes, the diagnosis of deficiencies or causes of failures, or the identification of parts to be modified."
+ },
+ {
+  "term": "anomaly",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "A condition that deviates from expectation."
+ },
+ {
+  "term": "anonymization",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "The irreversible process of removing or altering data so that individuals cannot be identified."
+ },
+ {
+  "term": "anti-malware",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "malware"
+  ],
+  "def": "Software that is used to detect and inhibit malware."
+ },
+ {
+  "term": "API testing",
+  "version": "Version 2",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "A test approach performed by submitting requests to a test object using its application programming interface."
+ },
+ {
+  "term": "appraisal",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "ref": "After ASQ",
+  "def": "The activities of measuring and monitoring the quality of a system."
+ },
+ {
+  "term": "appropriateness recognizability",
+  "version": "Version 2",
+  "page": 4,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "synonyms": [
+   "understandability"
+  ],
+  "seeAlso": [
+   "usability"
+  ],
+  "def": "The degree to which users can recognize whether a component or system is appropriate for their needs."
+ },
+ {
+  "term": "assertion",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "A Boolean expression that is expected to evaluate to true if and only if the software executes correctly."
+ },
+ {
+  "term": "atomic condition",
+  "version": "Version 2",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "A condition that does not contain logical operators."
+ },
+ {
+  "term": "attack",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "A test approach in which a set of deliberate actions is used to reveal a particular defect type."
+ },
+ {
+  "term": "attack vector",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "def": "A path or means by which an attacker can gain access to a system for malicious purposes."
+ },
+ {
+  "term": "attacker",
+  "version": "Version 1",
+  "page": 4,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "hacker"
+  ],
+  "def": "A person or process that attempts to access data, functions or other restricted areas of the system without authorization, potentially with malicious intent."
+ },
+ {
+  "term": "audio testing",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "def": "A test type to determine if the game music and sound effects will engage the user and enhance the gameplay."
+ },
+ {
+  "term": "audit",
+  "version": "Version 2",
+  "page": 5,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "An independent examination performed by a third party on a work product or process to assess whether it complies with specified criteria."
+ },
+ {
+  "term": "auditability",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "def": "The degree to which an audit can be performed on a work product or process."
+ },
+ {
+  "term": "authenticity",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "ref": "ISO 25010",
+  "def": "The degree to which the identity of a subject or resource can be proved to be the one claimed."
+ },
+ {
+  "term": "automated testing",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "def": "The result of test automation."
+ },
+ {
+  "term": "automotive safety integrity level",
+  "version": "Version 1",
+  "page": 5,
+  "abbr": [
+   "ASIL"
+  ],
+  "type": "Quality and testing",
+  "ref": "ISO 26262",
+  "seeAlso": [
+   "safety integrity level"
+  ],
+  "def": "One of four levels that specify the item's or element's necessary requirements of ISO 26262 and safety measures to avoid an unreasonable residual risk."
+ },
+ {
+  "term": "availability",
+  "version": "Version 2",
+  "page": 5,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system is operational and accessible when required for use."
+ },
+ {
+  "term": "back-to-back testing",
+  "version": "Version 2",
+  "page": 5,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "seeAlso": [
+   "pseudo-oracle"
+  ],
+  "def": "A test approach in which a pseudo-oracle is used."
+ },
+ {
+  "term": "base choice coverage",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "ref": "After Ammann and Offutt",
+  "seeAlso": [
+   "combinatorial testing",
+   "pairwise coverage",
+   "each choice coverage"
+  ],
+  "def": "The coverage of parameter-value combinations in which each value of a parameter is combined with the base values of all other parameters, for a chosen base value per parameter."
+ },
+ {
+  "term": "behavior-based test technique",
+  "version": "Version 1",
+  "page": 5,
+  "type": "Quality and testing",
+  "def": "A black-box test technique in which test conditions are model elements of the state-dependent behavior of a test object."
+ },
+ {
+  "term": "behavior-driven development",
+  "version": "Version 1",
+  "page": 5,
+  "abbr": [
+   "BDD"
+  ],
+  "type": "Quality and testing",
+  "def": "A collaborative approach to development in which the team is focusing on delivering expected behavior of a component or system for the customer, which forms the basis for testing."
+ },
+ {
+  "term": "beta testing",
+  "version": "Version 3",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A type of acceptance testing performed at an external site to the developer's test environment by roles outside the development organization."
+ },
+ {
+  "term": "black-box test technique",
+  "version": "Version 3",
+  "page": 6,
+  "type": "Quality and testing",
+  "synonyms": [
+   "black-box test design technique",
+   "specification-based test technique"
+  ],
+  "def": "A test technique based on the specification of a component or system."
+ },
+ {
+  "term": "black-box testing",
+  "version": "Version 3",
+  "page": 6,
+  "type": "Quality and testing",
+  "synonyms": [
+   "specification-based testing"
+  ],
+  "def": "A test approach based on the specification of a component or system."
+ },
+ {
+  "term": "botnet",
+  "version": "Version 1",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A network of compromised computers, called bots or robots, which is controlled by a third party and used to transmit malware or spam, or to launch attacks."
+ },
+ {
+  "term": "boundary value",
+  "version": "Version 2",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A minimum or maximum value of an ordered equivalence partition."
+ },
+ {
+  "term": "boundary value analysis",
+  "version": "Version 3",
+  "page": 6,
+  "abbr": [
+   "BVA"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "domain testing"
+  ],
+  "def": "A black-box test technique in which the test conditions are boundary values."
+ },
+ {
+  "term": "branch",
+  "version": "Version 2",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A transfer of control between two consecutive nodes in the control flow graph of a test item."
+ },
+ {
+  "term": "branch coverage",
+  "version": "Version 2",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "The coverage of branches in a control flow graph."
+ },
+ {
+  "term": "branch testing",
+  "version": "Version 1",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A white-box test technique in which the test conditions are branches."
+ },
+ {
+  "term": "bug bash",
+  "version": "Version 1",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "An informal, collaborative cross-functional test session to identify defects."
+ },
+ {
+  "term": "bug hunting",
+  "version": "Version 1",
+  "page": 6,
+  "type": "Quality and testing",
+  "def": "A test approach in which gamification and awards for defects found are used as a motivator."
+ },
+ {
+  "term": "build verification test",
+  "version": "Version 1",
+  "page": 6,
+  "abbr": [
+   "BVT"
+  ],
+  "type": "Quality and testing",
+  "def": "An automated test that validates the integrity of each new build and verifies its key/core functionality, stability, and testability."
+ },
+ {
+  "term": "built-in quality",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "ref": "After SAFe",
+  "def": "A set of practices to verify that each solution meets quality standards throughout each increment of development, focusing on quality assurance as a shared responsibility."
+ },
+ {
+  "term": "calculation testing",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "def": "A test type to determine the functional correctness of calculation formulas."
+ },
+ {
+  "term": "Capability Maturity Model Integration",
+  "version": "Version 1",
+  "page": 7,
+  "abbr": [
+   "CMMI"
+  ],
+  "type": "Quality and testing",
+  "ref": "CMMI",
+  "def": "A framework that describes the key elements of an effective product development and maintenance process. The Capability Maturity Model Integration covers best-practices for planning, engineering and managing product development and maintenance."
+ },
+ {
+  "term": "capacity",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which the maximum limits of a component or system parameter meet requirements."
+ },
+ {
+  "term": "capacity testing",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "def": "Testing to evaluate the capacity of a system."
+ },
+ {
+  "term": "capture/playback",
+  "version": "Version 2",
+  "page": 7,
+  "type": "Quality and testing",
+  "synonyms": [
+   "capture/replay",
+   "record/playback"
+  ],
+  "def": "A test automation approach in which inputs to a test object are recorded during manual testing to generate automated test scripts that can be executed later."
+ },
+ {
+  "term": "causal loop diagram",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "ref": "After Sterman",
+  "def": "A graphical representation used to visualize cause-effect relationships and feedback loops in a system."
+ },
+ {
+  "term": "cause-effect diagram",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "ref": "After Juran",
+  "synonyms": [
+   "fishbone diagram",
+   "Ishikawa diagram"
+  ],
+  "def": "A graphical representation used to organize and display the interrelationships of various possible root causes of a problem. Possible causes of a real or potential defect or failure are organized in categories and subcategories in a horizontal tree-structure, with the (potential) defect or failure as the root node."
+ },
+ {
+  "term": "cause-effect graph",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "def": "A graphical representation of logical relationships between inputs (causes) and their associated outputs (effects) of a test object."
+ },
+ {
+  "term": "certification",
+  "version": "Version 1",
+  "page": 7,
+  "type": "Quality and testing",
+  "def": "The process of confirming that a component, system or person complies with specified requirements."
+ },
+ {
+  "term": "checklist-based reviewing",
+  "version": "Version 1",
+  "page": 8,
+  "type": "Quality and testing",
+  "synonyms": [
+   "checklist-based review"
+  ],
+  "seeAlso": [
+   "review technique"
+  ],
+  "def": "A review technique guided by a list of questions or required attributes."
+ },
+ {
+  "term": "checklist-based testing",
+  "version": "Version 3",
+  "page": 8,
+  "type": "Quality and testing",
+  "def": "An experience-based test technique in which test cases are designed to exercise the items of a checklist."
+ },
+ {
+  "term": "classification tree",
+  "version": "Version 2",
+  "page": 8,
+  "type": "Quality and testing",
+  "def": "A tree diagram representing test data domains of a test object."
+ },
+ {
+  "term": "classification tree technique",
+  "version": "Version 2",
+  "page": 8,
+  "type": "Quality and testing",
+  "ref": "Grochtmann",
+  "synonyms": [
+   "classification tree method"
+  ],
+  "seeAlso": [
+   "combinatorial testing"
+  ],
+  "def": "A black-box test technique in which test conditions are derived from a classification tree."
+ },
+ {
+  "term": "closed-loop system",
+  "version": "Version 1",
+  "page": 8,
+  "type": "Quality and testing",
+  "ref": "Bakshi",
+  "def": "A system in which the controlling action or input is dependent on the output or changes in output."
+ },
+ {
+  "term": "code injection",
+  "version": "Version 1",
+  "page": 8,
+  "type": "Quality and testing",
+  "def": "A type of security attack performed by inserting malicious code at an interface into an application to exploit poor handling of untrusted data."
+ },
+ {
+  "term": "coding standard",
+  "version": "Version 2",
+  "page": 8,
+  "type": "Quality and testing",
+  "def": "A quality standard that defines required characteristics of code."
+ },
+ {
+  "term": "coexistence",
+  "version": "Version 2",
+  "page": 8,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "synonyms": [
+   "co-existence"
+  ],
+  "seeAlso": [
+   "portability"
+  ],
+  "def": "The degree to which a component or system can perform its required functions while sharing an environment and resources with other components or systems without a negative impact on any of them."
+ },
+ {
+  "term": "collaboration-based test approach",
+  "version": "Version 1",
+  "page": 8,
+  "type": "Quality and testing",
+  "def": "An approach to testing that focuses on defect avoidance by collaborating among stakeholders."
+ },
+ {
+  "term": "combinatorial testing",
+  "version": "Version 3",
+  "page": 8,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "classification tree technique",
+   "pairwise coverage",
+   "base choice coverage"
+  ],
+  "def": "A black-box test technique in which test conditions are specific combinations of values of several parameters."
+ },
+ {
+  "term": "command-line interface",
+  "version": "Version 2",
+  "page": 8,
+  "abbr": [
+   "CLI"
+  ],
+  "type": "Quality and testing",
+  "def": "A type of interface in which the information is passed in form of command lines."
+ },
+ {
+  "term": "Common Attack Pattern Enumeration and Classification",
+  "version": "Version 1",
+  "page": 9,
+  "abbr": [
+   "CAPEC"
+  ],
+  "type": "Quality and testing",
+  "ref": "MITRE-CAPEC",
+  "def": "A catalog of known cyber security attack patterns used to prevent attacks."
+ },
+ {
+  "term": "Common Vulnerabilities and Exposures",
+  "version": "Version 1",
+  "page": 9,
+  "abbr": [
+   "CVE"
+  ],
+  "type": "Quality and testing",
+  "ref": "MITRE-CVE",
+  "def": "A catalog of publicly disclosed vulnerabilities in released software packages."
+ },
+ {
+  "term": "Common Vulnerability Scoring System",
+  "version": "Version 1",
+  "page": 9,
+  "abbr": [
+   "CVSS"
+  ],
+  "type": "Quality and testing",
+  "ref": "After FIRST-CVSS",
+  "def": "A free and open industry standard for assessing the severity of system security vulnerabilities based on the ease and impact of an attack."
+ },
+ {
+  "term": "Common Weakness Enumeration",
+  "version": "Version 1",
+  "page": 9,
+  "abbr": [
+   "CWE"
+  ],
+  "type": "Quality and testing",
+  "ref": "MITRE-CWE",
+  "def": "A community-developed list of common software and hardware weaknesses."
+ },
+ {
+  "term": "Common Weakness Scoring System",
+  "version": "Version 1",
+  "page": 9,
+  "abbr": [
+   "CWSS"
+  ],
+  "type": "Quality and testing",
+  "ref": "MITRE-CWE",
+  "def": "A standard for assessing software weaknesses and vulnerabilities in a consistent, flexible, and open manner."
+ },
+ {
+  "term": "compatibility",
+  "version": "Version 1",
+  "page": 9,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system can exchange information with other components or systems, and/or perform its required functions while sharing the same hardware or software environment."
+ },
+ {
+  "term": "compliance",
+  "version": "Version 2",
+  "page": 9,
+  "type": "Quality and testing",
+  "ref": "IREB Glossary",
+  "def": "Adherence of a work product to standards, conventions or regulations in laws and similar prescriptions."
+ },
+ {
+  "term": "compliance testing",
+  "version": "Version 1",
+  "page": 9,
+  "type": "Quality and testing",
+  "synonyms": [
+   "conformance testing",
+   "regulation testing",
+   "standards testing"
+  ],
+  "def": "Testing to determine the compliance of the component or system."
+ },
+ {
+  "term": "component",
+  "version": "Version 2",
+  "page": 9,
+  "type": "Quality and testing",
+  "synonyms": [
+   "module"
+  ],
+  "def": "A part of a system that can be tested in isolation."
+ },
+ {
+  "term": "component integration testing",
+  "version": "Version 3",
+  "page": 9,
+  "type": "Quality and testing",
+  "synonyms": [
+   "module integration testing"
+  ],
+  "def": "The integration testing of components."
+ },
+ {
+  "term": "component testing",
+  "version": "Version 3",
+  "page": 10,
+  "type": "Quality and testing",
+  "synonyms": [
+   "module testing"
+  ],
+  "def": "A test level that focuses on individual hardware or software components."
+ },
+ {
+  "term": "computer forensics",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "The practice of determining how a security attack has succeeded and assessing the damage caused."
+ },
+ {
+  "term": "concept drift",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "A change in user expectations, behavior or the operational environment over time that negatively impacts the ML functional performance of an operational ML model."
+ },
+ {
+  "term": "concurrency",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "The simultaneous execution of multiple independent threads by a component or system."
+ },
+ {
+  "term": "concurrency testing",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "Testing to evaluate if a component or system involving concurrency behaves as specified."
+ },
+ {
+  "term": "condition coverage",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "synonyms": [
+   "branch condition coverage"
+  ],
+  "def": "The coverage of condition outcomes."
+ },
+ {
+  "term": "condition testing",
+  "version": "Version 2",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "A white-box test technique in which test conditions are outcomes of atomic conditions."
+ },
+ {
+  "term": "confidence interval",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "def": "In managing project risks, the period of time within which a contingency action must be implemented in order to be effective in reducing the impact of the risk."
+ },
+ {
+  "term": "confidentiality",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system only allows authorized accesses to data."
+ },
+ {
+  "term": "confirmation testing",
+  "version": "Version 3",
+  "page": 10,
+  "type": "Quality and testing",
+  "synonyms": [
+   "retesting"
+  ],
+  "def": "A type of change-related testing performed after fixing a defect to confirm that a failure caused by that defect does not reoccur."
+ },
+ {
+  "term": "connectivity",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "ref": "After ISO 2382",
+  "def": "The degree to which a component or system can connect to other components or systems."
+ },
+ {
+  "term": "consultative test strategy",
+  "version": "Version 1",
+  "page": 10,
+  "type": "Quality and testing",
+  "synonyms": [
+   "directed test strategy"
+  ],
+  "def": "A test strategy whereby the test team relies on the input of one or more key stakeholders to determine the details of the strategy."
+ },
+ {
+  "term": "context of use",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "ref": "ISO 9241-11",
+  "def": "Users, tasks, equipment (hardware, software and materials), and the physical and social environments in which a software product is used."
+ },
+ {
+  "term": "continuous automated compliance validation",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "The automated process of determining compliance throughout the lifecycle of a work product."
+ },
+ {
+  "term": "continuous delivery",
+  "version": "Version 1",
+  "page": 11,
+  "abbr": [
+   "CD"
+  ],
+  "type": "Quality and testing",
+  "def": "An automated software development procedure in which code changes are automatically built, tested, and prepared for a release to production."
+ },
+ {
+  "term": "continuous deployment",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "An automated software release procedure in which all code changes are deployed to production after all specified tests have passed."
+ },
+ {
+  "term": "continuous integration",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "An automated software development procedure that merges, integrates and tests all changes as soon as they are committed."
+ },
+ {
+  "term": "continuous testing",
+  "version": "Version 2",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "A test approach that performs testing throughout the software development lifecycle, early and often, and automates tests to obtain feedback as quickly as possible on software release candidates."
+ },
+ {
+  "term": "contract testing",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "A type of integration testing that verifies that the interfaces are used as specified in their contracts."
+ },
+ {
+  "term": "control chart",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "synonyms": [
+   "Shewhart chart"
+  ],
+  "def": "A statistical process control tool used to monitor a process and determine whether it is statistically controlled. It graphically depicts the average value and the upper and lower control limits (the highest and lowest values) of a process."
+ },
+ {
+  "term": "control flow",
+  "version": "Version 3",
+  "page": 11,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-4",
+  "def": "The sequence in which operations are performed by a business process, component or system."
+ },
+ {
+  "term": "control flow analysis",
+  "version": "Version 3",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "A type of static analysis based on a representation of unique paths for executing a component or system."
+ },
+ {
+  "term": "control testing",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "A test approach that evaluates whether internal controls are designed appropriately and operate effectively to be within compliance."
+ },
+ {
+  "term": "convergence metric",
+  "version": "Version 1",
+  "page": 11,
+  "type": "Quality and testing",
+  "def": "A metric that shows progress toward a defined criterion, e.g., convergence of the total number of tests executed to the total number of tests planned for execution."
+ },
+ {
+  "term": "cost of quality",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "ref": "After ASQ",
+  "def": "The total costs incurred on quality activities and defects, consisting of the costs of defect prevention, appraisal, internal failure, and external failure."
+ },
+ {
+  "term": "coverage",
+  "version": "Version 3",
+  "page": 12,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test coverage"
+  ],
+  "def": "The degree to which specified coverage items are exercised by a test suite, expressed as a percentage."
+ },
+ {
+  "term": "coverage criteria",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "coverage item"
+  ],
+  "def": "The criteria to define the coverage items required to reach a test objective."
+ },
+ {
+  "term": "coverage item",
+  "version": "Version 2",
+  "page": 12,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "coverage criteria"
+  ],
+  "def": "An attribute or combination of attributes derived from one or more test conditions by using a test technique."
+ },
+ {
+  "term": "Critical Testing Processes",
+  "version": "Version 1",
+  "page": 12,
+  "abbr": [
+   "CTP"
+  ],
+  "type": "Quality and testing",
+  "def": "A content-based model for test process improvement built around twelve critical processes. These include highly visible processes, by which peers and management judge competence and mission-critical processes in which performance affects the company's profits and reputation."
+ },
+ {
+  "term": "cross-browser compatibility",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "def": "The degree to which a website or web application can function across different browsers and degrade gracefully when browser features are absent or lacking."
+ },
+ {
+  "term": "cross-device testing",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "def": "A test type to determine whether a component or system performs correctly across its intended range of devices."
+ },
+ {
+  "term": "cross-site scripting",
+  "version": "Version 1",
+  "page": 12,
+  "abbr": [
+   "XSS"
+  ],
+  "type": "Quality and testing",
+  "ref": "NIST.IR.7298",
+  "seeAlso": [
+   "vulnerability"
+  ],
+  "def": "A vulnerability that allows attackers to inject malicious code into an otherwise benign website."
+ },
+ {
+  "term": "crowd testing",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "def": "A test approach in which testing is distributed to a large group of testers."
+ },
+ {
+  "term": "CRUD testing",
+  "version": "Version 1",
+  "page": 12,
+  "type": "Quality and testing",
+  "def": "A black-box test technique in which test conditions are operations of the types create, read, update, and delete for an entity."
+ },
+ {
+  "term": "cyclomatic complexity",
+  "version": "Version 3",
+  "page": 12,
+  "type": "Quality and testing",
+  "ref": "After McCabe",
+  "synonyms": [
+   "cyclomatic number"
+  ],
+  "def": "The maximum number of linear, independent paths through a program."
+ },
+ {
+  "term": "dashboard",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A representation of dynamic measurements of operational performance for some organization or activity, using metrics represented via metaphors such as visual dials, counters, and other devices resembling those on the dashboard of an automobile, so that the effects of events or activities can be easily understood and related to operational goals."
+ },
+ {
+  "term": "data accuracy",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "The degree to which data correctly represents the real-world values it is intended to model."
+ },
+ {
+  "term": "data consistency",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "ref": "After ISO 25012",
+  "def": "The degree to which data has attributes that are free from contradiction and are coherent with other data in a specific context of use."
+ },
+ {
+  "term": "data drift",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A change in the distribution of input data over time that negatively impacts the ML functional performance of an operational ML model."
+ },
+ {
+  "term": "data flow analysis",
+  "version": "Version 2",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A type of static analysis based on the lifecycle of variables."
+ },
+ {
+  "term": "data obfuscation",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "Data transformation that makes it difficult for a human to recognize the original data."
+ },
+ {
+  "term": "data pipeline testing",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A test type that covers the training and operational data pipelines of a machine learning system."
+ },
+ {
+  "term": "data privacy",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "The protection of personally identifiable information or otherwise sensitive information from undesired disclosure."
+ },
+ {
+  "term": "data provenance testing",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A test type to determine if data is sourced, managed, protected, and used in accordance with an organization's policies, standards, and regulatory obligations."
+ },
+ {
+  "term": "data reconciliation",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "The process of comparing data from different sources to verify consistency and correctness and resolving if necessary."
+ },
+ {
+  "term": "data representativeness testing",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A test type to determine if the datasets used for training an AI model are fair representations of the data expected to be encountered by the operational model."
+ },
+ {
+  "term": "data-based test technique",
+  "version": "Version 1",
+  "page": 13,
+  "type": "Quality and testing",
+  "def": "A test technique in which test conditions are model elements of the test object data."
+ },
+ {
+  "term": "data-driven testing",
+  "version": "Version 3",
+  "page": 13,
+  "abbr": [
+   "DDT"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "keyword-driven testing",
+   "data-driven testing"
+  ],
+  "def": "A test automation approach in which test data is separated from a test script to allow its repeated execution with various test data."
+ },
+ {
+  "term": "dataset constraint testing",
+  "version": "Version 1",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "A type of static testing to determine if logical or specified constraints are followed on a dataset."
+ },
+ {
+  "term": "debugging",
+  "version": "Version 2",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "The process of finding, analyzing and removing the causes of failures in a component or system."
+ },
+ {
+  "term": "decision coverage",
+  "version": "Version 2",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "The coverage of decision outcomes."
+ },
+ {
+  "term": "decision table testing",
+  "version": "Version 4",
+  "page": 14,
+  "abbr": [
+   "DTT"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-4",
+  "def": "A black-box test technique in which the test conditions are the combinations of conditions and the resulting actions shown in a decision table."
+ },
+ {
+  "term": "decision testing",
+  "version": "Version 2",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "A white-box test technique in which test cases are designed to execute decision outcomes."
+ },
+ {
+  "term": "defect",
+  "version": "Version 3",
+  "page": 14,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "bug",
+   "fault",
+   "flaw"
+  ],
+  "seeAlso": [
+   "error",
+   "failure"
+  ],
+  "def": "An imperfection or deficiency in a work product where it does not meet its requirements or specifications or impairs its intended use."
+ },
+ {
+  "term": "defect density",
+  "version": "Version 2",
+  "page": 14,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "fault density"
+  ],
+  "def": "The number of defects per unit size of a work product."
+ },
+ {
+  "term": "defect detection percentage",
+  "version": "Version 1",
+  "page": 14,
+  "abbr": [
+   "DDP"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "Fault Detection Percentage (FDP)"
+  ],
+  "seeAlso": [
+   "escaped defect"
+  ],
+  "def": "The number of defects found by a test level, divided by the number found by that test level and any other means afterwards."
+ },
+ {
+  "term": "defect management",
+  "version": "Version 4",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "The process of recognizing, recording, classifying, investigating, fixing and disposing of defects."
+ },
+ {
+  "term": "defect management committee",
+  "version": "Version 2",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "A cross-functional team of stakeholders who perform defect management."
+ },
+ {
+  "term": "defect prevention",
+  "version": "Version 1",
+  "page": 14,
+  "type": "Quality and testing",
+  "def": "The measures that reduce the likelihood of recurrence of defects in work products and limit the propagation of defects in subsequent work products."
+ },
+ {
+  "term": "defect report",
+  "version": "Version 2",
+  "page": 15,
+  "type": "Quality and testing",
+  "synonyms": [
+   "bug report"
+  ],
+  "def": "Documentation of the occurrence, nature, and status of a defect."
+ },
+ {
+  "term": "defect taxonomy",
+  "version": "Version 2",
+  "page": 15,
+  "type": "Quality and testing",
+  "synonyms": [
+   "bug taxonomy"
+  ],
+  "seeAlso": [
+   "defect-based test technique"
+  ],
+  "def": "A list of categories designed to identify and classify defects."
+ },
+ {
+  "term": "defect workflow",
+  "version": "Version 1",
+  "page": 15,
+  "type": "Quality and testing",
+  "def": "The state transition model of a defect lifecycle, including responsibilities."
+ },
+ {
+  "term": "defect-based test technique",
+  "version": "Version 2",
+  "page": 15,
+  "type": "Quality and testing",
+  "synonyms": [
+   "defect-based test design technique",
+   "defect-based technique"
+  ],
+  "seeAlso": [
+   "defect taxonomy"
+  ],
+  "def": "A test technique in which test conditions are based on a specific defect type."
+ },
+ {
+  "term": "definition-use pair",
+  "version": "Version 2",
+  "page": 15,
+  "type": "Quality and testing",
+  "def": "The association of a definition of a variable with the subsequent use of that variable."
+ },
+ {
+  "term": "demilitarized zone",
+  "version": "Version 1",
+  "page": 15,
+  "abbr": [
+   "DMZ"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "network zone"
+  ],
+  "def": "A physical or logical subnetwork that contains and exposes an organization's external-facing services to an untrusted network, commonly the Internet."
+ },
+ {
+  "term": "denial of service",
+  "version": "Version 1",
+  "page": 15,
+  "abbr": [
+   "DoS"
+  ],
+  "type": "Quality and testing",
+  "def": "A security attack that is intended to overload the system with requests such that legitimate requests cannot be serviced."
+ },
+ {
+  "term": "destructive testing",
+  "version": "Version 1",
+  "page": 15,
+  "type": "Quality and testing",
+  "def": "A test type that subjects a component or system to malicious inputs, abnormal conditions, or security exploits to induce persistent anomalous behavior."
+ },
+ {
+  "term": "device-based testing",
+  "version": "Version 1",
+  "page": 15,
+  "type": "Quality and testing",
+  "def": "A test type in which test suites are executed on physical or virtual devices."
+ },
+ {
+  "term": "domain testing",
+  "version": "Version 1",
+  "page": 15,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "equivalence partitioning",
+   "boundary value analysis"
+  ],
+  "def": "A black-box test technique in which test conditions are points on, near to, inside or outside the boundaries of different equivalence partitions of the input value domain."
+ },
+ {
+  "term": "drift testing",
+  "version": "Version 1",
+  "page": 15,
+  "type": "Quality and testing",
+  "def": "A type of maintenance testing that evaluates the degree to which data drift, concept drift or both occur."
+ },
+ {
+  "term": "driver",
+  "version": "Version 2",
+  "page": 16,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test driver"
+  ],
+  "def": "A component or tool that temporarily replaces another component and controls or calls a test item in isolation."
+ },
+ {
+  "term": "dynamic analysis",
+  "version": "Version 2",
+  "page": 16,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The process of evaluating a component or system based on its behavior during execution."
+ },
+ {
+  "term": "dynamic application security testing",
+  "version": "Version 1",
+  "page": 16,
+  "abbr": [
+   "DAST"
+  ],
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "seeAlso": [
+   "static application security testing",
+   "interactive application security testing",
+   "vulnerability"
+  ],
+  "def": "A test approach in which attacks are simulated and reactions are analyzed to determine the vulnerabilities of a component or system."
+ },
+ {
+  "term": "dynamic testing",
+  "version": "Version 2",
+  "page": 16,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "seeAlso": [
+   "static testing"
+  ],
+  "def": "A test approach that involves test execution of a test item."
+ },
+ {
+  "term": "each choice coverage",
+  "version": "Version 2",
+  "page": 16,
+  "abbr": [
+   "ECC"
+  ],
+  "type": "Quality and testing",
+  "ref": "After Ammann and Offutt",
+  "seeAlso": [
+   "pairwise coverage",
+   "base choice coverage"
+  ],
+  "def": "The coverage of equivalence partitions in multiple sets of partitions."
+ },
+ {
+  "term": "edge case",
+  "version": "Version 1",
+  "page": 16,
+  "type": "Quality and testing",
+  "def": "A test condition which is within the defined operational limits of a component or system but is uncommon, extreme, or atypical."
+ },
+ {
+  "term": "effectiveness",
+  "version": "Version 2",
+  "page": 16,
+  "type": "Quality and testing",
+  "ref": "ISO 9241-11",
+  "seeAlso": [
+   "efficiency"
+  ],
+  "def": "The extent to which correct and complete goals are achieved."
+ },
+ {
+  "term": "efficiency",
+  "version": "Version 3",
+  "page": 16,
+  "type": "Quality and testing",
+  "ref": "IREB Glossary",
+  "seeAlso": [
+   "effectiveness",
+   "performance efficiency"
+  ],
+  "def": "The degree to which resources are expended in relation to results achieved."
+ },
+ {
+  "term": "EFQM Model",
+  "version": "Version 2",
+  "page": 16,
+  "type": "Quality and testing",
+  "ref": "EFQM",
+  "synonyms": [
+   "European Foundation for Quality Management Excellence Model",
+   "EFQM Excellence Model"
+  ],
+  "def": "A management framework that supports organisations in managing change and improving performance."
+ },
+ {
+  "term": "emulator",
+  "version": "Version 3",
+  "page": 16,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "simulator"
+  ],
+  "def": "A component used during testing that mimics the behavior of hardware."
+ },
+ {
+  "term": "end-of-line testing",
+  "version": "Version 1",
+  "page": 17,
+  "abbr": [
+   "EOL testing"
+  ],
+  "type": "Quality and testing",
+  "def": "A test type performed at the end of a production line to evaluate if a manufactured product meets its requirements."
+ },
+ {
+  "term": "end-to-end testing",
+  "version": "Version 1",
+  "page": 17,
+  "type": "Quality and testing",
+  "synonyms": [
+   "E2E testing"
+  ],
+  "def": "A test type in which business processes are tested from start to finish under production-like circumstances."
+ },
+ {
+  "term": "endurance testing",
+  "version": "Version 1",
+  "page": 17,
+  "type": "Quality and testing",
+  "def": "Testing to determine the stability of a system under a significant load over a significant period of time within the system's operational context."
+ },
+ {
+  "term": "entry criteria",
+  "version": "Version 2",
+  "page": 17,
+  "type": "Quality and testing",
+  "ref": "Gilb and Graham",
+  "seeAlso": [
+   "exit criteria"
+  ],
+  "def": "The set of conditions for officially starting a defined task."
+ },
+ {
+  "term": "environment model",
+  "version": "Version 1",
+  "page": 17,
+  "type": "Quality and testing",
+  "ref": "Wallentowitz",
+  "def": "An abstraction of the real environment of a component or system including other components, processes, and environment conditions, in a real- time simulation."
+ },
+ {
+  "term": "equivalence partition",
+  "version": "Version 4",
+  "page": 17,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A subset of a value domain for which a component or system is expected to treat all values the same based on the specification."
+ },
+ {
+  "term": "equivalence partitioning",
+  "version": "Version 3",
+  "page": 17,
+  "abbr": [
+   "EP"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "synonyms": [
+   "partition testing"
+  ],
+  "seeAlso": [
+   "domain testing"
+  ],
+  "def": "A black-box test technique in which test conditions are equivalence partitions exercised by one representative member of each partition."
+ },
+ {
+  "term": "equivalent manual test effort",
+  "version": "Version 1",
+  "page": 17,
+  "abbr": [
+   "EMTE"
+  ],
+  "type": "Quality and testing",
+  "def": "Effort required for running tests manually."
+ },
+ {
+  "term": "ergonomics testing",
+  "version": "Version 1",
+  "page": 17,
+  "type": "Quality and testing",
+  "def": "Testing to determine whether a component or system and its input devices are being used properly with correct posture."
+ },
+ {
+  "term": "error",
+  "version": "Version 1",
+  "page": 17,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "synonyms": [
+   "mistake"
+  ],
+  "seeAlso": [
+   "defect"
+  ],
+  "def": "A human action that results in a defect."
+ },
+ {
+  "term": "error guessing",
+  "version": "Version 3",
+  "page": 18,
+  "type": "Quality and testing",
+  "ref": "ISO 29119-1",
+  "def": "A test technique in which the test conditions are based on the tester's knowledge of past failures or failure modes."
+ },
+ {
+  "term": "escaped defect",
+  "version": "Version 2",
+  "page": 18,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "defect detection percentage"
+  ],
+  "def": "A defect that is not detected by a test activity that is supposed to find it."
+ },
+ {
+  "term": "ethical hacker",
+  "version": "Version 2",
+  "page": 18,
+  "type": "Quality and testing",
+  "def": "A security tester who follows the code of ethics of their organization."
+ },
+ {
+  "term": "ethical system testing",
+  "version": "Version 1",
+  "page": 18,
+  "type": "Quality and testing",
+  "def": "A test type that evaluates a system's design, interface, and potential societal and legal impacts against established ethical principles."
+ },
+ {
+  "term": "exhaustive testing",
+  "version": "Version 1",
+  "page": 18,
+  "type": "Quality and testing",
+  "synonyms": [
+   "complete testing"
+  ],
+  "def": "A test approach in which the test suite comprises all combinations of input values and preconditions."
+ },
+ {
+  "term": "exit criteria",
+  "version": "Version 2",
+  "page": 18,
+  "type": "Quality and testing",
+  "ref": "After Gilb and Graham",
+  "synonyms": [
+   "test completion criteria",
+   "completion criteria"
+  ],
+  "seeAlso": [
+   "entry criteria"
+  ],
+  "def": "The set of conditions for officially completing a defined task."
+ },
+ {
+  "term": "expected result",
+  "version": "Version 2",
+  "page": 18,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "synonyms": [
+   "predicted outcome",
+   "expected outcome"
+  ],
+  "def": "The observable predicted behavior of a test item under specified conditions based on its test basis."
+ },
+ {
+  "term": "experience-based test technique",
+  "version": "Version 4",
+  "page": 18,
+  "type": "Quality and testing",
+  "synonyms": [
+   "experience-based test design technique",
+   "experience-based technique"
+  ],
+  "def": "A test technique based on the tester's experience, knowledge and intuition."
+ },
+ {
+  "term": "experience-based testing",
+  "version": "Version 1",
+  "page": 18,
+  "type": "Quality and testing",
+  "def": "A test approach based on the tester's experience, knowledge and intuition."
+ },
+ {
+  "term": "expert usability review",
+  "version": "Version 1",
+  "page": 18,
+  "type": "Quality and testing",
+  "def": "An informal usability review in which the reviewers are experts. Experts can be usability experts or subject matter experts, or both."
+ },
+ {
+  "term": "explainability",
+  "version": "Version 1",
+  "page": 18,
+  "type": "Quality and testing",
+  "def": "The degree to which results from an AI-based system can be explained."
+ },
+ {
+  "term": "exploratory testing",
+  "version": "Version 4",
+  "page": 19,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "seeAlso": [
+   "test charter"
+  ],
+  "def": "A test approach in which tests are dynamically designed and executed based on tester's knowledge, exploration of a test item, and previous test results."
+ },
+ {
+  "term": "external failure",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "ref": "After ASQ",
+  "def": "A failure that occurs during the regular operation of a system after its delivery to the end users."
+ },
+ {
+  "term": "failed",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "def": "A test result if the actual result does not match the expected result."
+ },
+ {
+  "term": "failover",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "def": "The backup operational mode in which the functions of a system that becomes unavailable are assumed by a secondary system."
+ },
+ {
+  "term": "failure",
+  "version": "Version 3",
+  "page": 19,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "malfunction"
+  ],
+  "seeAlso": [
+   "defect"
+  ],
+  "def": "An event in which a component or system does not meet its requirements within specified limits during its execution."
+ },
+ {
+  "term": "failure mode",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "def": "The physical or functional manifestation of a failure."
+ },
+ {
+  "term": "failure mode and effect analysis",
+  "version": "Version 1",
+  "page": 19,
+  "abbr": [
+   "FMEA"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "Software Failure Mode and Effect Analysis"
+  ],
+  "def": "A systematic approach to risk identification and analysis of identifying possible modes of failure and attempting to prevent their occurrence."
+ },
+ {
+  "term": "failure rate",
+  "version": "Version 2",
+  "page": 19,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "def": "The ratio of the number of failures of a given category to a given unit of measure."
+ },
+ {
+  "term": "false-negative result",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "synonyms": [
+   "false-pass result"
+  ],
+  "def": "A test result which fails to identify a defect that is actually present in a test object."
+ },
+ {
+  "term": "false-positive result",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "synonyms": [
+   "false-fail result"
+  ],
+  "def": "A test result in which a defect is reported although no such defect actually exists in the test object."
+ },
+ {
+  "term": "fault attack",
+  "version": "Version 1",
+  "page": 19,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "security attack"
+  ],
+  "def": "A test technique to evaluate a specific quality characteristic of a test object by attempting to trigger specific failures."
+ },
+ {
+  "term": "fault injection",
+  "version": "Version 2",
+  "page": 20,
+  "type": "Quality and testing",
+  "synonyms": [
+   "fault insertion"
+  ],
+  "seeAlso": [
+   "fault seeding",
+   "fault tolerance"
+  ],
+  "def": "A technique for creating adverse conditions to evaluate whether a component or system can detect them and show reliable behavior."
+ },
+ {
+  "term": "fault seeding",
+  "version": "Version 2",
+  "page": 20,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "bebugging",
+   "error seeding",
+   "mutation testing"
+  ],
+  "seeAlso": [
+   "fault injection"
+  ],
+  "def": "The process of intentionally adding defects to a component or system to monitor the rate of detection and removal, and to estimate the number of defects remaining."
+ },
+ {
+  "term": "fault tolerance",
+  "version": "Version 2",
+  "page": 20,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "fault injection"
+  ],
+  "def": "The degree to which a component or system operates as intended despite the presence of hardware or software defects."
+ },
+ {
+  "term": "fault tree analysis",
+  "version": "Version 1",
+  "page": 20,
+  "abbr": [
+   "FTA"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "Software Fault Tree Analysis"
+  ],
+  "def": "A technique for analyzing the causes of failures that uses a hierarchical model of events and their logical relationships."
+ },
+ {
+  "term": "feature-driven development",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "Agile software development"
+  ],
+  "def": "An iterative and incremental software development process driven from a client-valued functionality (feature) perspective. Feature-driven development is mostly used in Agile software development."
+ },
+ {
+  "term": "field testing",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "def": "A test level performed to evaluate the system behavior in an operational environment."
+ },
+ {
+  "term": "finding",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "def": "A result of an evaluation that identifies some important issue, problem, or opportunity."
+ },
+ {
+  "term": "flexibility",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "portability"
+  ],
+  "def": "The degree to which a component or system can be adapted to changes in its requirements, contexts of use, or system environment."
+ },
+ {
+  "term": "follow-up test case",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "def": "A test case generated by applying a metamorphic relation to a source test case during metamorphic testing."
+ },
+ {
+  "term": "formal review",
+  "version": "Version 2",
+  "page": 20,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "def": "A review that follows a defined process with a formally documented output."
+ },
+ {
+  "term": "formal testing",
+  "version": "Version 1",
+  "page": 20,
+  "type": "Quality and testing",
+  "def": "A test approach that follows a defined process, is based on precise specifications, emphasizing documentation, traceability, and coverage."
+ },
+ {
+  "term": "formative evaluation",
+  "version": "Version 1",
+  "page": 21,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "summative evaluation"
+  ],
+  "def": "A type of evaluation designed and used to improve the quality of a component or system, especially when it is still being designed."
+ },
+ {
+  "term": "functional adaptability",
+  "version": "Version 1",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "ISO 25059",
+  "def": "The degree to which an AI-based system can acquire information from data or previous actions to make future predictions."
+ },
+ {
+  "term": "functional appropriateness",
+  "version": "Version 3",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "ISO 25010",
+  "synonyms": [
+   "suitability"
+  ],
+  "def": "The degree to which the functions facilitate the accomplishment of specified tasks and objectives."
+ },
+ {
+  "term": "functional completeness",
+  "version": "Version 1",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "ISO 25010",
+  "def": "The degree to which the set of functions covers all the specified tasks and user objectives."
+ },
+ {
+  "term": "functional correctness",
+  "version": "Version 2",
+  "page": 21,
+  "type": "Quality and testing",
+  "synonyms": [
+   "accuracy"
+  ],
+  "def": "The degree to which a component or system provides the correct results with the needed degree of precision."
+ },
+ {
+  "term": "functional safety",
+  "version": "Version 1",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "ISO 26262",
+  "def": "The absence of unreasonable risk due to hazards caused by malfunctioning behavior of electric/electronic systems."
+ },
+ {
+  "term": "functional suitability",
+  "version": "Version 2",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "synonyms": [
+   "functionality"
+  ],
+  "seeAlso": [
+   "interoperability"
+  ],
+  "def": "The degree to which a component or system provides functions that meet stated and implied needs when used under specified conditions."
+ },
+ {
+  "term": "functional testing",
+  "version": "Version 4",
+  "page": 21,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "A test type to determine the functional suitability of a test object."
+ },
+ {
+  "term": "fuzz testing",
+  "version": "Version 2",
+  "page": 21,
+  "type": "Quality and testing",
+  "synonyms": [
+   "fuzzing"
+  ],
+  "seeAlso": [
+   "vulnerability"
+  ],
+  "def": "A test technique in which high volumes of random data are used to generate test inputs."
+ },
+ {
+  "term": "generic test automation architecture",
+  "version": "Version 2",
+  "page": 21,
+  "abbr": [
+   "gTAA"
+  ],
+  "type": "Quality and testing",
+  "def": "A representation of the layers, components, and interfaces that allows for a structured and modular approach to implement test automation."
+ },
+ {
+  "term": "graphical user interface",
+  "version": "Version 1",
+  "page": 22,
+  "abbr": [
+   "GUI"
+  ],
+  "type": "Quality and testing",
+  "def": "A type of interface that allows users to interact with a component or system through graphical icons and visual indicators."
+ },
+ {
+  "term": "grey-box testing",
+  "version": "Version 2",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A test approach that combines elements of black-box testing and white-box testing."
+ },
+ {
+  "term": "GUI testing",
+  "version": "Version 2",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A test approach performed by interacting with a test object using a graphical user interface."
+ },
+ {
+  "term": "hacker",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "attacker",
+   "script kiddie"
+  ],
+  "def": "A person or organization who is actively involved in security attacks, usually with malicious intent."
+ },
+ {
+  "term": "hardware-in-the-loop",
+  "version": "Version 2",
+  "page": 22,
+  "abbr": [
+   "HiL"
+  ],
+  "type": "Quality and testing",
+  "ref": "Automotive SPICE",
+  "def": "A virtual test environment in which real hardware with integrated software is tested."
+ },
+ {
+  "term": "hashing",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "salting"
+  ],
+  "def": "Transformation of a variable length string of characters into a usually shorter fixed-length value or key. Hashed values, or hashes, are commonly used in table or database lookups. Cryptographic hash functions are used to secure data."
+ },
+ {
+  "term": "heuristic",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A generally recognized rule of thumb that helps to achieve a goal."
+ },
+ {
+  "term": "heuristic evaluation",
+  "version": "Version 2",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A usability review technique that evaluates a work product by using a set of heuristics."
+ },
+ {
+  "term": "high-level test case",
+  "version": "Version 3",
+  "page": 22,
+  "type": "Quality and testing",
+  "synonyms": [
+   "logical test case",
+   "abstract test case"
+  ],
+  "seeAlso": [
+   "low-level test case"
+  ],
+  "def": "A test case with abstract preconditions, input data, expected results, postconditions, and actions (where applicable)."
+ },
+ {
+  "term": "holistic testing",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A collaborative approach to quality assurance through system-wide continuous testing, learning and improvement."
+ },
+ {
+  "term": "hotfix",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "def": "A software release to fix critical defects without waiting for a planned release."
+ },
+ {
+  "term": "human-centered design",
+  "version": "Version 1",
+  "page": 22,
+  "type": "Quality and testing",
+  "ref": "ISO 9241-210",
+  "def": "An approach to design that aims to make software products more usable by focusing on the use of the software products and applying human factors, ergonomics, and usability knowledge and techniques."
+ },
+ {
+  "term": "hybrid software development model",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "def": "A type of software development lifecycle model that combines elements of different software development lifecycle models."
+ },
+ {
+  "term": "hypothesis testing",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "def": "The validation of a theory and its assumptions using sample data."
+ },
+ {
+  "term": "impact analysis",
+  "version": "Version 2",
+  "page": 23,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The identification of all work products affected by a change, including an estimate of the resources needed to accomplish the change."
+ },
+ {
+  "term": "incremental development model",
+  "version": "Version 2",
+  "page": 23,
+  "type": "Quality and testing",
+  "ref": "After PMBOK",
+  "def": "A type of software development lifecycle model in which the component or system is developed through a series of increments."
+ },
+ {
+  "term": "independence of testing",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "ref": "After DO-178C",
+  "def": "The separation of testing responsibilities from development for a test object."
+ },
+ {
+  "term": "independent test lab",
+  "version": "Version 1",
+  "page": 23,
+  "abbr": [
+   "ITL"
+  ],
+  "type": "Quality and testing",
+  "def": "An organization responsible to test and certify that the software, hardware, firmware, platform, and operating system follow all jurisdictional rules for each location where a component or system will be used."
+ },
+ {
+  "term": "informal review",
+  "version": "Version 3",
+  "page": 23,
+  "type": "Quality and testing",
+  "def": "A type of review that does not follow a defined process and has no formally documented output."
+ },
+ {
+  "term": "information assurance",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "ref": "NIST.IR.7298",
+  "def": "Measures that protect and defend information and information systems by ensuring their availability, integrity, authentication, confidentiality, and non-repudiation. These measures include providing for restoration of information systems by incorporating protection, detection, and reaction capabilities."
+ },
+ {
+  "term": "information security",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "def": "The protection of information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction."
+ },
+ {
+  "term": "input data testing",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on the quality of data used for training an ML model."
+ },
+ {
+  "term": "insider threat",
+  "version": "Version 1",
+  "page": 23,
+  "type": "Quality and testing",
+  "def": "A security threat originating from within the organization, often by an authorized system user."
+ },
+ {
+  "term": "inspection",
+  "version": "Version 3",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "seeAlso": [
+   "peer review"
+  ],
+  "def": "A type of formal review that uses defined team roles and measurement to identify defects in a work product, and improve the review process and the software development process."
+ },
+ {
+  "term": "installability",
+  "version": "Version 2",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "portability"
+  ],
+  "def": "The degree to which a component or system can be successfully installed and/or uninstalled in a specified environment."
+ },
+ {
+  "term": "integration testing",
+  "version": "Version 2",
+  "page": 24,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on interactions between components or systems."
+ },
+ {
+  "term": "integrity",
+  "version": "Version 1",
+  "page": 24,
+  "type": "Quality and testing",
+  "def": "The degree to which only authorized access and modification is allowed to a component, a system or data."
+ },
+ {
+  "term": "interaction capability",
+  "version": "Version 1",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "usability"
+  ],
+  "def": "The degree to which a component or system can exchange information via the user interface with its specified users to complete an intended task."
+ },
+ {
+  "term": "interactive application security testing",
+  "version": "Version 1",
+  "page": 24,
+  "abbr": [
+   "IAST"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "dynamic application security testing",
+   "static application security testing"
+  ],
+  "def": "A test approach that analyzes the code executed and pinpoints where a vulnerability exists by combining dynamic application security testing with static application security testing"
+ },
+ {
+  "term": "interface testing",
+  "version": "Version 1",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "A type of integration testing performed to determine whether components or systems pass data and control correctly to one another."
+ },
+ {
+  "term": "internal failure",
+  "version": "Version 1",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ASQ",
+  "def": "A failure that occurs during the operation of a system before its delivery to the end users."
+ },
+ {
+  "term": "internationalization",
+  "version": "Version 1",
+  "page": 24,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "localization"
+  ],
+  "def": "The process of making a system suitable for international user groups."
+ },
+ {
+  "term": "interoperability",
+  "version": "Version 2",
+  "page": 24,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "functional suitability"
+  ],
+  "def": "The degree to which two or more components or systems can exchange information and use the information that has been exchanged."
+ },
+ {
+  "term": "intervenability",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "The degree to which an operator can intervene in a system’s functioning in a timely manner to prevent harm or hazard."
+ },
+ {
+  "term": "intrusion detection system",
+  "version": "Version 1",
+  "page": 25,
+  "abbr": [
+   "IDS"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "malware scanning"
+  ],
+  "def": "A system which monitors activities to detect violations of the security policy."
+ },
+ {
+  "term": "iterative development model",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "A type of software development lifecycle model in which the component or system is developed through a series of repeated cycles."
+ },
+ {
+  "term": "k-multisection neuron coverage",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "The coverage of sections of the output range of each neuron in a neural network, where the output range is divided into k sections."
+ },
+ {
+  "term": "keyword",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A phrase that represents specific actions to be performed during test execution."
+ },
+ {
+  "term": "keyword-driven testing",
+  "version": "Version 3",
+  "page": 25,
+  "abbr": [
+   "KDT"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "action word-driven testing"
+  ],
+  "seeAlso": [
+   "data-driven testing"
+  ],
+  "def": "A test automation approach in which test scripts contain keywords and supporting files that contain scripts that implement those keywords."
+ },
+ {
+  "term": "label correctness testing",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "A test type to determine the accuracy and consistency of labels assigned to examples in a dataset."
+ },
+ {
+  "term": "learnability",
+  "version": "Version 3",
+  "page": 25,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which specified users can learn to use a component or system within a defined period."
+ },
+ {
+  "term": "level of intrusion",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "The level to which a test object is modified by adjusting it for testability."
+ },
+ {
+  "term": "level test plan",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test plan"
+  ],
+  "def": "A test plan that typically addresses one test level."
+ },
+ {
+  "term": "linear scripting",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "A simple scripting technique without any control structure in the test scripts."
+ },
+ {
+  "term": "load generation",
+  "version": "Version 1",
+  "page": 25,
+  "type": "Quality and testing",
+  "def": "The process of simulating a defined set of activities at a specified load to be submitted to a component or system."
+ },
+ {
+  "term": "load generator",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "def": "A tool that generates a load for a system under test."
+ },
+ {
+  "term": "load management",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "def": "The control and execution of load generation, and performance monitoring and reporting of the component or system."
+ },
+ {
+  "term": "load profile",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "def": "Documentation defining a designated number of virtual users who process a defined set of transactions in a specified time period that a component or system being tested may experience in production."
+ },
+ {
+  "term": "load testing",
+  "version": "Version 2",
+  "page": 26,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A type of performance testing to evaluate the behavior of a component or system under varying loads, usually between anticipated conditions of low, typical, and peak usage."
+ },
+ {
+  "term": "localization",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "internationalization"
+  ],
+  "def": "The process of making a system suitable for a specific user group."
+ },
+ {
+  "term": "low-level test case",
+  "version": "Version 3",
+  "page": 26,
+  "type": "Quality and testing",
+  "synonyms": [
+   "concrete test case",
+   "physical test case"
+  ],
+  "seeAlso": [
+   "high-level test case"
+  ],
+  "def": "A test case with concrete values for preconditions, input data, expected results, postconditions, and a detailed description of actions (where applicable)."
+ },
+ {
+  "term": "machine learning",
+  "version": "Version 1",
+  "page": 26,
+  "abbr": [
+   "ML"
+  ],
+  "type": "Quality and testing",
+  "def": "The process of using computational techniques to enable systems to learn from data or experience."
+ },
+ {
+  "term": "maintainability",
+  "version": "Version 2",
+  "page": 26,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "analyzability",
+   "modifiability",
+   "testability"
+  ],
+  "def": "The degree to which a component or system can be modified by the intended maintainers."
+ },
+ {
+  "term": "maintenance",
+  "version": "Version 2",
+  "page": 26,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The process of modifying a component or system after delivery to correct defects, improve quality characteristics, or adapt to a changed environment."
+ },
+ {
+  "term": "maintenance testing",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "def": "A test type that evaluates the effect of changes made to an operational system or its environment."
+ },
+ {
+  "term": "malware",
+  "version": "Version 1",
+  "page": 26,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "anti-malware"
+  ],
+  "def": "Software that is intended to harm a system or its components."
+ },
+ {
+  "term": "malware scanning",
+  "version": "Version 2",
+  "page": 27,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "intrusion detection system"
+  ],
+  "def": "Static analysis aiming to detect malicious code received at an interface."
+ },
+ {
+  "term": "manual testing",
+  "version": "Version 1",
+  "page": 27,
+  "type": "Quality and testing",
+  "def": "A test activity performed manually."
+ },
+ {
+  "term": "manufacturing-based quality",
+  "version": "Version 2",
+  "page": 27,
+  "type": "Quality and testing",
+  "ref": "After Garvin",
+  "def": "A view of quality measured by the degree that a product or service conforms to its intended design and requirements based on the process used."
+ },
+ {
+  "term": "master test plan",
+  "version": "Version 2",
+  "page": 27,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test plan"
+  ],
+  "def": "A test plan that is used to coordinate multiple test levels or test types."
+ },
+ {
+  "term": "math testing",
+  "version": "Version 1",
+  "page": 27,
+  "type": "Quality and testing",
+  "def": "A test type to determine the correctness of the pay table implementation, the random number generator results, and the return to player computations."
+ },
+ {
+  "term": "maturity",
+  "version": "Version 2",
+  "page": 27,
+  "type": "Quality and testing",
+  "def": "(1) The capability of an organization with respect to the effectiveness and efficiency of its processes and work practices. (2) The degree to which a component or system meets needs for reliability under normal operation."
+ },
+ {
+  "term": "MBT model",
+  "version": "Version 1",
+  "page": 27,
+  "type": "Quality and testing",
+  "def": "A model used in model-based testing."
+ },
+ {
+  "term": "mean time between failures",
+  "version": "Version 1",
+  "page": 27,
+  "abbr": [
+   "MTBF"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "mean time to failure"
+  ],
+  "def": "The average time between consecutive failures of a component or system."
+ },
+ {
+  "term": "mean time to failure",
+  "version": "Version 1",
+  "page": 27,
+  "abbr": [
+   "MTTF"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "mean time between failures"
+  ],
+  "def": "The average time from the start of operation to a failure for a component or system."
+ },
+ {
+  "term": "mean time to repair",
+  "version": "Version 1",
+  "page": 27,
+  "abbr": [
+   "MTTR"
+  ],
+  "type": "Quality and testing",
+  "def": "The average time a component or system will take to recover from a failure."
+ },
+ {
+  "term": "measurement",
+  "version": "Version 1",
+  "page": 27,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The process of assigning a number or category to an entity to describe an attribute of that entity."
+ },
+ {
+  "term": "memory leak",
+  "version": "Version 2",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "A memory access failure due to a defect in a program's dynamic store allocation logic that causes it to fail to release memory after it has finished using it."
+ },
+ {
+  "term": "metamorphic relation",
+  "version": "Version 1",
+  "page": 28,
+  "abbr": [
+   "MR"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A description of how a change to an input for a test case affects an expected result based on the required behavior of a test item."
+ },
+ {
+  "term": "metamorphic testing",
+  "version": "Version 2",
+  "page": 28,
+  "abbr": [
+   "MT"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "property-based testing"
+  ],
+  "def": "A test technique in which test conditions are metamorphic relations."
+ },
+ {
+  "term": "method table",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "ref": "ISO 26262",
+  "def": "A table containing different test approaches, test techniques and test types that are required depending on the automotive safety integrity level and on the context of a test object."
+ },
+ {
+  "term": "methodical test strategy",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team uses a pre-determined set of test conditions such as a quality standard, a checklist, or a collection of generalized, logical test conditions which may relate to a particular domain, application or type of testing."
+ },
+ {
+  "term": "ML functional performance",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "The degree to which an ML model meets ML functional performance criteria."
+ },
+ {
+  "term": "ML functional performance criteria",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "Criteria based on ML functional performance metrics used as a basis for model evaluation, tuning and testing."
+ },
+ {
+  "term": "ML functional performance metric",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "A measure that relates to the functional correctness of an ML model."
+ },
+ {
+  "term": "ML model",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "An implementation of machine learning that generates a prediction, classification or recommendation based on input data."
+ },
+ {
+  "term": "ML model testing",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on the ability of an ML model to meet required ML functional performance criteria and non-functional criteria."
+ },
+ {
+  "term": "mob testing",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "def": "A test approach in which a small group tests the same system together at the same time using a single user interface and computer, followed by a retrospective."
+ },
+ {
+  "term": "mock",
+  "version": "Version 1",
+  "page": 28,
+  "type": "Quality and testing",
+  "synonyms": [
+   "mock object",
+   "mock-up"
+  ],
+  "seeAlso": [
+   "test double",
+   "stub"
+  ],
+  "def": "A type of test double that simulates the expected behavior of the component during testing."
+ },
+ {
+  "term": "model conversion testing",
+  "version": "Version 1",
+  "page": 29,
+  "type": "Quality and testing",
+  "def": "A test type to determine whether an ML model converted for deployment retains acceptable predictive accuracy, consistent behavior, and operational efficiency."
+ },
+ {
+  "term": "model coverage",
+  "version": "Version 2",
+  "page": 29,
+  "type": "Quality and testing",
+  "def": "The coverage of model elements."
+ },
+ {
+  "term": "model-based test strategy",
+  "version": "Version 1",
+  "page": 29,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team derives testware from models."
+ },
+ {
+  "term": "model-based testing",
+  "version": "Version 1",
+  "page": 29,
+  "abbr": [
+   "MBT"
+  ],
+  "type": "Quality and testing",
+  "def": "Testing based on or involving models."
+ },
+ {
+  "term": "model-in-the-loop",
+  "version": "Version 2",
+  "page": 29,
+  "abbr": [
+   "MiL"
+  ],
+  "type": "Quality and testing",
+  "ref": "Automotive SPICE",
+  "def": "A virtual test environment in which a simulation model of the system is tested."
+ },
+ {
+  "term": "moderator",
+  "version": "Version 4",
+  "page": 29,
+  "type": "Quality and testing",
+  "synonyms": [
+   "facilitator"
+  ],
+  "def": "(1) The person responsible for running review meetings. (2) The person who performs a usability test session."
+ },
+ {
+  "term": "modifiability",
+  "version": "Version 2",
+  "page": 29,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "synonyms": [
+   "changeability"
+  ],
+  "seeAlso": [
+   "maintainability"
+  ],
+  "def": "The degree to which a component or system can be modified without degrading its quality."
+ },
+ {
+  "term": "modified condition/decision coverage",
+  "version": "Version 2",
+  "page": 29,
+  "abbr": [
+   "MC/DC"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "condition determination coverage",
+   "modified multiple condition coverage"
+  ],
+  "def": "The coverage of all outcomes of the atomic conditions that independently affect the overall decision outcome."
+ },
+ {
+  "term": "modified condition/decision testing",
+  "version": "Version 1",
+  "page": 29,
+  "type": "Quality and testing",
+  "synonyms": [
+   "condition determination testing",
+   "modified multiple condition testing",
+   "MC/DC testing"
+  ],
+  "def": "A white-box test technique in which test conditions are outcomes of atomic conditions that independently affect a decision outcome."
+ },
+ {
+  "term": "modularity",
+  "version": "Version 1",
+  "page": 29,
+  "type": "Quality and testing",
+  "def": "The degree to which a system is composed of discrete components such that a change to one component has minimal impact on other components."
+ },
+ {
+  "term": "monitoring tool",
+  "version": "Version 2",
+  "page": 29,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "def": "A software tool or hardware device that runs concurrently with a system under test and supervises, records and/or analyzes its behavior."
+ },
+ {
+  "term": "multiplayer testing",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "def": "A test type to determine if many players can simultaneously interact with the casino game world, with computer-controlled opponents, game servers, and with each other based on the game design."
+ },
+ {
+  "term": "multiple condition coverage",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "synonyms": [
+   "branch condition combination coverage",
+   "condition combination coverage"
+  ],
+  "def": "The coverage of all possible combinations of all single condition outcomes within one statement."
+ },
+ {
+  "term": "multiple condition testing",
+  "version": "Version 2",
+  "page": 30,
+  "type": "Quality and testing",
+  "synonyms": [
+   "branch condition combination testing",
+   "condition combination testing"
+  ],
+  "def": "A white-box test technique in which test conditions are outcome combinations of atomic conditions."
+ },
+ {
+  "term": "Myers-Briggs Type Indicator",
+  "version": "Version 1",
+  "page": 30,
+  "abbr": [
+   "MBTI"
+  ],
+  "type": "Quality and testing",
+  "def": "An indicator of psychological preference representing the different personalities and communication styles of people."
+ },
+ {
+  "term": "N-switch coverage",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "ref": "Chow",
+  "synonyms": [
+   "Chow's coverage metrics"
+  ],
+  "def": "The coverage of sequences of N+1 transitions."
+ },
+ {
+  "term": "negative testing",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "synonyms": [
+   "invalid testing",
+   "dirty testing"
+  ],
+  "def": "A test type in which a component or system is used in a way that it is not intended."
+ },
+ {
+  "term": "network zone",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "demilitarized zone"
+  ],
+  "def": "A sub-network with a defined level of trust. For example, the Internet or a public zone would be considered to be untrusted."
+ },
+ {
+  "term": "neuron boundary coverage",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "def": "The coverage of neurons in a neural network where their output either exceeds the maximum achieved in training, or is less than the minimum achieved in training."
+ },
+ {
+  "term": "neuron coverage",
+  "version": "Version 2",
+  "page": 30,
+  "type": "Quality and testing",
+  "def": "The coverage of neurons in a neural network where their output exceeds a specified threshold."
+ },
+ {
+  "term": "non-functional testing",
+  "version": "Version 3",
+  "page": 30,
+  "type": "Quality and testing",
+  "def": "A test type to evaluate that a component or system complies with non-functional requirements."
+ },
+ {
+  "term": "non-repudiation",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which actions or events can be proven to have taken place, so that the actions or events cannot be repudiated later."
+ },
+ {
+  "term": "observability",
+  "version": "Version 1",
+  "page": 30,
+  "type": "Quality and testing",
+  "def": "The degree to which the internal states of a system can be inferred from its external outputs."
+ },
+ {
+  "term": "offline MBT",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "Model-based test approach in which test cases are generated into a repository for future execution."
+ },
+ {
+  "term": "online MBT",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "synonyms": [
+   "on-the-fly MBT"
+  ],
+  "def": "Model-based test approach in which test cases are generated and executed simultaneously."
+ },
+ {
+  "term": "open-loop system",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "ref": "Bakshi",
+  "def": "A system in which the controlling action or input is independent of the output or changes in output."
+ },
+ {
+  "term": "operability",
+  "version": "Version 2",
+  "page": 31,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "usability"
+  ],
+  "def": "The degree to which a component or system has attributes that make it easy to operate and control."
+ },
+ {
+  "term": "operational acceptance testing",
+  "version": "Version 3",
+  "page": 31,
+  "type": "Quality and testing",
+  "synonyms": [
+   "production acceptance testing"
+  ],
+  "def": "A type of acceptance testing performed to determine whether the organization responsible for operating the system can accept it."
+ },
+ {
+  "term": "operational profile",
+  "version": "Version 2",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "An actual or predicted pattern of use of the component or system."
+ },
+ {
+  "term": "operational profiling",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "The process of developing and implementing an operational profile."
+ },
+ {
+  "term": "organizational test strategy",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "A strategy that describes the generic requirements for testing and how to perform testing within an organization."
+ },
+ {
+  "term": "pair testing",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "A test approach in which two team members simultaneously collaborate on testing a work product."
+ },
+ {
+  "term": "pairwise coverage",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "combinatorial testing",
+   "base choice coverage",
+   "each choice coverage"
+  ],
+  "def": "The coverage of pairs of parameter-value pairs."
+ },
+ {
+  "term": "pairwise testing",
+  "version": "Version 2",
+  "page": 31,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-4",
+  "def": "A black-box test technique in which test conditions are pairs of parameter-value pairs."
+ },
+ {
+  "term": "par sheet testing",
+  "version": "Version 1",
+  "page": 31,
+  "type": "Quality and testing",
+  "def": "A test type to determine that a game returns the correct mathematical results to the screen, to the players' accounts, and to the casino account."
+ },
+ {
+  "term": "pass/fail criteria",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "Decision rules used to determine whether a test item has passed or failed."
+ },
+ {
+  "term": "passed",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "A test result if the actual result matches the expected result."
+ },
+ {
+  "term": "password cracking",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "def": "A security attack recovering secret passwords stored in a computer system or transmitted over a network."
+ },
+ {
+  "term": "peer review",
+  "version": "Version 2",
+  "page": 32,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "seeAlso": [
+   "technical review",
+   "inspection",
+   "walkthrough"
+  ],
+  "def": "A type of review performed on a work product by persons that have the abilities required to create it."
+ },
+ {
+  "term": "penetration testing",
+  "version": "Version 2",
+  "page": 32,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "vulnerability"
+  ],
+  "def": "A type of dynamic application security testing to assess weaknesses and vulnerabilities without causing harm by mimicking an attacker."
+ },
+ {
+  "term": "performance efficiency",
+  "version": "Version 3",
+  "page": 32,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "efficiency"
+  ],
+  "def": "The degree to which a component or system performs its functions with efficient use of resources under specified conditions, throughput, and time."
+ },
+ {
+  "term": "performance testing",
+  "version": "Version 2",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "A test type to determine the performance efficiency of a component or system."
+ },
+ {
+  "term": "performance testing tool",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "A test tool that generates load for a designated test item and that measures and records its performance during test execution."
+ },
+ {
+  "term": "perspective-based reading",
+  "version": "Version 2",
+  "page": 32,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "synonyms": [
+   "perspective-based reviewing"
+  ],
+  "seeAlso": [
+   "review technique"
+  ],
+  "def": "A type of role-based reviewing that uses checklists and involves the creation of prototype deliverables."
+ },
+ {
+  "term": "pharming",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "A security attack intended to redirect a website's traffic to a fraudulent website without the user's knowledge or consent."
+ },
+ {
+  "term": "phase containment",
+  "version": "Version 2",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "The policy of removing defects in the same phase of the software development lifecycle in which they were introduced."
+ },
+ {
+  "term": "phishing",
+  "version": "Version 1",
+  "page": 32,
+  "type": "Quality and testing",
+  "def": "An attempt to acquire personal or sensitive information by masquerading as a trustworthy entity in an electronic communication."
+ },
+ {
+  "term": "player perspective testing",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "Testing done by testers from a player's perspective to validate player satisfaction."
+ },
+ {
+  "term": "playtest",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "Ad hoc testing of a game by players to identify failures and gather feedback."
+ },
+ {
+  "term": "portability",
+  "version": "Version 2",
+  "page": 33,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "adaptability",
+   "coexistence",
+   "installability",
+   "replaceability",
+   "flexibility"
+  ],
+  "def": "The degree to which a component or system can be transferred from one hardware, software or other operational or usage environment to another."
+ },
+ {
+  "term": "post-release testing",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "testing in production"
+  ],
+  "def": "A test level performed after the release of a system to validate that it can be deployed in operational environments."
+ },
+ {
+  "term": "postcondition",
+  "version": "Version 2",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "The expected state of a test item and its test environment at the end of test execution."
+ },
+ {
+  "term": "precondition",
+  "version": "Version 2",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "The required state of a test item and its test environment prior to test execution."
+ },
+ {
+  "term": "priority",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "The level of importance assigned to a task according to specific criteria."
+ },
+ {
+  "term": "PRISMA",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "A technique used in risk-based testing that creates a product risk matrix."
+ },
+ {
+  "term": "process assessment",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "ref": "After ISO 15504",
+  "def": "A disciplined evaluation of an organization's software processes against a reference model."
+ },
+ {
+  "term": "process-compliant test strategy",
+  "version": "Version 1",
+  "page": 33,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team follows a set of predefined processes, whereby the processes address such items as documentation, the proper identification and use of the test basis and test oracle(s), and the organization of the test team."
+ },
+ {
+  "term": "product risk",
+  "version": "Version 2",
+  "page": 33,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "risk"
+  ],
+  "def": "A risk that impacts the quality of a product."
+ },
+ {
+  "term": "product-based quality",
+  "version": "Version 3",
+  "page": 33,
+  "type": "Quality and testing",
+  "ref": "After Garvin",
+  "def": "A view of quality measured by the degree that well-defined quality characteristics are met."
+ },
+ {
+  "term": "project risk",
+  "version": "Version 2",
+  "page": 34,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "risk"
+  ],
+  "def": "A risk that impacts project success."
+ },
+ {
+  "term": "property-based testing",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "metamorphic testing"
+  ],
+  "def": "A test approach in which test results are verified using specified relations between inputs and expected results of a test case."
+ },
+ {
+  "term": "proximity-based testing",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "def": "A test type to confirm that sensors can detect nearby objects without physical contact."
+ },
+ {
+  "term": "pseudo-oracle",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "ref": "ISO 29119-11",
+  "seeAlso": [
+   "back-to-back testing"
+  ],
+  "def": "An independently derived variant of the test item used to generate results, which are compared with the results of the original test item based on the same test inputs."
+ },
+ {
+  "term": "pseudonymization",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "def": "The reversible process of replacing identifiers with artificial data so that individuals cannot be identified."
+ },
+ {
+  "term": "quality",
+  "version": "Version 4",
+  "page": 34,
+  "type": "Quality and testing",
+  "ref": "After IREB Glossary",
+  "def": "The degree to which a work product satisfies stated and implied requirements."
+ },
+ {
+  "term": "quality assistance",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "def": "An approach to quality management that focuses on a quality culture throughout an organization."
+ },
+ {
+  "term": "quality assurance",
+  "version": "Version 2",
+  "page": 34,
+  "abbr": [
+   "QA"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "seeAlso": [
+   "quality management"
+  ],
+  "def": "Activities focused on providing confidence that quality requirements will be fulfilled."
+ },
+ {
+  "term": "quality capability",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "testing capability"
+  ],
+  "def": "The abilities an organization needs to accomplish its quality goals."
+ },
+ {
+  "term": "quality characteristic",
+  "version": "Version 3",
+  "page": 34,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "synonyms": [
+   "quality attribute",
+   "software quality characteristic",
+   "software product characteristic"
+  ],
+  "def": "A category of quality attributes that bears on work product quality."
+ },
+ {
+  "term": "quality coaching",
+  "version": "Version 1",
+  "page": 34,
+  "type": "Quality and testing",
+  "def": "The activities focused on helping an agile organization identify, understand, and deal with quality management, business value, flow of work, and customer collaboration."
+ },
+ {
+  "term": "quality control",
+  "version": "Version 1",
+  "page": 35,
+  "abbr": [
+   "QC"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "seeAlso": [
+   "testing"
+  ],
+  "def": "Activities designed to evaluate the quality of a component or system."
+ },
+ {
+  "term": "quality culture",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "An organizational value system that results in an environment to establish and continually improve quality."
+ },
+ {
+  "term": "quality debt",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "The implied cost of deferred quality assurance activities."
+ },
+ {
+  "term": "quality engineering",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "A set of engineering practices in which stakeholders share joint responsibility for applying quality measures to deliver a work product which fulfills requirements with the right level of quality at the proper time."
+ },
+ {
+  "term": "quality gate",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "A milestone at which a decision about proceeding to the next phase is taken based on predefined quality criteria."
+ },
+ {
+  "term": "quality hunting",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "A test approach in which gamification and awards for the most valuable information about the quality of the test object are used as a motivator."
+ },
+ {
+  "term": "quality management",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "seeAlso": [
+   "quality assurance"
+  ],
+  "def": "The process of establishing and directing a quality policy, quality objectives, quality planning, quality control, quality assurance, and quality improvement for an organization."
+ },
+ {
+  "term": "quality measure",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "A group of preventive, detective or corrective activities to achieve a required quality level."
+ },
+ {
+  "term": "quality policy",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "High-level documentation describing the principles, approaches and major objectives of the organization regarding quality."
+ },
+ {
+  "term": "quality report",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "Documentation summarizing the quality level and the associated quality risks."
+ },
+ {
+  "term": "quality reporting",
+  "version": "Version 1",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "The activity that collects and analyzes data from quality engineering activities and consolidates it to inform stakeholders."
+ },
+ {
+  "term": "quality risk",
+  "version": "Version 2",
+  "page": 35,
+  "type": "Quality and testing",
+  "def": "A product risk or a project risk impacting quality management."
+ },
+ {
+  "term": "RACI matrix",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A matrix describing the participation by various roles in completing tasks or deliverables for a project or process. It is especially useful in clarifying roles and responsibilities. RACI is an acronym derived from the four key responsibilities most typically used: Responsible, Accountable, Consulted, and Informed."
+ },
+ {
+  "term": "ramp-down",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A technique for decreasing the load on a system in a measurable and controlled way."
+ },
+ {
+  "term": "ramp-up",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A technique for increasing the load on a system in a measurable and controlled way."
+ },
+ {
+  "term": "random testing",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A black-box test technique in which input values are randomly generated."
+ },
+ {
+  "term": "reactive test strategy",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team waits to design and implement tests until the software is received, reacting to the actual system under test."
+ },
+ {
+  "term": "reactive testing",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A test approach that dynamically responds to the behavior of a test object and to test results being obtained."
+ },
+ {
+  "term": "reconnaissance",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "synonyms": [
+   "footprinting"
+  ],
+  "def": "The exploration of a target area aiming to gain information that can be useful for an attack."
+ },
+ {
+  "term": "recoverability",
+  "version": "Version 2",
+  "page": 36,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "reliability"
+  ],
+  "def": "The degree to which a component or system can recover the data directly affected by an interruption or a failure and re-establish the desired state of the component or system."
+ },
+ {
+  "term": "red teaming",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A test approach that involves attacking a system to deliberately cause it to produce harmful or undesirable results."
+ },
+ {
+  "term": "regression testing",
+  "version": "Version 3",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A type of change-related testing to detect whether defects have been introduced or uncovered in unchanged areas of the software."
+ },
+ {
+  "term": "regression-averse test strategy",
+  "version": "Version 1",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team applies various techniques to manage the risk of regression such as functional and/or non-functional regression test automation at one or more levels."
+ },
+ {
+  "term": "regulatory acceptance testing",
+  "version": "Version 3",
+  "page": 36,
+  "type": "Quality and testing",
+  "def": "A type of acceptance testing performed to determine the compliance of a test object."
+ },
+ {
+  "term": "reliability",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "recoverability"
+  ],
+  "def": "The degree to which a component or system performs specified functions under specified conditions for a specified period of time."
+ },
+ {
+  "term": "reliability growth model",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "def": "A model that shows the growth in reliability over time of a component or system as a result of the defect removal."
+ },
+ {
+  "term": "remote test lab",
+  "version": "Version 1",
+  "page": 37,
+  "type": "Quality and testing",
+  "def": "A facility that provides remote access to a test environment."
+ },
+ {
+  "term": "replaceability",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "seeAlso": [
+   "portability"
+  ],
+  "def": "The degree to which a component or system can replace another specified component or system for the same purpose in the same environment."
+ },
+ {
+  "term": "requirement",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "def": "A provision that contains criteria to be fulfilled."
+ },
+ {
+  "term": "requirements-based testing",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A black-box test technique in which test conditions are derived from atomic requirements."
+ },
+ {
+  "term": "resilience",
+  "version": "Version 1",
+  "page": 37,
+  "type": "Quality and testing",
+  "def": "The ability of a component or system to recover from disruptions and adapt to changing conditions to maintain operations."
+ },
+ {
+  "term": "resource utilization",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "synonyms": [
+   "storage"
+  ],
+  "def": "The degree to which a component or system uses no more than the specified amount of resources to perform its function under specified conditions."
+ },
+ {
+  "term": "retrospective",
+  "version": "Version 2",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After SAFe",
+  "synonyms": [
+   "project retrospective",
+   "retrospective meeting",
+   "post-project meeting"
+  ],
+  "def": "A regular event in which team members discuss results, review their practices, and identify ways to improve."
+ },
+ {
+  "term": "reusability",
+  "version": "Version 1",
+  "page": 37,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a work product can be used in more than one system, or in building other work products."
+ },
+ {
+  "term": "review",
+  "version": "Version 4",
+  "page": 37,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "static testing"
+  ],
+  "def": "A type of static testing in which the quality of a work product or process is evaluated by individuals."
+ },
+ {
+  "term": "review technique",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "checklist-based reviewing",
+   "perspective-based reading",
+   "role-based reviewing",
+   "scenario-based reviewing",
+   "ad hoc reviewing"
+  ],
+  "def": "A procedure used to perform a review."
+ },
+ {
+  "term": "reviewer",
+  "version": "Version 2",
+  "page": 38,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "synonyms": [
+   "checker",
+   "inspector"
+  ],
+  "def": "A participant in a review who identifies defects in the work product."
+ },
+ {
+  "term": "risk",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "product risk",
+   "project risk"
+  ],
+  "def": "A factor that could result in future negative consequences."
+ },
+ {
+  "term": "risk analysis",
+  "version": "Version 2",
+  "page": 38,
+  "type": "Quality and testing",
+  "def": "The overall process of risk identification and risk assessment."
+ },
+ {
+  "term": "risk appetite",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "def": "The amount and type of risk an organization is willing to pursue or retain."
+ },
+ {
+  "term": "risk assessment",
+  "version": "Version 2",
+  "page": 38,
+  "type": "Quality and testing",
+  "def": "The process to examine identified risks and determine the risk level."
+ },
+ {
+  "term": "risk control",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "def": "The overall process of risk mitigation and risk monitoring."
+ },
+ {
+  "term": "risk identification",
+  "version": "Version 2",
+  "page": 38,
+  "type": "Quality and testing",
+  "ref": "ISO 31000",
+  "def": "The process of finding, recognizing and describing risks."
+ },
+ {
+  "term": "risk impact",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "synonyms": [
+   "impact"
+  ],
+  "def": "The damage that will be caused if a risk becomes an actual outcome or event."
+ },
+ {
+  "term": "risk level",
+  "version": "Version 2",
+  "page": 38,
+  "type": "Quality and testing",
+  "synonyms": [
+   "risk exposure"
+  ],
+  "def": "The measure of a risk defined by risk impact and risk likelihood."
+ },
+ {
+  "term": "risk likelihood",
+  "version": "Version 1",
+  "page": 38,
+  "type": "Quality and testing",
+  "synonyms": [
+   "likelihood"
+  ],
+  "def": "The probability that a risk will become an actual outcome or event."
+ },
+ {
+  "term": "risk management",
+  "version": "Version 3",
+  "page": 38,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The process for handling risks."
+ },
+ {
+  "term": "risk mitigation",
+  "version": "Version 2",
+  "page": 39,
+  "type": "Quality and testing",
+  "def": "The process through which decisions are reached and protective measures are implemented for reducing or maintaining risks to specified levels."
+ },
+ {
+  "term": "risk monitoring",
+  "version": "Version 1",
+  "page": 39,
+  "type": "Quality and testing",
+  "def": "The activity that checks and reports the status of known risks to stakeholders."
+ },
+ {
+  "term": "risk register",
+  "version": "Version 1",
+  "page": 39,
+  "type": "Quality and testing",
+  "def": "The documentation used in project management and governance to assess, prioritize, and track identified risks."
+ },
+ {
+  "term": "risk-based testing",
+  "version": "Version 3",
+  "page": 39,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A test approach in which the management, selection, prioritization, and use of test activities and resources are based on corresponding risk types and risk levels."
+ },
+ {
+  "term": "robustness",
+  "version": "Version 2",
+  "page": 39,
+  "type": "Quality and testing",
+  "def": "The degree to which a component or system maintains its level of performance under any circumstances."
+ },
+ {
+  "term": "role-based reviewing",
+  "version": "Version 2",
+  "page": 39,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "synonyms": [
+   "role-based review"
+  ],
+  "seeAlso": [
+   "review technique"
+  ],
+  "def": "A review technique in which a work product is evaluated from the perspective of different stakeholder roles."
+ },
+ {
+  "term": "root cause",
+  "version": "Version 1",
+  "page": 39,
+  "type": "Quality and testing",
+  "ref": "CMMI",
+  "def": "A source of a defect such that if it is removed, the occurrence of the defect type is decreased or removed."
+ },
+ {
+  "term": "root cause analysis",
+  "version": "Version 2",
+  "page": 39,
+  "abbr": [
+   "RCA"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "causal analysis"
+  ],
+  "def": "The process used to identify the root cause of a defect."
+ },
+ {
+  "term": "rule-based test technique",
+  "version": "Version 1",
+  "page": 39,
+  "type": "Quality and testing",
+  "def": "A black-box test technique in which test conditions are model elements of the state-independent behavior rules of a test object."
+ },
+ {
+  "term": "S.M.A.R.T. goal methodology",
+  "version": "Version 1",
+  "page": 39,
+  "abbr": [
+   "SMART"
+  ],
+  "type": "Quality and testing",
+  "def": "A framework for the clear formulation of management objectives by requiring goals to be specific, measurable, attainable, relevant, and timely."
+ },
+ {
+  "term": "safety",
+  "version": "Version 2",
+  "page": 39,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system under defined conditions can avoid endangering human life, health, property, or the environment."
+ },
+ {
+  "term": "safety integrity level",
+  "version": "Version 1",
+  "page": 40,
+  "abbr": [
+   "SIL"
+  ],
+  "type": "Quality and testing",
+  "ref": "After IEC 61508",
+  "seeAlso": [
+   "automotive safety integrity level"
+  ],
+  "def": "The level of risk reduction provided by a safety function, related to the frequency and severity of perceived hazards."
+ },
+ {
+  "term": "salting",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "hashing"
+  ],
+  "def": "A cryptographic technique that adds random data (salt) to the user data prior to hashing."
+ },
+ {
+  "term": "scalability",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "ref": "After Gerrard",
+  "def": "The degree to which a component or system can be adjusted for changing capacity."
+ },
+ {
+  "term": "scalability testing",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "def": "Testing to determine the scalability of the software product."
+ },
+ {
+  "term": "scenario-based reviewing",
+  "version": "Version 2",
+  "page": 40,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "synonyms": [
+   "scenario-based review"
+  ],
+  "seeAlso": [
+   "review technique"
+  ],
+  "def": "A review technique in which a work product is evaluated to determine its ability to address specific scenarios."
+ },
+ {
+  "term": "scenario-based testing",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "synonyms": [
+   "scenario testing"
+  ],
+  "def": "A black-box test technique in which test conditions are sequences of interactions between external actors and the test item."
+ },
+ {
+  "term": "schema validation",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "def": "A type of static testing to verify that data conforms to a predefined format, structure, data types and value constraints."
+ },
+ {
+  "term": "scribe",
+  "version": "Version 2",
+  "page": 40,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "synonyms": [
+   "recorder"
+  ],
+  "def": "A person who records information at a review meeting."
+ },
+ {
+  "term": "script kiddie",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "hacker"
+  ],
+  "def": "A person who executes security attacks that have been created by other hackers rather than creating one's own attacks."
+ },
+ {
+  "term": "scripted testing",
+  "version": "Version 1",
+  "page": 40,
+  "type": "Quality and testing",
+  "def": "A test approach that involves the creation and use of a test script."
+ },
+ {
+  "term": "security",
+  "version": "Version 4",
+  "page": 41,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system defends against security attacks and provides access appropriate to types and levels of authorization."
+ },
+ {
+  "term": "security attack",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "seeAlso": [
+   "fault attack"
+  ],
+  "def": "An attempt to gain unauthorized access to a component or system, resources, information, or an attempt to compromise system integrity."
+ },
+ {
+  "term": "security audit",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "An audit evaluating an organization's security processes and infrastructure."
+ },
+ {
+  "term": "security policy",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A high-level document describing the principles, approach and major objectives of the organization regarding security."
+ },
+ {
+  "term": "security procedure",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A set of steps required to implement the security policy and the steps to be taken in response to a security incident."
+ },
+ {
+  "term": "security risk",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A quality risk related to security."
+ },
+ {
+  "term": "security testing",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A test type to determine the security of a component or system."
+ },
+ {
+  "term": "sequential development model",
+  "version": "Version 2",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A type of software development lifecycle model in which a complete system is developed in a linear way of several discrete and successive phases with no overlap between them."
+ },
+ {
+  "term": "service virtualization",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A technique to enable the delivery of virtual services which are deployed, accessed and managed remotely."
+ },
+ {
+  "term": "session-based test management",
+  "version": "Version 1",
+  "page": 41,
+  "abbr": [
+   "SBTM"
+  ],
+  "type": "Quality and testing",
+  "def": "A method for measuring and managing session-based testing."
+ },
+ {
+  "term": "session-based testing",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A test approach in which test activities are planned as test sessions."
+ },
+ {
+  "term": "severity",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "The degree of impact that a defect has on the development, testing or operation of a component or system."
+ },
+ {
+  "term": "shadow testing",
+  "version": "Version 1",
+  "page": 41,
+  "type": "Quality and testing",
+  "def": "A test type used to compare a new version of a component or system with the current version by running the former in the background."
+ },
+ {
+  "term": "shift left",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "shift right"
+  ],
+  "def": "A test approach to perform testing and quality assurance activities as early as possible in the software development lifecycle."
+ },
+ {
+  "term": "shift right",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "shift left",
+   "testing in production"
+  ],
+  "def": "A test approach to test a system continuously in production."
+ },
+ {
+  "term": "side-effects testing",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "def": "A test type to determine if executing a test object leads to unforeseen consequences."
+ },
+ {
+  "term": "sign change coverage",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "def": "The coverage of neurons activated with both positive and negative activation values in a neural network for a set of tests."
+ },
+ {
+  "term": "sign-sign coverage",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-11",
+  "def": "The coverage achieved if by changing the sign of each neuron it can be shown to individually cause one neuron in the next layer to change sign while all other neurons in the next layer do not change sign for a set of tests."
+ },
+ {
+  "term": "simulator",
+  "version": "Version 2",
+  "page": 42,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "seeAlso": [
+   "emulator"
+  ],
+  "def": "A component or system used during testing which behaves or operates like a given component or system."
+ },
+ {
+  "term": "smoke testing",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "def": "A test type to gain sufficient confidence that a test object is ready for planned testing."
+ },
+ {
+  "term": "societal and ethical risk mitigation",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "ref": "After ISO 25059",
+  "def": "The degree to which an AI-based system avoids risks to society arising from its operation."
+ },
+ {
+  "term": "software development lifecycle",
+  "version": "Version 1",
+  "page": 42,
+  "abbr": [
+   "SDLC"
+  ],
+  "type": "Quality and testing",
+  "synonyms": [
+   "lifecycle model"
+  ],
+  "def": "The activities performed at each phase in software development, and how they relate to one another logically and chronologically."
+ },
+ {
+  "term": "software lifecycle",
+  "version": "Version 1",
+  "page": 42,
+  "type": "Quality and testing",
+  "def": "The period of time that begins when a software product is conceived and ends when the software is no longer available for use. The software lifecycle typically includes a concept phase, requirements phase, design phase, implementation phase, test phase, installation and checkout phase, operation and maintenance phase, and sometimes, retirement phase. Note these phases may overlap or be performed iteratively."
+ },
+ {
+  "term": "software process improvement",
+  "version": "Version 1",
+  "page": 42,
+  "abbr": [
+   "SPI"
+  ],
+  "type": "Quality and testing",
+  "ref": "After CMMI",
+  "def": "A program of activities designed to improve the performance and maturity of the organization's software processes and the results of such a program."
+ },
+ {
+  "term": "software qualification test",
+  "version": "Version 1",
+  "page": 43,
+  "type": "Quality and testing",
+  "ref": "Automotive SPICE",
+  "def": "Testing performed on completed, integrated software to provide evidence for compliance with software requirements."
+ },
+ {
+  "term": "Software Usability Measurement Inventory",
+  "version": "Version 2",
+  "page": 43,
+  "abbr": [
+   "SUMI"
+  ],
+  "type": "Quality and testing",
+  "ref": "Kirakowski93",
+  "seeAlso": [
+   "Website Analysis and Measurement Inventory"
+  ],
+  "def": "A questionnaire-based usability testing tool that measures and benchmarks user experience."
+ },
+ {
+  "term": "software-in-the-loop",
+  "version": "Version 2",
+  "page": 43,
+  "abbr": [
+   "SiL"
+  ],
+  "type": "Quality and testing",
+  "ref": "Automotive SPICE",
+  "def": "A virtual test environment in which real software is tested."
+ },
+ {
+  "term": "source test case",
+  "version": "Version 1",
+  "page": 43,
+  "type": "Quality and testing",
+  "def": "A test case that passed and is used as the basis of follow-up test cases in metamorphic testing."
+ },
+ {
+  "term": "spike testing",
+  "version": "Version 1",
+  "page": 43,
+  "type": "Quality and testing",
+  "def": "Testing to determine the ability of a system to recover from sudden bursts of peak loads and return to a steady state."
+ },
+ {
+  "term": "standard-compliant test strategy",
+  "version": "Version 1",
+  "page": 43,
+  "type": "Quality and testing",
+  "def": "A test strategy whereby the test team follows a standard. Standards followed may be valid e.g., for a country (legislation standards), a business domain (domain standards), or internally (organizational standards)."
+ },
+ {
+  "term": "state transition testing",
+  "version": "Version 3",
+  "page": 43,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-4",
+  "synonyms": [
+   "finite state testing"
+  ],
+  "def": "A black-box test technique in which test conditions are state transitions or sequences of them."
+ },
+ {
+  "term": "statement coverage",
+  "version": "Version 3",
+  "page": 43,
+  "type": "Quality and testing",
+  "def": "The coverage of executable source statements."
+ },
+ {
+  "term": "statement testing",
+  "version": "Version 2",
+  "page": 43,
+  "type": "Quality and testing",
+  "def": "A white-box test technique in which test conditions are based on executable source statements."
+ },
+ {
+  "term": "static analysis",
+  "version": "Version 2",
+  "page": 43,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "seeAlso": [
+   "static testing"
+  ],
+  "def": "The automated process of evaluating a component or system without executing it, based on its form, structure, content, or documentation."
+ },
+ {
+  "term": "static application security testing",
+  "version": "Version 1",
+  "page": 43,
+  "abbr": [
+   "SAST"
+  ],
+  "type": "Quality and testing",
+  "ref": "After NIST.IR.7298",
+  "seeAlso": [
+   "dynamic application security testing",
+   "interactive application security testing",
+   "vulnerability"
+  ],
+  "def": "A type of static analysis that focuses on detecting vulnerabilities."
+ },
+ {
+  "term": "static testing",
+  "version": "Version 4",
+  "page": 44,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "dynamic testing",
+   "static analysis",
+   "review"
+  ],
+  "def": "A test approach that does not involve the execution of a test item."
+ },
+ {
+  "term": "stress testing",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "def": "A type of performance testing to evaluate a system or component at or beyond the limits of its anticipated or specified workloads, or with reduced availability of resources such as access to memory or servers."
+ },
+ {
+  "term": "structural coverage",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "Coverage measures based on the internal structure of a component or system."
+ },
+ {
+  "term": "structured scripting",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "A scripting technique that builds and utilizes a library of reusable (parts of) scripts."
+ },
+ {
+  "term": "stub",
+  "version": "Version 2",
+  "page": 44,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "mock"
+  ],
+  "def": "A type of test double providing predefined responses."
+ },
+ {
+  "term": "substantive testing",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "A test approach that evaluates if the actual outcomes or data produced by a system or process are within compliance."
+ },
+ {
+  "term": "summative evaluation",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "formative evaluation"
+  ],
+  "def": "A type of evaluation designed and used to gather conclusions about the quality of a component or system, especially when a substantial part of it has completed design."
+ },
+ {
+  "term": "synthetic test data",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "Test data created or generated without using production data."
+ },
+ {
+  "term": "system hardening",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "The step-by-step process of reducing the vulnerabilities of a system by applying a security policy and different layers of protection."
+ },
+ {
+  "term": "system integration testing",
+  "version": "Version 4",
+  "page": 44,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on the integration of systems."
+ },
+ {
+  "term": "system of systems",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "synonyms": [
+   "multi-system"
+  ],
+  "def": "Multiple heterogeneous, distributed systems that are embedded in networks at multiple levels and in multiple interconnected domains, addressing large-scale inter-disciplinary common problems and purposes, usually without a common management structure."
+ },
+ {
+  "term": "system qualification test",
+  "version": "Version 1",
+  "page": 44,
+  "type": "Quality and testing",
+  "ref": "Automotive SPICE",
+  "def": "Testing performed on the completed, integrated system of software components, hardware components, and mechanics to provide evidence for compliance with system requirements and that the complete system is ready for delivery."
+ },
+ {
+  "term": "system testing",
+  "version": "Version 2",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on verifying that a system as a whole meets specified requirements."
+ },
+ {
+  "term": "system throughput",
+  "version": "Version 1",
+  "page": 45,
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "The amount of data passing through a component or system in a given time period."
+ },
+ {
+  "term": "system under test",
+  "version": "Version 2",
+  "page": 45,
+  "abbr": [
+   "SUT"
+  ],
+  "type": "Quality and testing",
+  "def": "A type of test object that is a system."
+ },
+ {
+  "term": "System Usability Scale",
+  "version": "Version 1",
+  "page": 45,
+  "abbr": [
+   "SUS"
+  ],
+  "type": "Quality and testing",
+  "def": "A simple, ten-item attitude scale giving a global view of subjective assessments of usability."
+ },
+ {
+  "term": "Systematic Test and Evaluation Process",
+  "version": "Version 2",
+  "page": 45,
+  "abbr": [
+   "STEP"
+  ],
+  "type": "Quality and testing",
+  "def": "A structured testing methodology also used as a content-based model for improving the testing process. It does not require that improvements occur in a specific order."
+ },
+ {
+  "term": "technical review",
+  "version": "Version 3",
+  "page": 45,
+  "type": "Quality and testing",
+  "ref": "After IEEE 1028",
+  "seeAlso": [
+   "peer review"
+  ],
+  "def": "A formal review by technical experts that examine the quality of a work product and identify discrepancies from specifications and standards."
+ },
+ {
+  "term": "test",
+  "version": "Version 1",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "A set of one or more test cases."
+ },
+ {
+  "term": "test adaptation layer",
+  "version": "Version 1",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "The layer in a test automation architecture which provides the necessary code to adapt test scripts on an abstract level to the various components, configuration or interfaces of the SUT."
+ },
+ {
+  "term": "test analysis",
+  "version": "Version 2",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "The activity that identifies test conditions by analyzing the test basis."
+ },
+ {
+  "term": "test analyst",
+  "version": "Version 1",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "A person responsible for test analysis, test design, test implementation, and test execution, focusing on non-technical aspects of software."
+ },
+ {
+  "term": "test approach",
+  "version": "Version 3",
+  "page": 45,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test practice"
+  ],
+  "def": "The manner of implementing test tasks."
+ },
+ {
+  "term": "test architect",
+  "version": "Version 1",
+  "page": 45,
+  "type": "Quality and testing",
+  "def": "(1) A person who provides guidance and strategic direction for a test organization and for its relationship with other disciplines. (2) A person who defines the way testing is structured for a given system, including topics such as test tools and test data management."
+ },
+ {
+  "term": "test automation",
+  "version": "Version 3",
+  "page": 46,
+  "type": "Quality and testing",
+  "ref": "After ISO 2382",
+  "def": "The conversion of test activities to automated operation."
+ },
+ {
+  "term": "test automation approach",
+  "version": "Version 1",
+  "page": 46,
+  "type": "Quality and testing",
+  "def": "A test approach to automate test activities."
+ },
+ {
+  "term": "test automation architecture",
+  "version": "Version 2",
+  "page": 46,
+  "type": "Quality and testing",
+  "def": "An instantiation of the generic test automation architecture for a system."
+ },
+ {
+  "term": "test automation engineer",
+  "version": "Version 1",
+  "page": 46,
+  "abbr": [
+   "TAE"
+  ],
+  "type": "Quality and testing",
+  "def": "A person who is responsible for the design, implementation and maintenance of a test automation architecture as well as the technical evolution of the resulting test automation solution."
+ },
+ {
+  "term": "test automation framework",
+  "version": "Version 2",
+  "page": 46,
+  "abbr": [
+   "TAF"
+  ],
+  "type": "Quality and testing",
+  "def": "A set of test harnesses and test libraries for test automation."
+ },
+ {
+  "term": "test automation manager",
+  "version": "Version 1",
+  "page": 46,
+  "type": "Quality and testing",
+  "def": "A person who is responsible for the planning and supervision of the development and evolution of a test automation solution."
+ },
+ {
+  "term": "test automation solution",
+  "version": "Version 2",
+  "page": 46,
+  "abbr": [
+   "TAS"
+  ],
+  "type": "Quality and testing",
+  "def": "The implementation of a test automation architecture for a test automation assignment."
+ },
+ {
+  "term": "test automation strategy",
+  "version": "Version 2",
+  "page": 46,
+  "type": "Quality and testing",
+  "def": "A high-level description of how to achieve long-term objectives of test automation under given technological, organizational and economic conditions."
+ },
+ {
+  "term": "test basis",
+  "version": "Version 2",
+  "page": 46,
+  "type": "Quality and testing",
+  "ref": "After TMap",
+  "def": "The body of knowledge used as the basis for test analysis and test design."
+ },
+ {
+  "term": "test case",
+  "version": "Version 2",
+  "page": 46,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test step"
+  ],
+  "def": "A set of preconditions, inputs, actions (where applicable), expected results and postconditions, developed based on test conditions."
+ },
+ {
+  "term": "test case explosion",
+  "version": "Version 2",
+  "page": 46,
+  "type": "Quality and testing",
+  "def": "The disproportionate growth in test cases for a specific test technique for a growing size or complexity of the test basis."
+ },
+ {
+  "term": "test charter",
+  "version": "Version 3",
+  "page": 46,
+  "type": "Quality and testing",
+  "synonyms": [
+   "charter"
+  ],
+  "seeAlso": [
+   "exploratory testing"
+  ],
+  "def": "A mission statement that guides an exploratory test session."
+ },
+ {
+  "term": "test completion",
+  "version": "Version 2",
+  "page": 47,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test closure"
+  ],
+  "def": "The activity that makes testware available for later use, leaves test environments in a satisfactory condition and communicates the results of testing to relevant stakeholders."
+ },
+ {
+  "term": "test completion report",
+  "version": "Version 3",
+  "page": 47,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test summary report"
+  ],
+  "def": "A type of test report produced at completion milestones that provides an evaluation of the corresponding test items against exit criteria."
+ },
+ {
+  "term": "test condition",
+  "version": "Version 4",
+  "page": 47,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "synonyms": [
+   "test situation",
+   "test requirement",
+   "test idea"
+  ],
+  "def": "A testable aspect of a component or system that is intended to be tested."
+ },
+ {
+  "term": "test control",
+  "version": "Version 2",
+  "page": 47,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test management"
+  ],
+  "def": "The activity that develops and applies corrective actions to get a test project on track when it deviates from what was planned."
+ },
+ {
+  "term": "test cycle",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "def": "An instance of the test process against a single identifiable version of the test object."
+ },
+ {
+  "term": "test data",
+  "version": "Version 3",
+  "page": 47,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test dataset"
+  ],
+  "def": "Data needed for test execution."
+ },
+ {
+  "term": "test data management",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "def": "The process of providing the required test data for a component or system while ensuring compliance with legislation and standards."
+ },
+ {
+  "term": "test data preparation",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "def": "The activity to select data from existing databases or create, generate, manipulate and edit data for testing."
+ },
+ {
+  "term": "test data subsetting",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "def": "The process of extracting a consistent subset of production data for testing."
+ },
+ {
+  "term": "test design",
+  "version": "Version 3",
+  "page": 47,
+  "type": "Quality and testing",
+  "def": "The activity that derives and specifies test cases from test conditions."
+ },
+ {
+  "term": "test director",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test manager"
+  ],
+  "def": "A senior manager who manages test managers."
+ },
+ {
+  "term": "test double",
+  "version": "Version 1",
+  "page": 47,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "mock"
+  ],
+  "def": "A replacement component invoked by a test object to perform testing."
+ },
+ {
+  "term": "test environment",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "synonyms": [
+   "test bed",
+   "test rig"
+  ],
+  "def": "An environment containing hardware, instrumentation, simulators, software tools, and other support elements needed to perform a test."
+ },
+ {
+  "term": "test estimation",
+  "version": "Version 2",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "An approximation related to various aspects of testing."
+ },
+ {
+  "term": "test execution",
+  "version": "Version 2",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "The activity that runs a test on a component or system producing actual results."
+ },
+ {
+  "term": "test execution automation",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "The use of software, e.g., capture/playback tools, to control the execution of tests, the comparison of actual results to expected results, the setting up of test preconditions, and other test control and reporting functions."
+ },
+ {
+  "term": "test execution schedule",
+  "version": "Version 2",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "A schedule for the execution of test suites within a test cycle."
+ },
+ {
+  "term": "test fixture",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "The predefined data and test environment to test software in a repeatable manner."
+ },
+ {
+  "term": "test harness",
+  "version": "Version 2",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "A collection of drivers and test doubles needed to execute a test suite."
+ },
+ {
+  "term": "test heuristic",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "A heuristic that supports testing."
+ },
+ {
+  "term": "test histogram",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "A visual representation that shows the distribution of test results."
+ },
+ {
+  "term": "test hook",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "A customized software interface that enables automated testing of a test object."
+ },
+ {
+  "term": "test implementation",
+  "version": "Version 3",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "The activity that prepares the testware needed for test execution."
+ },
+ {
+  "term": "test infrastructure",
+  "version": "Version 1",
+  "page": 48,
+  "type": "Quality and testing",
+  "def": "The test environments, test tools, office environment and procedures needed to perform testing."
+ },
+ {
+  "term": "test item",
+  "version": "Version 2",
+  "page": 48,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test object"
+  ],
+  "def": "A part of a test object used in the test process."
+ },
+ {
+  "term": "test leader",
+  "version": "Version 1",
+  "page": 49,
+  "type": "Quality and testing",
+  "synonyms": [
+   "lead tester"
+  ],
+  "seeAlso": [
+   "test manager"
+  ],
+  "def": "The person who reports to the test manager on large projects and is responsible for project management of a particular test level or a particular set of test activities."
+ },
+ {
+  "term": "test level",
+  "version": "Version 2",
+  "page": 49,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test stage"
+  ],
+  "def": "A specific instantiation of a test process."
+ },
+ {
+  "term": "test log",
+  "version": "Version 1",
+  "page": 49,
+  "type": "Quality and testing",
+  "ref": "ISO 24765",
+  "synonyms": [
+   "test record",
+   "test run log"
+  ],
+  "def": "A chronological record of relevant details about test execution."
+ },
+ {
+  "term": "test management",
+  "version": "Version 2",
+  "page": 49,
+  "type": "Quality and testing",
+  "ref": "ISO 29119-1",
+  "seeAlso": [
+   "test control",
+   "test monitoring"
+  ],
+  "def": "The process of planning, scheduling, estimating, monitoring, reporting, controlling, and completing test activities."
+ },
+ {
+  "term": "test manager",
+  "version": "Version 2",
+  "page": 49,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test director",
+   "test leader",
+   "Agile test leader"
+  ],
+  "def": "The person responsible for managing test activities, test resources, and evaluating the test object."
+ },
+ {
+  "term": "Test Maturity Model integration",
+  "version": "Version 1",
+  "page": 49,
+  "abbr": [
+   "TMMi"
+  ],
+  "type": "Quality and testing",
+  "def": "A five-level staged framework for test process improvement, related to the Capability Maturity Model Integration (CMMI), that describes the key elements of an effective test process."
+ },
+ {
+  "term": "test mission",
+  "version": "Version 1",
+  "page": 49,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test policy"
+  ],
+  "def": "The purpose of testing for an organization, often documented as part of the test policy."
+ },
+ {
+  "term": "test mnemonic",
+  "version": "Version 1",
+  "page": 49,
+  "type": "Quality and testing",
+  "def": "A memory aid in the form of an abbreviation used to help remember key concepts or test practices."
+ },
+ {
+  "term": "test model",
+  "version": "Version 1",
+  "page": 49,
+  "type": "Quality and testing",
+  "def": "A model describing testware that is used for testing a component or a system under test."
+ },
+ {
+  "term": "test monitoring",
+  "version": "Version 3",
+  "page": 49,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test management"
+  ],
+  "def": "The activity that checks the status of testing activities, identifies any variances from planned or expected, and reports status to stakeholders."
+ },
+ {
+  "term": "test object",
+  "version": "Version 2",
+  "page": 49,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test item"
+  ],
+  "def": "The work product to be tested."
+ },
+ {
+  "term": "test objective",
+  "version": "Version 3",
+  "page": 50,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test goal"
+  ],
+  "def": "The purpose for testing."
+ },
+ {
+  "term": "test oracle",
+  "version": "Version 2",
+  "page": 50,
+  "type": "Quality and testing",
+  "ref": "After Adrion",
+  "synonyms": [
+   "oracle"
+  ],
+  "def": "A source to determine an expected result."
+ },
+ {
+  "term": "test plan",
+  "version": "Version 3",
+  "page": 50,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "seeAlso": [
+   "master test plan",
+   "level test plan",
+   "test scope"
+  ],
+  "def": "Documentation that describes test objectives, means and schedule for achieving test coordination."
+ },
+ {
+  "term": "test planning",
+  "version": "Version 1",
+  "page": 50,
+  "type": "Quality and testing",
+  "def": "The activity of establishing or updating a test plan."
+ },
+ {
+  "term": "test point analysis",
+  "version": "Version 1",
+  "page": 50,
+  "abbr": [
+   "TPA"
+  ],
+  "type": "Quality and testing",
+  "ref": "TMap",
+  "def": "A formula-based test estimation technique based on function point analysis."
+ },
+ {
+  "term": "test policy",
+  "version": "Version 1",
+  "page": 50,
+  "type": "Quality and testing",
+  "synonyms": [
+   "organizational test policy"
+  ],
+  "seeAlso": [
+   "test mission"
+  ],
+  "def": "High-level documentation describing the principles, approach and major objectives of the organization regarding testing."
+ },
+ {
+  "term": "test practice",
+  "version": "Version 1",
+  "page": 50,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test approach"
+  ],
+  "def": "The expected way of performing test activities."
+ },
+ {
+  "term": "test procedure",
+  "version": "Version 1",
+  "page": 50,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A sequence of test cases in execution order and any associated actions that may be required to set up the initial preconditions and any wrap-up activities after execution."
+ },
+ {
+  "term": "test process",
+  "version": "Version 3",
+  "page": 50,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "A set of test activities performed to achieve a test objective."
+ },
+ {
+  "term": "test process group",
+  "version": "Version 2",
+  "page": 50,
+  "abbr": [
+   "TPG"
+  ],
+  "type": "Quality and testing",
+  "ref": "After CMMI",
+  "def": "A collection of specialists who facilitate the definition, maintenance, and improvement of the test processes used by an organization."
+ },
+ {
+  "term": "test process improvement",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "ref": "After CMMI",
+  "def": "A program of activities undertaken to improve the performance and maturity of the organization's test processes."
+ },
+ {
+  "term": "test process improvement manifesto",
+  "version": "Version 2",
+  "page": 51,
+  "type": "Quality and testing",
+  "ref": "Veenendaal08",
+  "def": "A statement that echoes the Agile manifesto, and defines values for improving the test process."
+ },
+ {
+  "term": "test progress",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "The progress of testing against a baseline."
+ },
+ {
+  "term": "test progress report",
+  "version": "Version 4",
+  "page": 51,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test status report"
+  ],
+  "def": "A type of periodic test report that includes the progress of test activities against a baseline, risks, and alternatives requiring a decision."
+ },
+ {
+  "term": "test pyramid",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "A graphical model representing the relationship of the amount of testing per level, with more at the bottom than at the top."
+ },
+ {
+  "term": "test report",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "Documentation summarizing testing and test results."
+ },
+ {
+  "term": "test reporting",
+  "version": "Version 2",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "The activity that consolidates test monitoring information and evaluates whether test objectives have been reached to inform stakeholders."
+ },
+ {
+  "term": "test result",
+  "version": "Version 2",
+  "page": 51,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "synonyms": [
+   "outcome",
+   "test outcome",
+   "result"
+  ],
+  "def": "The status of the execution of a test."
+ },
+ {
+  "term": "test run",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "The execution of a test suite on a specific version of the test object."
+ },
+ {
+  "term": "test schedule",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "A list of activities, tasks, and milestones of the test process, their intended start and finish dates and interdependencies."
+ },
+ {
+  "term": "test scope",
+  "version": "Version 1",
+  "page": 51,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test plan"
+  ],
+  "def": "A description of the test object and its features to be tested."
+ },
+ {
+  "term": "test script",
+  "version": "Version 2",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "A sequence of instructions for the execution of a test."
+ },
+ {
+  "term": "test selection criteria",
+  "version": "Version 2",
+  "page": 51,
+  "type": "Quality and testing",
+  "def": "The criteria used to derive and/or select test cases to achieve an acceptable size of a test."
+ },
+ {
+  "term": "test session",
+  "version": "Version 1",
+  "page": 52,
+  "type": "Quality and testing",
+  "def": "An uninterrupted period of time spent in executing tests."
+ },
+ {
+  "term": "test smell",
+  "version": "Version 1",
+  "page": 52,
+  "type": "Quality and testing",
+  "def": "An aspect of the testware that suggests potential problems, inefficiencies, or risks related to this testware."
+ },
+ {
+  "term": "test specification",
+  "version": "Version 2",
+  "page": 52,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "The complete documentation of the test design, test cases, and test scripts for a specific test item."
+ },
+ {
+  "term": "test step",
+  "version": "Version 1",
+  "page": 52,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test case"
+  ],
+  "def": "A single interaction between an actor and a test object consisting of an input, an action, and an expected result."
+ },
+ {
+  "term": "test strategy",
+  "version": "Version 4",
+  "page": 52,
+  "type": "Quality and testing",
+  "def": "A description of how to perform testing to reach test objectives under given circumstances."
+ },
+ {
+  "term": "test suite",
+  "version": "Version 3",
+  "page": 52,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test set",
+   "test case suite"
+  ],
+  "def": "A set of test scripts or test procedures to be executed in a specific test run."
+ },
+ {
+  "term": "test technique",
+  "version": "Version 3",
+  "page": 52,
+  "type": "Quality and testing",
+  "synonyms": [
+   "test design technique"
+  ],
+  "def": "A procedure used to define test conditions, design test cases, and specify test data."
+ },
+ {
+  "term": "test type",
+  "version": "Version 2",
+  "page": 52,
+  "type": "Quality and testing",
+  "ref": "After TMap",
+  "def": "A group of test activities based on specific test objectives aimed at specific characteristics of a component or system."
+ },
+ {
+  "term": "test-driven development",
+  "version": "Version 2",
+  "page": 52,
+  "abbr": [
+   "TDD"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test-first approach"
+  ],
+  "def": "A software development technique in which the test cases are developed, automated and then the software is developed incrementally to pass those test cases."
+ },
+ {
+  "term": "test-first approach",
+  "version": "Version 1",
+  "page": 52,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "test-driven development"
+  ],
+  "def": "An approach to software development in which the test cases are designed and implemented before the associated component or system is developed."
+ },
+ {
+  "term": "testability",
+  "version": "Version 3",
+  "page": 52,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "maintainability"
+  ],
+  "def": "The degree to which test conditions can be established for a component or system, and tests can be performed to determine whether those test conditions have been met."
+ },
+ {
+  "term": "testboarding",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "A visualization technique that maps main and alternative scenarios per functionality that should be tested."
+ },
+ {
+  "term": "tester",
+  "version": "Version 2",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "A person who performs testing."
+ },
+ {
+  "term": "testing",
+  "version": "Version 3",
+  "page": 53,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "quality control"
+  ],
+  "def": "The process within the software development lifecycle that evaluates the quality of a component or system and related work products."
+ },
+ {
+  "term": "testing capability",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "quality capability"
+  ],
+  "def": "The abilities an organization needs to accomplish its test objectives."
+ },
+ {
+  "term": "testing for bias",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "A test type to detect bias in input data, an AI model, or an AI-based system."
+ },
+ {
+  "term": "testing in production",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "post-release testing",
+   "shift right"
+  ],
+  "def": "A test level that focuses on validating a system in a production environment."
+ },
+ {
+  "term": "testing quadrants",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "A classification model of test types/test levels in four quadrants, relating them to two dimensions of test objectives: supporting the product team versus critiquing the product, and technology-facing versus business-facing."
+ },
+ {
+  "term": "testware",
+  "version": "Version 2",
+  "page": 53,
+  "type": "Quality and testing",
+  "ref": "After ISO 29119-1",
+  "def": "Work products produced during the test process for use in planning, designing, executing, evaluating and reporting on testing."
+ },
+ {
+  "term": "think aloud usability testing",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "A usability testing technique where test participants share their thoughts with the moderator and observers by thinking aloud while they solve usability test tasks. Think aloud is useful to understand the test participant."
+ },
+ {
+  "term": "think time",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "The amount of time required by a user to determine and execute the next action in a sequence of actions."
+ },
+ {
+  "term": "threshold coverage",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "The coverage of neurons exceeding a threshold activation value in a neural network for a set of tests."
+ },
+ {
+  "term": "time behavior",
+  "version": "Version 1",
+  "page": 53,
+  "type": "Quality and testing",
+  "def": "The degree to which a component or system can perform its required functions within required response times, processing times and throughput rates."
+ },
+ {
+  "term": "tissue tester",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A tester outside an Agile team having no experience with the component or system who tests it to provide early feedback before planned testing or development continues."
+ },
+ {
+  "term": "Total Quality Management",
+  "version": "Version 2",
+  "page": 54,
+  "abbr": [
+   "TQM"
+  ],
+  "type": "Quality and testing",
+  "ref": "After ISO 24765",
+  "def": "An organization-wide management approach to quality based on employee participation to achieve long-term success through customer satisfaction."
+ },
+ {
+  "term": "tour",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A set of exploratory tests organized around a special focus."
+ },
+ {
+  "term": "TPI Next",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A continuous business-driven framework for test process improvement that describes the key elements of an effective and efficient test process."
+ },
+ {
+  "term": "traceability",
+  "version": "Version 3",
+  "page": 54,
+  "type": "Quality and testing",
+  "ref": "IREB Glossary",
+  "def": "The ability to establish explicit relationships between related work products or items within work products."
+ },
+ {
+  "term": "traceability matrix",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A matrix which correlates work products or items within work products to determine the coverage achieved."
+ },
+ {
+  "term": "transcendent quality",
+  "version": "Version 2",
+  "page": 54,
+  "type": "Quality and testing",
+  "ref": "After Garvin",
+  "def": "A view of quality based on the perception and feeling of individuals."
+ },
+ {
+  "term": "transparency",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "ref": "After ISO 25059",
+  "def": "The degree to which appropriate information about an AI-based system is communicated to relevant stakeholders."
+ },
+ {
+  "term": "unit test framework",
+  "version": "Version 2",
+  "page": 54,
+  "type": "Quality and testing",
+  "ref": "After Graham",
+  "def": "A tool that provides an environment for testing a unit in isolation."
+ },
+ {
+  "term": "unit testing",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A test level that focuses on evaluating the smallest part of code testable in isolation."
+ },
+ {
+  "term": "usability",
+  "version": "Version 3",
+  "page": 54,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "user interface aesthetics",
+   "operability",
+   "appropriateness recognizability",
+   "interaction capability"
+  ],
+  "def": "The degree to which a component or system can be used by specified users to achieve specified goals in a specified context of use."
+ },
+ {
+  "term": "usability evaluation",
+  "version": "Version 1",
+  "page": 54,
+  "type": "Quality and testing",
+  "def": "A process through which information about the usability of a system is gathered in order to improve the system (known as formative evaluation) or to assess the merit or worth of a system (known as summative evaluation)."
+ },
+ {
+  "term": "usability lab",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A test facility in which unintrusive observation of participant reactions and responses to software takes place."
+ },
+ {
+  "term": "usability requirement",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A requirement on the usability of a component or system."
+ },
+ {
+  "term": "usability test participant",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A representative user who solves typical tasks in a usability test."
+ },
+ {
+  "term": "usability test script",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A document specifying a sequence of actions for the execution of a usability test. It is used by the moderator to keep track of briefing and pre- session interview questions, usability test tasks, and post-session interview questions."
+ },
+ {
+  "term": "usability test session",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A test session in usability testing in which a usability test participant is executing tests, moderated by a moderator and observed by a number of observers."
+ },
+ {
+  "term": "usability test task",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A usability test execution activity specified by the moderator that needs to be accomplished by a usability test participant within a given period of time."
+ },
+ {
+  "term": "usability testing",
+  "version": "Version 2",
+  "page": 55,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "Testing to evaluate the degree to which the system can be used by specified users with effectiveness, efficiency and satisfaction in a specified context of use."
+ },
+ {
+  "term": "use case testing",
+  "version": "Version 3",
+  "page": 55,
+  "type": "Quality and testing",
+  "def": "A black-box test technique in which test cases are designed to exercise use case behaviors."
+ },
+ {
+  "term": "user acceptance testing",
+  "version": "Version 4",
+  "page": 55,
+  "abbr": [
+   "UAT"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "acceptance testing"
+  ],
+  "def": "A type of acceptance testing performed to determine if intended users accept the system."
+ },
+ {
+  "term": "user controllability",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "ref": "After ISO 25059",
+  "def": "The degree to which a user can intervene in a system’s functioning in a timely manner."
+ },
+ {
+  "term": "user error protection",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "ref": "After ISO 25010",
+  "def": "The degree to which a component or system protects users against making errors."
+ },
+ {
+  "term": "user experience",
+  "version": "Version 1",
+  "page": 55,
+  "type": "Quality and testing",
+  "ref": "ISO 9241-210",
+  "def": "A person's perceptions and responses resulting from the use or anticipated use of a software product."
+ },
+ {
+  "term": "user interface",
+  "version": "Version 1",
+  "page": 56,
+  "abbr": [
+   "UI"
+  ],
+  "type": "Quality and testing",
+  "def": "All components of a system that provide information and controls for the user to accomplish specific tasks with the system."
+ },
+ {
+  "term": "user interface aesthetics",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "ref": "ISO 25010",
+  "synonyms": [
+   "attractiveness"
+  ],
+  "seeAlso": [
+   "usability"
+  ],
+  "def": "The degree to which a user interface enables pleasing and satisfying interaction for the user."
+ },
+ {
+  "term": "user interface guideline",
+  "version": "Version 1",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "A low-level, specific rule or recommendation for user interface design that leaves little room for interpretation so designers implement it similarly. It is often used to ensure consistency in the appearance and behavior of the user interface of the systems produced by an organization."
+ },
+ {
+  "term": "user story testing",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "user story"
+  ],
+  "def": "A black-box test technique in which test conditions are the acceptance criteria of user stories."
+ },
+ {
+  "term": "user survey",
+  "version": "Version 1",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "A usability evaluation whereby a representative sample of users are asked to report subjective evaluation into a questionnaire based on their experience in using a component or system."
+ },
+ {
+  "term": "user-agent based testing",
+  "version": "Version 1",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "A test type in which a test client is used to switch the user agent string and identify itself as a different client while executing test suites."
+ },
+ {
+  "term": "user-based quality",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "ref": "After Garvin",
+  "def": "A view of quality measured by the degree that the needs, wants, and desires of a user are met."
+ },
+ {
+  "term": "V-model",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "A sequential software development lifecycle model describing a one-for-one relationship between major phases of software development from business requirements specification to delivery, and corresponding test levels from acceptance testing to component testing."
+ },
+ {
+  "term": "validation",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "Confirmation by examination that a work product matches a stakeholder's needs."
+ },
+ {
+  "term": "value change coverage",
+  "version": "Version 1",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "The coverage of neurons activated where their activation values differ by more than a change amount in the neural network for a set of tests."
+ },
+ {
+  "term": "value-based quality",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "ref": "After Garvin",
+  "def": "A view of quality measured by the ratio of the cost to the value received from a product or service."
+ },
+ {
+  "term": "verification",
+  "version": "Version 2",
+  "page": 56,
+  "type": "Quality and testing",
+  "def": "The process of confirming that a work product fulfills its specification."
+ },
+ {
+  "term": "vibe testing",
+  "version": "Version 1",
+  "page": 57,
+  "type": "Quality and testing",
+  "def": "A test approach in which AI tests a component or system based on natural language descriptions of desired user experiences."
+ },
+ {
+  "term": "virtual test environment",
+  "version": "Version 1",
+  "page": 57,
+  "type": "Quality and testing",
+  "ref": "ISO 29119-11",
+  "def": "A test environment in which one or more parts are digitally simulated."
+ },
+ {
+  "term": "virtual user",
+  "version": "Version 1",
+  "page": 57,
+  "type": "Quality and testing",
+  "def": "A simulation of activities performed according to a user operational profile."
+ },
+ {
+  "term": "visual testing",
+  "version": "Version 1",
+  "page": 57,
+  "type": "Quality and testing",
+  "def": "A test type that uses image recognition to interact with GUI objects."
+ },
+ {
+  "term": "vulnerability",
+  "version": "Version 3",
+  "page": 57,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "cross-site scripting",
+   "dynamic application security testing",
+   "static application security testing",
+   "fuzz testing",
+   "penetration testing",
+   "weakness"
+  ],
+  "def": "A weakness in a component or system or its use that can be exercised and can result in harm."
+ },
+ {
+  "term": "vulnerability scanning",
+  "version": "Version 1",
+  "page": 57,
+  "type": "Quality and testing",
+  "def": "A type of static analysis that detects vulnerabilities."
+ },
+ {
+  "term": "walkthrough",
+  "version": "Version 3",
+  "page": 57,
+  "type": "Quality and testing",
+  "ref": "After ISO 20246",
+  "synonyms": [
+   "structured walkthrough"
+  ],
+  "seeAlso": [
+   "peer review"
+  ],
+  "def": "A type of formal review in which an author leads members of the review through a work product and the members ask questions and make comments."
+ },
+ {
+  "term": "weakness",
+  "version": "Version 2",
+  "page": 57,
+  "type": "Quality and testing",
+  "seeAlso": [
+   "vulnerability"
+  ],
+  "def": "A condition that may lead to undesirable behavior."
+ },
+ {
+  "term": "Web Content Accessibility Guidelines",
+  "version": "Version 1",
+  "page": 57,
+  "abbr": [
+   "WCAG"
+  ],
+  "type": "Quality and testing",
+  "def": "A part of a series of web accessibility guidelines published by the Web Accessibility Initiative (WAI) of the World Wide Web Consortium (W3C), the main international standards organization for the internet. They consist of a set of guidelines for making content accessible, primarily for people with disabilities."
+ },
+ {
+  "term": "Website Analysis and Measurement Inventory",
+  "version": "Version 2",
+  "page": 57,
+  "abbr": [
+   "WAMMI"
+  ],
+  "type": "Quality and testing",
+  "seeAlso": [
+   "Software Usability Measurement Inventory"
+  ],
+  "def": "A commercial website analysis service providing a questionnaire for measuring user experience and assessing delivery of business goals online."
+ },
+ {
+  "term": "white-box test technique",
+  "version": "Version 3",
+  "page": 57,
+  "type": "Quality and testing",
+  "synonyms": [
+   "white-box test design technique",
+   "structure-based test technique"
+  ],
+  "def": "A test technique based on the internal structure of a component or system."
+ },
+ {
+  "term": "white-box testing",
+  "version": "Version 2",
+  "page": 58,
+  "type": "Quality and testing",
+  "synonyms": [
+   "clear-box testing",
+   "code-based testing",
+   "glass-box testing",
+   "logic-coverage testing",
+   "logic-driven testing",
+   "structural testing",
+   "structure-based testing"
+  ],
+  "def": "A test approach based on the internal structure of a component or system."
+ },
+ {
+  "term": "wild pointer",
+  "version": "Version 1",
+  "page": 58,
+  "type": "Quality and testing",
+  "def": "A pointer that references a location that is out of scope for that pointer or that does not exist."
+ }
+]

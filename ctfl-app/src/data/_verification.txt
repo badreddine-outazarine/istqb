@@ -1,0 +1,3 @@
+LO 4.1.1 differs: map="K2 Distinguish black-box, white-box and experience-based test techniques" pdf="K2 Distinguish black-box test techniques, white-box test techniques and experience-based test techniques"
+Exam checks passed.
+Unofficial checks passed.

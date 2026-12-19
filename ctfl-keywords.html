@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CTFL v4.0.1 – Keywords from the syllabus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF1F4; --surface:#FFFFFF; --ink:#1B2836; --muted:#56657A; --line:#CBD4DD; --soft:#E3E9EE;
+  --c1:#2F6FB0; --c2:#2E8C7E; --c3:#7A5BB5; --c4:#C2412F; --c5:#B07A12; --c6:#5E6B78;
+  --known:#2E8C5A; --warn:#9A5B00; --warnbg:#FFF1DA; --accent:#1F4E7A;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131B24; --surface:#1C2733; --ink:#E6EDF3; --muted:#9AAABB; --line:#33424F; --soft:#24313E;
+    --c1:#5E9BDA; --c2:#4DB5A4; --c3:#A58BDD; --c4:#E8705C; --c5:#D9A440; --c6:#8E9BA8;
+    --known:#4CC184; --warn:#F0B45A; --warnbg:#3A2C14; --accent:#8DBBE6;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131B24; --surface:#1C2733; --ink:#E6EDF3; --muted:#9AAABB; --line:#33424F; --soft:#24313E;
+  --c1:#5E9BDA; --c2:#4DB5A4; --c3:#A58BDD; --c4:#E8705C; --c5:#D9A440; --c6:#8E9BA8;
+  --known:#4CC184; --warn:#F0B45A; --warnbg:#3A2C14; --accent:#8DBBE6;
+  color-scheme: dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:0 0 .4em}
+.lead{color:var(--muted);margin:0 0 10px;max-width:66ch}
+.lead a{color:var(--accent)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9rem;color:var(--muted);margin:10px 0 22px}
+
+.bar{background:var(--surface);border-radius:12px;padding:14px;display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;background:var(--soft);border-radius:9px;padding:3px}
+.seg button{font:inherit;font-size:.92rem;border:0;background:none;color:var(--ink);padding:6px 14px;border-radius:7px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--surface);font-weight:700;box-shadow:0 0 0 1px var(--line)}
+.chip{font:inherit;font-size:.88rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 12px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0E1620}}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#0E1620}
+input[type=search]{font:inherit;font-size:.95rem;flex:1;min-width:180px;padding:8px 12px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.count{font-size:.9rem;color:var(--muted)}
+.prog{height:8px;background:var(--soft);border-radius:4px;overflow:hidden;flex:1;min-width:120px}
+.prog span{display:block;height:100%;background:var(--known);transition:width .25s}
+
+.list{margin-top:18px;display:grid;gap:10px}
+.card{background:var(--surface);border-radius:12px;padding:16px 18px;border-left:6px solid var(--c)}
+.card.known{opacity:.72}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.term{font-size:1.2rem;font-weight:700;margin:0;flex:1;min-width:12ch}
+.badge{font-size:.76rem;font-weight:700;padding:1px 8px;border-radius:6px;color:#fff;background:var(--c)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .badge{color:#0E1620}}
+:root[data-theme="dark"] .badge{color:#0E1620}
+.nodef{font-size:.78rem;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--warnbg);color:var(--warn)}
+blockquote{margin:10px 0 0;padding:0 0 0 12px;border-left:2px solid var(--line)}
+blockquote p{margin:0}
+blockquote ul{margin:4px 0 0;padding-left:20px}
+.pg{font-size:.8rem;color:var(--muted);margin-top:2px}
+.mark{font:inherit;font-size:.85rem;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:3px 10px;cursor:pointer;white-space:nowrap}
+.card.known .mark{border-color:var(--known);color:var(--known);font-weight:700}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+
+/* flashcards */
+.fc{margin-top:18px}
+.flash{background:var(--surface);border-radius:16px;border-top:8px solid var(--c);min-height:300px;padding:26px 24px;cursor:pointer;display:flex;flex-direction:column;justify-content:center}
+.flash .front{text-align:center}
+.flash .front .term{font-size:clamp(1.6rem,5vw,2.3rem);display:block}
+.flash .hint{color:var(--muted);font-size:.9rem;margin-top:12px}
+.flash .back .term{font-size:1.3rem}
+.fcnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:14px}
+.btn{font:inherit;font-size:.95rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:9px 16px;cursor:pointer}
+.btn.yes{background:var(--known);border-color:var(--known);color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.yes{color:#0E1620}}
+:root[data-theme="dark"] .btn.yes{color:#0E1620}
+.btn.no{border-color:var(--c4);color:var(--c4);font-weight:700}
+.foot{margin-top:30px;font-size:.85rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CTFL v4.0.1 keywords, in the syllabus’s own words</h1>
+  <p class="lead">These are all 97 keywords the syllabus says you must remember. The syllabus has no glossary, so under each keyword you see the exact sentences from the syllabus that explain it, with the page number. Nothing is rewritten.</p>
+  <p class="lead">Keywords marked “No direct definition” are only used in the syllabus, not defined. For their official short definition, see the ISTQB Glossary at <a href="https://glossary.istqb.org" target="_blank" rel="noopener">glossary.istqb.org</a>.</p>
+  <div class="legend"><span><span class="nodef">No direct definition</span> closest sentences from the syllabus</span><span>Tap “I know it” when you can explain a word without looking.</span></div>
+
+  <div class="bar">
+    <div class="row">
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" data-mode="list" aria-pressed="true">List</button>
+        <button type="button" data-mode="cards" aria-pressed="false">Flashcards</button>
+      </div>
+      <div class="seg" role="group" aria-label="Show">
+        <button type="button" data-show="all" aria-pressed="true">All</button>
+        <button type="button" data-show="learn" aria-pressed="false">Still learning</button>
+        <button type="button" data-show="known" aria-pressed="false">Known</button>
+      </div>
+    </div>
+    <div class="row" id="chaps" role="group" aria-label="Chapter"></div>
+    <div class="row">
+      <input type="search" id="q" placeholder="Search a word…" aria-label="Search keywords">
+    </div>
+    <div class="row"><div class="prog"><span id="progbar"></span></div><span class="count" id="progtxt"></span></div>
+  </div>
+
+  <div id="view"></div>
+
+  <p class="foot">Source: ISTQB® Certified Tester Foundation Level Syllabus v4.0.1 (2024), © International Software Testing Qualifications Board. Extracts for non-commercial personal study. Your “known” marks stay in this browser only.</p>
+</div>
+<script>
+const TERMS = [
+// [chapters, term, kind, [[page, text], ...]]   kind: d = the syllabus explains it, c = no direct definition
+[[1,4],"coverage","c",[[20,"Accurate traceability supports coverage evaluation, so it is very useful if measurable coverage criteria are defined in the test basis."],[40,"Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage."]]],
+[[1],"debugging","d",[[16,"When dynamic testing (see chapter 4) triggers a failure, debugging is concerned with finding causes of this failure (defects), analyzing these causes, and eliminating them."],[16,"When static testing identifies a defect, debugging is concerned with removing it."]]],
+[[1],"defect","d",[[17,"Human beings make errors (mistakes), which produce defects (faults, bugs), which in turn may result in failures."],[17,"Defects can be found in documentation, such as a requirements specification or a test script, in source code, or in a supporting work product such as a build file."]]],
+[[1],"error","d",[[17,"Human beings make errors (mistakes), which produce defects (faults, bugs), which in turn may result in failures."],[17,"Humans make errors for various reasons, such as time pressure, complexity of work products, processes, infrastructure or interactions, or simply because they are tired or lack adequate training."]]],
+[[1],"failure","d",[[17,"If a defect in code is executed, the system may fail to do what it should do, or do something it shouldn’t, causing a failure."],[17,"Errors and defects are not the only cause of failures."],[17,"Failures can also be caused by environmental conditions, such as when radiation or electromagnetic fields cause defects in firmware."]]],
+[[1],"quality","c",[[15,"Software testing assesses software quality and helps reducing the risk of software failure in operation."]]],
+[[1],"quality assurance","d",[[17,"QA is a process-oriented, preventive approach that focuses on the implementation and improvement of processes."],[17,"QA applies to both the development and testing processes, and is the responsibility of everyone on a project."]]],
+[[1],"root cause","d",[[17,"A root cause is a fundamental reason for the occurrence of a problem (e.g., a situation that leads to an error)."]]],
+[[1],"test analysis","d",[[19,"Test analysis includes analyzing the test basis to identify testable features."],[19,"Test analysis answers the question “what to test?” in terms of measurable coverage criteria."]]],
+[[1],"test basis","c",[[19,"Test analysis includes analyzing the test basis to identify testable features."],[19,"The test basis and the test object are also evaluated to identify defects they may contain and to assess their testability."]]],
+[[1],"test case","c",[[19,"Test design includes elaborating the test conditions into test cases and other testware (e.g., test charters)."],[39,"Test techniques help to develop a relatively small, but sufficient, set of test cases in a systematic way."]]],
+[[1],"test completion","d",[[19,"Test completion usually occurs at project milestones (e.g., release, end of iteration, test level completion)."],[19,"A test completion report is created and communicated to the stakeholders."]]],
+[[1],"test condition","c",[[19,"Associated test conditions are defined and prioritized, taking the related risks and risk levels into account (see section 5.2)."],[45,"From this perspective, acceptance criteria may be viewed as the test conditions that should be exercised by the tests."]]],
+[[1,5],"test control","d",[[19,"Test control involves taking the actions necessary to meet the test objectives."],[53,"Test control uses the information from test monitoring to provide, in a form of the control directives, guidance and the necessary corrective actions to achieve the most effective and efficient testing."]]],
+[[1],"test data","c",[[19,"Test design also includes defining the test data requirements, designing the test environment and identifying the necessary infrastructure and tools."],[19,"Test implementation includes creating or acquiring the testware necessary for test execution (e.g., test data)."]]],
+[[1],"test design","d",[[19,"Test design includes elaborating the test conditions into test cases and other testware (e.g., test charters)."],[19,"Test design answers the question “how to test?”."]]],
+[[1],"test execution","d",[[19,"Test execution includes running the tests in accordance with the test execution schedule (test runs)."],[19,"Actual test results are compared with the expected results."]]],
+[[1],"test implementation","d",[[19,"Test implementation includes creating or acquiring the testware necessary for test execution (e.g., test data)."],[19,"Test cases can be organized into test procedures, which are often assembled into test suites."]]],
+[[1,5],"test monitoring","d",[[19,"Test monitoring involves the ongoing checking of all test activities and the comparison of actual progress against the plan."],[53,"Test monitoring is concerned with gathering information about testing."]]],
+[[1,2],"test object","d",[[15,"Software testing is a set of activities to discover defects and evaluate the quality of software work products."],[15,"These work products, when being tested, are known as test objects."]]],
+[[1],"test objective","c",[[15,"The typical test objectives are: • Evaluating work products such as requirements, user stories, designs, and code • Causing failures and finding defects • Ensuring required coverage of a test object • Reducing the risk level of inadequate software quality • Verifying whether specified requirements have been fulfilled • Verifying that a test object complies with contractual, legal, and regulatory requirements • Providing information to stakeholders to allow them to make informed decisions • Building confidence in the quality of the test object • Validating whether the test object is complete and works as expected by the stakeholders"]]],
+[[1,5],"test planning","d",[[18,"Test planning consists of defining the test objectives and then selecting an approach that best achieves the objectives within the constraints imposed by the overall context."]]],
+[[1],"test procedure","c",[[19,"Test cases can be organized into test procedures, which are often assembled into test suites."],[19,"Test procedures are prioritized and arranged within a test execution schedule for efficient test execution (see section 5.1.5)."]]],
+[[1],"test process","d",[[18,"Testing is context dependent, but, at a high level, there are common sets of test activities without which testing is less likely to achieve test objectives."],[18,"These sets of test activities form a test process."]]],
+[[1],"test result","c",[[19,"Actual test results are compared with the expected results."],[19,"The test results are logged."]]],
+[[1],"testing","d",[[15,"Software testing is a set of activities to discover defects and evaluate the quality of software work products."],[15,"Dynamic testing involves the execution of software, while static testing does not."]]],
+[[1],"testware","d",[[20,"Testware is created as output work products from the test activities described in section 1.4.1."]]],
+[[1],"traceability","c",[[20,"To implement effective test monitoring and test control, it is important to establish and maintain traceability throughout the test process between the test basis elements, testware associated with these elements (e.g., test conditions, risks, test cases), test results, and defects."],[20,"Accurate traceability supports coverage evaluation, so it is very useful if measurable coverage criteria are defined in the test basis."]]],
+[[1],"validation","d",[[15,"While testing involves verification, i.e., checking whether the system meets specified requirements, it also involves validation, which means checking whether the system meets users’ and other stakeholders’ needs in its operational environment."]]],
+[[1],"verification","d",[[15,"While testing involves verification, i.e., checking whether the system meets specified requirements, it also involves validation, which means checking whether the system meets users’ and other stakeholders’ needs in its operational environment."]]],
+
+[[2],"acceptance testing","d",[[29,"Acceptance testing focuses on validation and on demonstrating readiness for deployment, which means that the system fulfills the user’s business needs."],[29,"The main forms of acceptance testing are: user acceptance testing (UAT), operational acceptance testing, contractual acceptance testing and regulatory acceptance testing, alpha testing and beta testing."]]],
+[[2],"black-box testing","d",[[30,"Black-box testing (see section 4.2) is specification-based and derives tests from documentation not related to the internal structure of the test object."],[30,"The main objective of black-box testing is checking the system's behavior against its specifications."]]],
+[[2],"component integration testing","d",[[29,"Component integration testing (also known as unit integration testing) focuses on testing the interfaces and interactions between components."]]],
+[[2],"component testing","d",[[29,"Component testing (also known as unit testing) focuses on testing components in isolation."],[29,"Component testing is normally performed by developers in their development environments."]]],
+[[2],"confirmation testing","d",[[30,"Confirmation testing confirms that an original defect has been successfully fixed."],[16,"Preferably, confirmation testing is done by the same person who performed the initial test."]]],
+[[2],"functional testing","d",[[29,"Functional testing evaluates the functions that a component or system should perform."],[29,"The main objective of functional testing is checking the functional completeness, functional correctness and functional appropriateness."]]],
+[[2],"integration testing","c",[[29,"Component integration testing (also known as unit integration testing) focuses on testing the interfaces and interactions between components."],[29,"System integration testing focuses on testing the interfaces of the system under test and other systems and external services."]]],
+[[2],"maintenance testing","c",[[31,"Testing the changes to an operational system includes both evaluating the success of the implementation of the change and the checking for possible regressions in parts of the system that remain unchanged (which is usually most of the system)."]]],
+[[2],"non-functional testing","d",[[29,"Non-functional testing is the testing of “how well the system behaves”."]]],
+[[2],"regression testing","d",[[30,"Regression testing confirms that no adverse consequences have been caused by a change, including a fix that has already been confirmation tested."]]],
+[[2],"shift left","d",[[27,"The principle of early testing (see section 1.3) is sometimes referred to as shift left because it is an approach where testing is performed earlier in the SDLC."]]],
+[[2],"system integration testing","d",[[29,"System integration testing focuses on testing the interfaces of the system under test and other systems and external services."]]],
+[[2],"system testing","d",[[29,"System testing focuses on the overall behavior and capabilities of an entire system or product, often including functional testing of end-to-end tasks and the non-functional testing of quality characteristics."]]],
+[[2],"test level","d",[[28,"Test levels are groups of test activities that are organized and managed together."]]],
+[[2],"test type","d",[[28,"Test types are groups of test activities related to specific quality characteristics and most of those test activities can be performed at every test level."]]],
+[[2],"white-box testing","d",[[30,"White-box testing (see section 4.3) is structure-based and derives tests from the system's implementation or internal structure (e.g., code, architecture, work flows, and data flows)."],[30,"The main objective of white-box testing is to cover the underlying structure by the tests to an acceptable level."]]],
+
+[[3],"anomaly","c",[[35,"Since the anomalies identified during a review are not necessarily defects, all these anomalies need to be analyzed and discussed."],[56,"Although we refer to \"defects\" here, the reported anomalies may turn out to be real defects or something else (e.g., false–positive result, change request) - this is resolved during the process of dealing with the defect reports."]]],
+[[3],"dynamic testing","d",[[15,"Dynamic testing involves the execution of software, while static testing does not."]]],
+[[3],"formal review","c",[[36,"There exist many review types ranging from informal reviews to formal reviews."],[35,"If the required review is more formal, then more of the tasks described for the different activities will be needed."]]],
+[[3],"informal review","d",[[36,"Informal reviews do not follow a defined process and do not require a formal documented output."],[36,"The main objective is detecting anomalies."]]],
+[[3],"inspection","d",[[37,"As inspections are the most formal type of review, they follow the complete generic process (see section 3.2.2)."],[37,"The main objective is to find the maximum number of anomalies."],[37,"In inspections, the author cannot act as the review leader or scribe."]]],
+[[3],"review","c",[[33,"Code, process specification, system architecture specification or other work products are evaluated through manual examination (e.g., reviews) or with the help of a tool (e.g., static analysis)."],[33,"Any work product that can be read and understood can be the subject of a review."]]],
+[[3],"static analysis","c",[[33,"Code, process specification, system architecture specification or other work products are evaluated through manual examination (e.g., reviews) or with the help of a tool (e.g., static analysis)."],[33,"Static analysis can identify problems prior to dynamic testing while often requiring less effort, since no test cases are required, and tools (see chapter 6) are typically used."]]],
+[[3],"static testing","d",[[33,"In contrast to dynamic testing, in static testing the software under test does not need to be executed."]]],
+[[3],"technical review","d",[[37,"A technical review is performed by technically qualified reviewers and led by a moderator."],[37,"The objectives of a technical review are to gain consensus and make decisions regarding a technical problem, but also to detect anomalies, evaluate quality and build confidence in the work product, generate new ideas, and to motivate and enable authors to improve."]]],
+[[3],"walkthrough","d",[[36,"A walkthrough, which is led by the author, can serve many objectives, such as evaluating quality and building confidence in the work product, educating reviewers, gaining consensus, generating new ideas, motivating and enabling authors to improve and detecting anomalies."]]],
+
+[[4],"acceptance criteria","d",[[45,"Acceptance criteria for a user story are the conditions that an implementation of the user story must meet to be accepted by stakeholders."]]],
+[[4],"acceptance test-driven development","d",[[46,"ATDD is a test-first approach (see section 2.1.3)."],[46,"Test cases are created prior to implementing the user story."],[46,"The test cases are based on the acceptance criteria and can be seen as examples of how the software works."]]],
+[[4],"black-box test technique","d",[[39,"Black-box test techniques (also known as specification-based techniques) are based on an analysis of the specified behavior of the test object without reference to its internal structure."]]],
+[[4],"boundary value analysis","d",[[40,"Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions."]]],
+[[4],"branch coverage","d",[[43,"A branch is a transfer of control between two nodes in the control flow graph, which shows the possible sequences in which source code statements are executed in the test object."],[43,"Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches and is expressed as a percentage."],[43,"This means that any set of test cases achieving 100% branch coverage also achieves 100% statement coverage (but not vice versa)."]]],
+[[4],"checklist-based testing","d",[[44,"In checklist-based testing, a tester designs, implements, and executes tests to cover test conditions from a checklist."]]],
+[[4],"collaboration-based test approach","d",[[45,"Collaboration-based approaches, on the other hand, focus also on defect avoidance by collaboration and communication."]]],
+[[4],"coverage item","d",[[19,"This activity often involves the identification of coverage items, which serve as a guide to specify test case inputs."],[40,"In EP, the coverage items are the equivalence partitions."]]],
+[[4],"decision table testing","d",[[41,"Decision tables are used for testing the implementation of requirements that specify how different combinations of conditions result in different outcomes."],[41,"In decision table testing, the coverage items are the columns containing feasible combinations of conditions."]]],
+[[4],"equivalence partitioning","d",[[39,"Equivalence Partitioning (EP) divides data into partitions (known as equivalence partitions) based on the expectation that all the elements of a given partition are to be processed in the same way by the test object."]]],
+[[4],"error guessing","d",[[43,"Error guessing is a test technique used to anticipate the occurrence of errors, defects, and failures, based on the tester’s knowledge, including: • How the application has worked in the past • The types of errors the developers tend to make and the types of defects that result from these errors • The types of failures that have occurred in other, similar applications"]]],
+[[4],"experience-based test technique","d",[[39,"Experience-based test techniques effectively use the knowledge and experience of testers for the design and implementation of test cases."],[39,"Hence, experience-based test techniques are complementary to the black-box test techniques and white-box test techniques."]]],
+[[4],"exploratory testing","d",[[44,"In exploratory testing, tests are simultaneously designed, executed, and evaluated while the tester learns about the test object."],[44,"In a session-based approach, exploratory testing is performed within a defined time box."]]],
+[[4],"state transition testing","c",[[41,"A state diagram models the behavior of a system by showing its possible states and valid state transitions."],[41,"A test case based on a state diagram or state table is usually represented as a sequence of events, which results in a sequence of state changes (and actions, if needed)."]]],
+[[4],"statement coverage","d",[[42,"In statement testing, the coverage items are executable statements."],[42,"Coverage is measured as the number of statements exercised by the test cases divided by the total number of executable statements in the code, and is expressed as a percentage."]]],
+[[4],"test technique","d",[[39,"Test techniques support the tester in test analysis (what to test) and in test design (how to test)."],[39,"Test techniques help to develop a relatively small, but sufficient, set of test cases in a systematic way."]]],
+[[4],"white-box test technique","d",[[39,"White-box test techniques (also known as structure-based techniques) are based on an analysis of the test object’s internal structure and processing."]]],
+
+[[5],"defect management","d",[[56,"Since one of the major test objectives is to find defects, an established defect management process is essential."],[56,"At a minimum, the defect management process includes a workflow for handling individual defects or anomalies from their discovery to their closure and rules for their classification."]]],
+[[5],"defect report","c",[[56,"Typical defect reports have the following objectives: • Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue • Provide a means of tracking the quality of the work product • Provide ideas for improvement of the development and test process"],[57,"Document templates for a defect report and example defect reports can be found in the ISO/IEC/IEEE 29119-3 standard, which refers to defect reports as incident reports."]]],
+[[5],"entry criteria","d",[[49,"Entry criteria define the preconditions for undertaking a given activity."],[49,"Entry criteria that a user story must fulfill to start the development and/or testing activities are called Definition of Ready."]]],
+[[5],"exit criteria","d",[[49,"Exit criteria define what must be achieved to declare an activity completed."]]],
+[[5],"product risk","d",[[52,"Product risks are related to the product quality characteristics (e.g., described in the ISO 25010 quality model)."],[52,"Examples of product risks include: missing or wrong functionality, incorrect calculations, runtime errors, poor architecture, inefficient algorithms, inadequate response time, poor user experience, security vulnerabilities."]]],
+[[5],"project risk","d",[[52,"Project risks are related to the management and control of the project."]]],
+[[5],"risk","d",[[52,"Risk is a potential event, hazard, threat, or situation whose occurrence causes an adverse effect."]]],
+[[5],"risk analysis","d",[[52,"Product risk analysis consists of risk identification and risk assessment."],[52,"From a testing perspective, the goal of product risk analysis is to provide an awareness of product risk to focus the test effort in a way that minimizes the residual level of product risk."]]],
+[[5],"risk assessment","d",[["52–53","Risk assessment involves: categorization of identified risks, determining their risk likelihood, risk impact and risk level, prioritizing, and proposing ways to handle them."]]],
+[[5],"risk control","d",[[53,"Product risk control comprises all measures that are taken in response to identified and assessed product risks."],[53,"Product risk control consists of risk mitigation and risk monitoring."]]],
+[[5],"risk identification","d",[[52,"Risk identification is about generating a comprehensive list of risks."]]],
+[[5],"risk level","d",[[52,"A risk can be characterized by two factors: • Risk likelihood – the probability of the risk occurrence (greater than zero and less than one) • Risk impact (harm) – the consequences of this occurrence These two factors express the risk level, which is a measure for the risk."],[53,"In the quantitative approach the risk level is calculated as the multiplication of risk likelihood and risk impact."]]],
+[[5],"risk management","c",[[51,"The main risk management activities are: • Risk analysis (consisting of risk identification and risk assessment; see section 5.2.3) • Risk control (consisting of risk mitigation and risk monitoring; see section 5.2.4)"]]],
+[[5],"risk mitigation","d",[[53,"Risk mitigation involves implementing the actions proposed in risk assessment to reduce the risk level."]]],
+[[5],"risk monitoring","d",[[53,"The aim of risk monitoring is to ensure that the mitigation actions are effective, to obtain further information to improve risk assessment, and to identify emerging risks."]]],
+[[5],"risk-based testing","d",[[51,"The test approach, in which test activities are selected, prioritized, and managed based on risk analysis and risk control, is called risk-based testing."]]],
+[[5],"test approach","c",[[48,"Test approach (e.g., test levels, test types, test techniques, test deliverables, entry criteria and exit criteria, independence of testing, metrics to be collected, test data requirements, test environment requirements, deviations from the test policy and test strategy)"]]],
+[[5],"test completion report","d",[[55,"A test completion report is prepared during test completion, when a project, test level, or test type is complete and when, ideally, its exit criteria have been met."],[54,"Test completion reports summarize a specific test activity (e.g., test level, test cycle, iteration) and can give information for subsequent testing."]]],
+[[5],"test plan","d",[[48,"A test plan describes the test objectives, resources and processes for a test project."]]],
+[[5],"test progress report","d",[[54,"Test progress reports support the ongoing test control and must provide enough information to make modifications to the test schedule, resources, or test plan, when such changes are needed due to deviation from the plan or changed circumstances."],[55,"Test progress reporting to others in the same team is often frequent and informal, while test completion reporting follows a set template and occurs only once."]]],
+[[5],"test pyramid","d",[[50,"The test pyramid is a model showing that different tests may have different granularity."],[51,"For example, the original test pyramid model (Cohn 2009) defines three layers: “unit tests”, “service tests” and “UI tests”."]]],
+[[5],"test strategy","c",[[48,"Demonstrates that testing will adhere to the existing test policy and test strategy (or explains why the testing will deviate from them)"]]],
+[[5],"testing quadrants","d",[[51,"The testing quadrants, defined by Brian Marick (Marick 2003, Crispin 2008), group the test levels with the appropriate test types, activities, test techniques and work products in the Agile software development."]]],
+
+[[6],"test automation","c",[[59,"Potential benefits of using test automation include: • Time saved by reducing repetitive manual work (e.g., execute regression tests, re-enter the same test data, compare expected results vs actual results, and check against coding standards) • Prevention of simple human errors through greater consistency and repeatability (e.g., tests are consistently derived from requirements, test data is created in a systematic manner, and tests are executed by a tool in the same order with the same frequency) • More objective assessment (e.g., coverage) and providing measures that are too complicated for humans to determine • Easier access to information about testing to support test management and test reporting (e.g., statistics, graphs, and aggregated data about test progress, failure rates, and test execution duration) • Reduced test execution times to provide earlier defect detection, faster feedback and faster time to market • More time for testers to design new, deeper and more effective tests"],[60,"Potential risks of using test automation include: • Unrealistic expectations about the benefits of a tool (including functionality and ease of use). • Inaccurate estimations of time, costs, effort required to introduce a tool, maintain test scripts and change the existing manual test process. • Using a test tool when manual testing is more appropriate. • Relying on a tool too much, e.g., ignoring the need of human critical thinking. • The dependency on the tool vendor which may go out of business, retire the tool, sell the tool to a different vendor or provide poor support (e.g., responses to queries, upgrades, and defect fixes). • Using an open-source software which may be abandoned, meaning that no further updates are available, or its internal components may require quite frequent updates as a further development. • The automation tool is not compatible with the development platform. • Choosing an unsuitable tool that did not comply with the regulatory requirements and/or safety standards."]]]
+];
+
+const CHN={1:"Fundamentals",2:"SDLC",3:"Static testing",4:"Test design",5:"Managing",6:"Tools"};
+const KEY="ctfl-keywords-known-v1";
+let known={}; try{known=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){known={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(known))}catch(e){}};
+let mode="list", show="all", chap=0, q="", order=TERMS.map((_,i)=>i), idx=0, flipped=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const chaps=$("#chaps");
+[[0,"All chapters"],...Object.entries(CHN).map(([k,v])=>[+k,k+" · "+v])].forEach(([n,l])=>{
+  const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=l;
+  if(n)b.style.setProperty("--c",`var(--c${n})`);
+  b.setAttribute("aria-pressed",n===chap);
+  b.onclick=()=>{chap=n;idx=0;flipped=false;[...chaps.children].forEach(x=>x.setAttribute("aria-pressed",x===b));render()};
+  chaps.appendChild(b);
+});
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;idx=0;flipped=false;document.querySelectorAll("[data-mode]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+document.querySelectorAll("[data-show]").forEach(b=>b.onclick=()=>{show=b.dataset.show;idx=0;flipped=false;document.querySelectorAll("[data-show]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();idx=0;flipped=false;render()});
+
+function visible(){
+  return order.filter(i=>{const t=TERMS[i];
+    if(chap&&!t[0].includes(chap))return false;
+    if(show==="learn"&&known[t[1]])return false;
+    if(show==="known"&&!known[t[1]])return false;
+    if(q&&!t[1].includes(q)&&!t[3].some(x=>x[1].toLowerCase().includes(q)))return false;
+    return true;});
+}
+function quoteHTML(text){
+  const parts=text.split(" • ");
+  if(parts.length===1)return `<p>${esc(text)}</p>`;
+  return `<p>${esc(parts[0])}</p><ul>${parts.slice(1).map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`;
+}
+function quotes(t){return t[3].map(([p,x])=>`<blockquote>${quoteHTML(x)}<div class="pg">Page ${p}</div></blockquote>`).join("")}
+function badges(t){return t[0].map(c=>`<span class="badge" style="--c:var(--c${c})">Ch ${c}</span>`).join(" ")+(t[2]==="c"?' <span class="nodef">No direct definition</span>':"")}
+
+function progress(){
+  const pool=TERMS.filter(t=>!chap||t[0].includes(chap));
+  const k=pool.filter(t=>known[t[1]]).length;
+  $("#progbar").style.width=(pool.length?k/pool.length*100:0)+"%";
+  $("#progtxt").textContent=`${k} of ${pool.length} known`;
+}
+function toggle(term){if(known[term])delete known[term];else known[term]=1;save();}
+
+function render(){
+  progress();
+  const v=visible(), view=$("#view");
+  if(!v.length){view.innerHTML=`<p class="empty">No keywords here. Try another chapter, or choose “All”.</p>`;return}
+  if(mode==="list"){
+    view.className="list";
+    view.innerHTML=v.map(i=>{const t=TERMS[i];return `<article class="card ${known[t[1]]?"known":""}" style="--c:var(--c${t[0][0]})">
+      <div class="top"><h2 class="term">${esc(t[1])}</h2>${badges(t)}<button type="button" class="mark" data-t="${esc(t[1])}" aria-pressed="${!!known[t[1]]}">${known[t[1]]?"✓ Known":"I know it"}</button></div>
+      ${quotes(t)}</article>`}).join("");
+    view.querySelectorAll(".mark").forEach(b=>b.onclick=()=>{toggle(b.dataset.t);render()});
+  }else{
+    view.className="fc";
+    if(idx>=v.length)idx=0;
+    const t=TERMS[v[idx]];
+    view.innerHTML=`<div class="flash" tabindex="0" role="button" aria-label="Flip card" style="--c:var(--c${t[0][0]})">
+      ${flipped?`<div class="back"><div class="top"><h2 class="term">${esc(t[1])}</h2>${badges(t)}</div>${quotes(t)}</div>`
+               :`<div class="front"><span class="term">${esc(t[1])}</span><div>${badges(t)}</div><div class="hint">Say what it means, then tap to check</div></div>`}
+      </div>
+      <div class="fcnav">
+        <button type="button" class="btn" id="prev">← Back</button>
+        <span class="count">${idx+1} / ${v.length}</span>
+        <button type="button" class="btn" id="shuf">Shuffle</button>
+        <button type="button" class="btn no" id="no">Not yet</button>
+        <button type="button" class="btn yes" id="yes">I know it</button>
+      </div>`;
+    const card=view.querySelector(".flash");
+    const flip=()=>{flipped=!flipped;render();view.querySelector(".flash").focus()};
+    card.onclick=flip;card.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}};
+    const next=()=>{flipped=false;const nv=visible();idx=nv.length?(idx+1)%nv.length:0;render()};
+    $("#prev").onclick=()=>{flipped=false;idx=(idx-1+v.length)%v.length;render()};
+    $("#yes").onclick=()=>{known[t[1]]=1;save();if(show==="learn"){flipped=false;render()}else next()};
+    $("#no").onclick=()=>{delete known[t[1]];save();if(show==="known"){flipped=false;render()}else next()};
+    $("#shuf").onclick=()=>{for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}idx=0;flipped=false;render()};
+  }
+}
+render();
+</script>
+</body>
+</html>

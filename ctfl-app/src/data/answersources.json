@@ -1,0 +1,1118 @@
+{
+ "A:1": {
+  "section": "1.1.1",
+  "page": 15,
+  "text": "Building confidence in the quality of the test object Validating whether the test object is complete and works as expected by the stakeholders",
+  "score": 8.49
+ },
+ "A:2": {
+  "section": "1.2.1",
+  "page": 16,
+  "text": "Testing provides a cost-effective means of detecting defects. These defects can then be removed (by debugging – a non-testing activity), so testing indirectly contributes to higher quality test objects. Testing provides a means of directly evaluating the quality of a test object at various phases in the SDLC. These measures are used as part of a larger project management activity, contributing to decisions to move to the next phase of the SDLC, such as the release decision.",
+  "score": 5.68
+ },
+ "A:3": {
+  "section": "1.3",
+  "page": 18,
+  "text": "5. Tests wear out. If the same tests are repeated many times, they become increasingly ineffective in detecting new defects (Beizer 1990). To overcome this effect, existing tests and test data may need to be modified, and new tests may need to be written. However, in some cases, repeating the same tests can have a beneficial outcome, e.g., in automated regression testing (see section 2.2.3).",
+  "score": 6.05
+ },
+ "A:4": {
+  "section": "1.4.1",
+  "page": 19,
+  "text": "Test monitoring and test control. Test monitoring involves the ongoing checking of all test activities and the comparison of actual progress against the plan. Test control involves taking the actions necessary to meet the test objectives. Test monitoring and test control are further explained in section 5.3. Test analysis includes analyzing the test basis to identify testable features. Associated test conditions are defined and prioritized, taking the related risks and risk levels into account (see section 5.2). The test basis and the test object are also evaluated to identify defects they may contain and to assess their testability. Test analysis is often supported by the use of test techniques (see chapter 4). Test analysis answers the question “what to test?” in terms of measurable coverage criteria.",
+  "score": 2.64
+ },
+ "A:5": {
+  "section": "1.4.2",
+  "page": 19,
+  "text": "Technical factors (type of software, product architecture, technology used, etc.)",
+  "score": 1.41
+ },
+ "A:6": {
+  "section": "1.4.5",
+  "page": 21,
+  "text": "The testing role takes overall responsibility for the engineering (technical) aspect of testing. The testing role is mainly focused on the activities of test analysis, test design, test implementation and test execution.",
+  "score": 5.19
+ },
+ "A:7": {
+  "section": "1.5.1",
+  "page": 22,
+  "text": "Good communication skills, active listening, being a team player (to interact effectively with all stakeholders, to convey information to others, to be understood, and to report and discuss defects)",
+  "score": 2.92
+ },
+ "A:8": {
+  "section": "1.5.2",
+  "page": 22,
+  "text": "Testers work closely with other team members to ensure that the desired quality levels are achieved. This includes collaborating with business representatives to help them create suitable acceptance tests and working with developers to agree on the test strategy and decide on test automation approaches. Testers can thus transfer testing knowledge to other team members and influence the development of the product.",
+  "score": 20.86
+ },
+ "A:9": {
+  "section": "2.1",
+  "page": 25,
+  "text": "An SDLC model is an abstract, high-level representation of the software development process. An SDLC model defines how different development phases and types of activities performed within this process relate to each other, both logically and chronologically. Examples of SDLC models include: sequential development models (e.g., waterfall model, V-model), iterative development models (e.g., spiral model, prototyping), and incremental development models (e.g., Unified Process).",
+  "score": 4.9
+ },
+ "A:10": {
+  "section": "2.1.3",
+  "page": 26,
+  "text": "Acceptance Test-Driven Development (ATDD) (see section 4.5.3): Derives tests from acceptance criteria as part of the system design process (Gärtner 2011)",
+  "score": 9.99
+ },
+ "A:11": {
+  "section": "2.1.5",
+  "page": 27,
+  "text": "Writing test cases before the code is written and have the code run in a test harness during code implementation",
+  "score": 5.22
+ },
+ "A:12": {
+  "section": "2.1.6",
+  "page": 28,
+  "text": "The results should be recorded and are normally part of the test completion report (see section 5.3.2). Retrospectives are critical for the successful implementation of continuous improvement, and it is important that any recommended improvements are followed up.",
+  "score": 9.46
+ },
+ "A:13": {
+  "section": "2.2.1",
+  "page": 29,
+  "text": "Acceptance testing focuses on validation and on demonstrating readiness for deployment, which means that the system fulfills the user’s business needs. Ideally, acceptance testing should be performed by the intended users. The main forms of acceptance testing are: user acceptance testing (UAT), operational acceptance testing, contractual acceptance testing and regulatory acceptance testing, alpha testing and beta testing.",
+  "score": 5.6
+ },
+ "A:14": {
+  "section": "2.2.3",
+  "page": 31,
+  "text": "Confirmation testing and/or regression testing for the test object are needed on all test levels if defects are fixed and/or changes are made on these test levels.",
+  "score": 5.18
+ },
+ "A:15": {
+  "section": "3.1.2",
+  "page": 34,
+  "text": "Even though reviews can be costly to implement, the overall project costs are usually much lower than when no reviews are performed because less time and effort needs to be spent on fixing defects later in the project.",
+  "score": 7.6
+ },
+ "A:16": {
+  "section": "3.2.1",
+  "page": 35,
+  "text": "Frequent stakeholder feedback throughout the SDLC can prevent misunderstandings about requirements and ensure that changes to requirements are understood and implemented earlier. This helps the development team to improve their understanding of what they are building. It allows them to focus on those features that deliver the most value to the stakeholders and that have the most positive impact on identified risks.",
+  "score": 8.72
+ },
+ "A:17": {
+  "section": "3.2.4",
+  "page": 36,
+  "text": "Walkthrough. A walkthrough, which is led by the author, can serve many objectives, such as evaluating quality and building confidence in the work product, educating reviewers, gaining consensus, generating new ideas, motivating and enabling authors to improve and detecting anomalies. Reviewers might perform an individual review before the walkthrough, but this is not required.",
+  "score": 10.26
+ },
+ "A:18": {
+  "section": "3.2.5",
+  "page": 37,
+  "text": "Performing reviews on small chunks, so that reviewers do not lose concentration during an individual review and/or the review meeting (when held)",
+  "score": 3.06
+ },
+ "A:19": {
+  "section": "4.1",
+  "page": 39,
+  "text": "Experience-based test techniques effectively use the knowledge and experience of testers for the design and implementation of test cases. The effectiveness of these test techniques depends heavily on the tester’s skills. Experience-based test techniques can detect defects that may be missed using the black-box test techniques and white-box test techniques. Hence, experience-based test techniques are complementary to the black-box test techniques and white-box test techniques.",
+  "score": 7.56
+ },
+ "A:20": {
+  "section": "4.2.1",
+  "page": 40,
+  "text": "In EP, the coverage items are the equivalence partitions. To achieve 100% coverage with this test technique, test cases must exercise all identified partitions (including invalid partitions) by covering each partition at least once. Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage.",
+  "score": 8.42
+ },
+ "A:21": {
+  "section": "4.2.2",
+  "page": 40,
+  "text": "This syllabus covers two versions of the BVA: 2-value and 3-value BVA. They differ in terms of coverage items per boundary that need to be exercised to achieve 100% coverage.",
+  "score": 7.6
+ },
+ "A:22": {
+  "section": "4.2.3",
+  "page": 41,
+  "text": "The strength of decision table testing is that it provides a systematic approach to identify all the combinations of conditions, some of which might otherwise be overlooked. It also helps to find any gaps or contradictions in the requirements. If there are many conditions, exercising all the decision rules may be time consuming, since the number of rules grows exponentially with the number of conditions. In such a case, to reduce the number of rules that need to be exercised, a minimized decision table or a risk- based approach may be used.",
+  "score": 2.59
+ },
+ "A:23": {
+  "section": "4.2.4",
+  "page": 42,
+  "text": "In all transitions coverage, the coverage items are all the transitions shown in a state table. To achieve 100% all transitions coverage, test cases must exercise all the valid transitions and attempt to execute invalid transitions. Testing only one invalid transition in a single test case helps to avoid defect masking, i.e., a situation in which one defect prevents the detection of another. Coverage is measured as the number of valid and invalid transitions exercised or attempted to be covered by executed test cases, divided by the total number of valid and invalid transitions, and is expressed as a percentage.",
+  "score": 7.24
+ },
+ "A:24": {
+  "section": "4.3.1",
+  "page": 42,
+  "text": "When 100% statement coverage is achieved, it ensures that all executable statements in the code have been exercised at least once. In particular, this means that each statement with a defect will be executed, which may cause a failure demonstrating the presence of the defect. However, exercising a statement with a test case will not detect defects in all cases. For example, it may not detect defects that are data dependent (e.g., a division by zero that only fails when a denominator is set to zero). Also, 100% statement coverage does not ensure that all the decision logic has been tested as, for instance, it may not exercise all the branches (see chapter 4.3.2) in the code.",
+  "score": 7.97
+ },
+ "A:25": {
+  "section": "4.3.3",
+  "page": 43,
+  "text": "A fundamental strength that all white-box test techniques share is that the entire software implementation is taken into account during testing, which facilitates defect detection even when the software specification is vague, outdated or incomplete. A corresponding weakness is that if the software does not implement one or more requirements, white-box testing may not detect the resulting defects of omission (Watson 1996).",
+  "score": 7.84
+ },
+ "A:26": {
+  "section": "4.4.1",
+  "page": 43,
+  "text": "Error guessing is a test technique used to anticipate the occurrence of errors, defects, and failures, based on the tester’s knowledge, including:",
+  "score": 10.62
+ },
+ "A:27": {
+  "section": "4.4.2",
+  "page": 44,
+  "text": "Exploratory testing is useful when there are few or inadequate specifications or there is significant time pressure on the testing. Exploratory testing is also useful to complement other more formal test techniques. Exploratory testing will be more effective if the tester is experienced, has domain knowledge and has a high degree of essential skills, like analytical skills, curiosity and creativeness (see section 1.5.1).",
+  "score": 9.22
+ },
+ "A:28": {
+  "section": "4.5.2",
+  "page": 46,
+  "text": "There are several ways to write acceptance criteria for a user story. The two most common formats are:",
+  "score": 10.83
+ },
+ "A:29": {
+  "section": "4.5.3",
+  "page": 46,
+  "text": "Typically, the first test cases are positive, confirming the correct behavior without exceptions or error conditions, and comprising the sequence of activities executed if everything goes as expected. After the positive test cases are done, the team should perform negative testing. Finally, the team should cover non-functional quality characteristics (e.g., performance efficiency, usability). Test cases should be expressed in a way that is understandable for the stakeholders. Typically, test cases contain sentences in natural language involving the necessary preconditions (if any), the inputs, and the postconditions. The test cases must cover all the characteristics of the user story and should not go beyond the story. However, the acceptance criteria may detail some of the issues described in the user story. In addition, no two test cases should describe the same characteristics of the user story.",
+  "score": 3.97
+ },
+ "A:30": {
+  "section": "5.1.2",
+  "page": 48,
+  "text": "Iteration planning looks ahead to the end of a single iteration and is concerned with the iteration backlog. Testers involved in iteration planning participate in the detailed risk analysis of user stories, determine the testability of user stories, break down user stories into tasks (particularly testing tasks), estimate test effort for all testing tasks, and identify and refine functional and non-functional aspects of the test object.",
+  "score": 7.83
+ },
+ "A:31": {
+  "section": "5.1.3",
+  "page": 49,
+  "text": "Typical exit criteria include: measures of thoroughness (e.g., achieved level of coverage, number of unresolved defects, defect density, number of failed test cases), and binary “yes/no” criteria (e.g., planned tests have been executed, static testing has been performed, all defects found are reported, all regression tests are automated).",
+  "score": 7.25
+ },
+ "A:32": {
+  "section": "5.1.4",
+  "page": 50,
+  "text": "Three-point estimation. In this expert-based technique, three estimations are made by the experts: the most optimistic estimation (a), the most likely estimation (m) and the most pessimistic estimation (b). The final estimate (E) is their weighted arithmetic mean. In the most popular version of this technique, the estimate is calculated as E = (a + 4*m + b) / 6. The advantage of this technique is that it allows the experts to calculate the measurement error: SD = (b – a) / 6. For example, if the estimates (in person- hours) are: a=6, m=9 and b=18, then the final estimation is 10±2 person-hours (i.e., between 8 and 12 person-hours), because E = (6 + 4*9 + 18) / 6 = 10 and SD = (18 – 6) / 6 = 2.",
+  "score": 14.9
+ },
+ "A:33": {
+  "section": "5.1.5",
+  "page": 50,
+  "text": "Ideally, test cases would be ordered to run based on their priority levels, using, for example, one of the above-mentioned prioritization strategies. However, this practice may not work if the test cases or the features being tested have dependencies. If a test case with a higher priority is dependent on a test case with a lower priority, the lower priority test case must be executed first.",
+  "score": 7.88
+ },
+ "A:34": {
+  "section": "5.1.7",
+  "page": 51,
+  "text": "Quadrant Q4 (technology facing, critique the product). This quadrant contains smoke tests and non-functional tests (except usability tests). These tests are often automated.",
+  "score": 6.71
+ },
+ "A:35": {
+  "section": "5.2.4",
+  "page": 53,
+  "text": "Product risk control comprises all measures that are taken in response to identified and assessed product risks. Product risk control consists of risk mitigation and risk monitoring. Risk mitigation involves implementing the actions proposed in risk assessment to reduce the risk level. The aim of risk monitoring is to ensure that the mitigation actions are effective, to obtain further information to improve risk assessment, and to identify emerging risks.",
+  "score": 7.76
+ },
+ "A:36": {
+  "section": "5.3.3",
+  "page": 55,
+  "text": "Dashboards (e.g., CI/CD dashboards, task boards, and burn-down charts) Electronic communication channels (e.g., email, chat)",
+  "score": 3.98
+ },
+ "A:37": {
+  "section": "5.4",
+  "page": 56,
+  "text": "For a complex configuration item (e.g., a test environment), CM records the items it consists of, their relationships, and versions. If the configuration item is approved for testing, it becomes a baseline and can only be changed through a formal change control process.",
+  "score": 4.66
+ },
+ "A:38": {
+  "section": "5.5",
+  "page": 57,
+  "text": "Description of the failure to enable reproduction and resolution including the test steps that detected the anomaly, and any relevant test logs, database dumps, screenshots, or recordings",
+  "score": 2.84
+ },
+ "A:39": {
+  "section": "6.1",
+  "page": 59,
+  "text": "Test design and test implementation tools – facilitate generation of test cases, test data and test procedures",
+  "score": 4.45
+ },
+ "A:40": {
+  "section": "6.2",
+  "page": 60,
+  "text": "Potential risks of using test automation include: Unrealistic expectations about the benefits of a tool (including functionality and ease of use).",
+  "score": 2.54
+ },
+ "A:A1": {
+  "section": "1.1.2",
+  "page": 16,
+  "text": "Testing and debugging are separate activities. Testing can trigger failures that are caused by defects in the software (dynamic testing) or can directly find defects in the test object (static testing). When dynamic testing (see chapter 4) triggers a failure, debugging is concerned with finding causes of this failure (defects), analyzing these causes, and eliminating them. The typical debugging process in this case involves:",
+  "score": 8.85
+ },
+ "A:A2": {
+  "section": "1.2.2",
+  "page": 17,
+  "text": "While people often use the terms “testing” and “quality assurance” (QA) interchangeably, testing and QA are not the same.",
+  "score": 8.76
+ },
+ "A:A3": {
+  "section": "1.2.3",
+  "page": 17,
+  "text": "Errors and defects are not the only cause of failures. Failures can also be caused by environmental conditions, such as when radiation or electromagnetic fields cause defects in firmware.",
+  "score": 3.3
+ },
+ "A:A4": {
+  "section": "1.4.3",
+  "page": 20,
+  "text": "Test design work products include: (prioritized) test cases, test charters, coverage items, test data requirements and test environment requirements.",
+  "score": 4.84
+ },
+ "A:A5": {
+  "section": "1.4.4",
+  "page": 21,
+  "text": "In addition to evaluating coverage, good traceability makes it possible to determine the impact of changes, facilitates audits, and helps meet IT governance criteria. Good traceability also makes test progress reports and test completion reports more easily understandable by including the status of test basis elements. This can also assist in communicating the technical aspects of testing to stakeholders in an understandable manner. Traceability provides information to assess product quality, process capability, and project progress against business goals.",
+  "score": 3.53
+ },
+ "A:A6": {
+  "section": "1.5.3",
+  "page": 23,
+  "text": "The main benefit of independence of testing is that independent testers are likely to recognize different kinds of failures and defects compared to developers because of their different backgrounds, technical perspectives, and biases. Moreover, an independent tester can verify, challenge, or disprove assumptions made by stakeholders during specification and implementation of the system.",
+  "score": 12.55
+ },
+ "A:A7": {
+  "section": "2.1.1",
+  "page": 25,
+  "text": "In sequential development models, in the initial phases testers typically participate in requirement reviews, test analysis, and test design. The executable code is usually created in the later phases, so typically dynamic testing cannot be performed early in the SDLC.",
+  "score": 18.52
+ },
+ "A:A8": {
+  "section": "2.1.4",
+  "page": 27,
+  "text": "Automation through a delivery pipeline reduces the need for repetitive manual testing",
+  "score": 4.31
+ },
+ "A:A9": {
+  "section": "2.2.2",
+  "page": 30,
+  "text": "Performance efficiency Compatibility",
+  "score": 5.58
+ },
+ "A:A10": {
+  "section": "2.3",
+  "page": 31,
+  "text": "Upgrades or migrations of the operational environment, such as from one platform to another, which can require tests associated with the new environment as well as of the changed software, or tests of data conversion when data from another application is migrated into the system being maintained.",
+  "score": 4.62
+ },
+ "A:A11": {
+  "section": "3.1.1",
+  "page": 33,
+  "text": "Work products that are not appropriate for static testing include those that are difficult to interpret by human beings and that should not be analyzed by tools (e.g., 3rd party executable code due to legal reasons).",
+  "score": 3.7
+ },
+ "A:A12": {
+  "section": "3.1.3",
+  "page": 34,
+  "text": "Typical defects that are easier and/or cheaper to find through static testing include:",
+  "score": 9.54
+ },
+ "A:A13": {
+  "section": "3.2.2",
+  "page": 35,
+  "text": "The activities in the review process are: Planning. During the planning phase, the scope of the review, which comprises the purpose, the work product to be reviewed, quality characteristics to be evaluated, areas to focus on, exit criteria, supporting information such as standards, effort and the timeframes for the review, shall be defined.",
+  "score": 4.71
+ },
+ "A:A14": {
+  "section": "3.2.3",
+  "page": 36,
+  "text": "Review leader – takes overall responsibility for the review such as deciding who will be involved, and organizing when and where the review will take place",
+  "score": 4.9
+ },
+ "A:A15": {
+  "section": "4.2.2",
+  "page": 40,
+  "text": "Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions. Therefore, BVA can only be used for ordered partitions. The minimum and maximum values of a partition are its boundary values. In the case of BVA, if two elements belong to the same partition, all elements between them must also belong to that partition.",
+  "score": 10.62
+ },
+ "A:A16": {
+  "section": "4.3.2",
+  "page": 43,
+  "text": "When 100% branch coverage is achieved, all branches in the code, unconditional and conditional, are exercised by test cases. Conditional branches typically correspond to a true or false outcome from an “if...then” decision, an outcome from a switch/case statement, or a decision to exit or continue in a loop. However, exercising a branch with a test case will not detect defects in all cases. For example, it may not detect defects requiring the execution of a specific path in a code.",
+  "score": 12.99
+ },
+ "A:A17": {
+  "section": "4.4.3",
+  "page": 44,
+  "text": "In checklist-based testing, a tester designs, implements, and executes tests to cover test conditions from a checklist. Checklists can be built based on experience, knowledge about what is important for the user, or an understanding of why and how software fails. Checklists should not contain items that can be checked automatically, items better suited as entry criteria, exit criteria, or items that are too general (Brykczynski 1999).",
+  "score": 5.22
+ },
+ "A:A18": {
+  "section": "4.5.1",
+  "page": 45,
+  "text": "Collaborative authorship of the user story can use techniques such as brainstorming and mind mapping. The collaboration allows the team to obtain a shared vision of what should be delivered, by taking into account three perspectives: business, development and testing.",
+  "score": 11.91
+ },
+ "A:A19": {
+  "section": "5.1.1",
+  "page": 48,
+  "text": "Test approach (e.g., test levels, test types, test techniques, test deliverables, entry criteria and exit criteria, independence of testing, metrics to be collected, test data requirements, test environment requirements, deviations from the test policy and test strategy)",
+  "score": 5.1
+ },
+ "A:A20": {
+  "section": "5.1.4",
+  "page": 50,
+  "text": "Wideband Delphi. In this iterative, expert-based technique, experts make experience-based estimations. Each expert, in isolation, estimates the effort. The results are collected and if there are deviations of an expert’s estimate that are out of range of the agreed upon boundaries, the experts discuss their current estimates. Each expert is then asked to make a new estimation based on that feedback, again in isolation. This process is repeated until a consensus is reached. Planning Poker is a variant of Wideband Delphi, commonly used in Agile software development. In Planning Poker, estimates are usually made using cards with numbers that represent the effort size.",
+  "score": 6.76
+ },
+ "A:A21": {
+  "section": "5.1.6",
+  "page": 51,
+  "text": "The number and naming of the layers may differ. For example, the original test pyramid model (Cohn 2009) defines three layers: “unit tests”, “service tests” and “UI tests”. Another popular model defines unit (component) tests, integration (component integration) tests, and end-to-end tests. Other test levels (see section 2.2.1) can also be used.",
+  "score": 4.38
+ },
+ "A:A22": {
+  "section": "5.2.1",
+  "page": 52,
+  "text": "Risk likelihood – the probability of the risk occurrence (greater than zero and less than one)",
+  "score": 4.46
+ },
+ "A:A23": {
+  "section": "5.2.2",
+  "page": 52,
+  "text": "In software testing one is generally concerned with two types of risks: project risks and product risks. Project risks are related to the management and control of the project. Project risks include:",
+  "score": 3.91
+ },
+ "A:A24": {
+  "section": "5.2.3",
+  "page": 53,
+  "text": "Product risk analysis may influence the thoroughness and test scope. Its results are used to:",
+  "score": 7.82
+ },
+ "A:A25": {
+  "section": "5.3.1",
+  "page": 54,
+  "text": "Defect metrics (e.g., number and priorities of defects found/fixed, defect density, defect detection percentage)",
+  "score": 9.45
+ },
+ "A:A26": {
+  "section": "5.3.2",
+  "page": 55,
+  "text": "Test metrics based on test progress reports Unmitigated risks, defects not fixed",
+  "score": 4.32
+ },
+ "B:1": {
+  "section": "1.2.1",
+  "page": 16,
+  "text": "Testing provides a cost-effective means of detecting defects. These defects can then be removed (by debugging – a non-testing activity), so testing indirectly contributes to higher quality test objects. Testing provides a means of directly evaluating the quality of a test object at various phases in the SDLC. These measures are used as part of a larger project management activity, contributing to decisions to move to the next phase of the SDLC, such as the release decision.",
+  "score": 5.51
+ },
+ "B:2": {
+  "section": "1.2.2",
+  "page": 17,
+  "text": "Testing is a product-oriented, corrective approach that focuses on those activities supporting the achievement of appropriate levels of quality. Testing is a major form of quality control, while others include formal methods (model checking and proof of correctness), simulation and prototyping.",
+  "score": 5
+ },
+ "B:3": {
+  "section": "1.3",
+  "page": 18,
+  "text": "2. Exhaustive testing is impossible. Testing everything is not feasible except in trivial cases (Manna 1978). Rather than attempting to test exhaustively, test techniques (see chapter 4), test case prioritization (see section 5.1.5), and risk-based testing (see section 5.2), should be used to focus test efforts.",
+  "score": 14.27
+ },
+ "B:4": {
+  "section": "1.4.1",
+  "page": 19,
+  "text": "Test design includes elaborating the test conditions into test cases and other testware (e.g., test charters). This activity often involves the identification of coverage items, which serve as a guide to specify test case inputs. Test techniques (see chapter 4) can be used to support this activity. Test design also includes defining the test data requirements, designing the test environment and identifying the necessary infrastructure and tools. Test design answers the question “how to test?”.",
+  "score": 15.46
+ },
+ "B:5": {
+  "section": "1.4.2",
+  "page": 19,
+  "text": "Team members (skills, knowledge, level of experience, availability, training needs, etc.)",
+  "score": 8.4
+ },
+ "B:6": {
+  "section": "1.4.4",
+  "page": 21,
+  "text": "In addition to evaluating coverage, good traceability makes it possible to determine the impact of changes, facilitates audits, and helps meet IT governance criteria. Good traceability also makes test progress reports and test completion reports more easily understandable by including the status of test basis elements. This can also assist in communicating the technical aspects of testing to stakeholders in an understandable manner. Traceability provides information to assess product quality, process capability, and project progress against business goals.",
+  "score": 7.12
+ },
+ "B:7": {
+  "section": "1.5.1",
+  "page": 22,
+  "text": "Domain knowledge (to be able to understand and to communicate with end users/business representatives)",
+  "score": 19.38
+ },
+ "B:8": {
+  "section": "1.5.2",
+  "page": 22,
+  "text": "In the whole team approach any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality. The team members share the same workspace (physical or virtual), as co-location facilitates communication and interaction. The whole team approach improves team dynamics, enhances communication and collaboration within the team, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project.",
+  "score": 14.62
+ },
+ "B:9": {
+  "section": "2.1.1",
+  "page": 25,
+  "text": "In sequential development models, in the initial phases testers typically participate in requirement reviews, test analysis, and test design. The executable code is usually created in the later phases, so typically dynamic testing cannot be performed early in the SDLC.",
+  "score": 12.54
+ },
+ "B:10": {
+  "section": "2.1.2",
+  "page": 26,
+  "text": "Testers are involved in reviewing work products as soon as drafts of these work products are available, so that this earlier testing and defect detection can support shift left (see section 2.1.5).",
+  "score": 12.18
+ },
+ "B:11": {
+  "section": "2.1.3",
+  "page": 26,
+  "text": "Test-Driven Development (TDD): Directs the coding through test cases (instead of extensive software design) (Beck 2003)",
+  "score": 8.21
+ },
+ "B:12": {
+  "section": "2.1.4",
+  "page": 27,
+  "text": "The risk of regression is minimized due to the scale and range of automated regression tests",
+  "score": 9.35
+ },
+ "B:13": {
+  "section": "2.2.1",
+  "page": 29,
+  "text": "System testing focuses on the overall behavior and capabilities of an entire system or product, often including functional testing of end-to-end tasks and the non-functional testing of quality characteristics. For some non-functional quality characteristics, it is preferable to test them on a complete system in a representative test environment (e.g., usability). Using simulations of sub- systems is also possible. System testing may be performed by an independent test team, and is related to specifications for the system.",
+  "score": 15.19
+ },
+ "B:14": {
+  "section": "2.2.3",
+  "page": 31,
+  "text": "Confirmation testing and/or regression testing for the test object are needed on all test levels if defects are fixed and/or changes are made on these test levels.",
+  "score": 9.61
+ },
+ "B:15": {
+  "section": "3.1.3",
+  "page": 34,
+  "text": "Static testing may more easily detect defects that lay on paths through the code that are rarely executed or hard to reach using dynamic testing",
+  "score": 10.28
+ },
+ "B:16": {
+  "section": "3.2.1",
+  "page": 35,
+  "text": "Frequent stakeholder feedback throughout the SDLC can prevent misunderstandings about requirements and ensure that changes to requirements are understood and implemented earlier. This helps the development team to improve their understanding of what they are building. It allows them to focus on those features that deliver the most value to the stakeholders and that have the most positive impact on identified risks.",
+  "score": 12.66
+ },
+ "B:17": {
+  "section": "3.2.2",
+  "page": 35,
+  "text": "Planning. During the planning phase, the scope of the review, which comprises the purpose, the work product to be reviewed, quality characteristics to be evaluated, areas to focus on, exit criteria, supporting information such as standards, effort and the timeframes for the review, shall be defined.",
+  "score": 25.4
+ },
+ "B:18": {
+  "section": "3.2.3",
+  "page": 36,
+  "text": "Moderator (also known as the facilitator) – ensures the effective running of review meetings, including mediation, time management, and a safe review environment in which everyone can speak freely",
+  "score": 25.26
+ },
+ "B:19": {
+  "section": "4.1",
+  "page": 39,
+  "text": "White-box test techniques (also known as structure-based techniques) are based on an analysis of the test object’s internal structure and processing. As the test cases are dependent on how the software is designed, they can only be created after the design or implementation of the test object.",
+  "score": 13.63
+ },
+ "B:20": {
+  "section": "4.2.1",
+  "page": 40,
+  "text": "In EP, the coverage items are the equivalence partitions. To achieve 100% coverage with this test technique, test cases must exercise all identified partitions (including invalid partitions) by covering each partition at least once. Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage.",
+  "score": 5.8
+ },
+ "B:21": {
+  "section": "4.2.2",
+  "page": 40,
+  "text": "This syllabus covers two versions of the BVA: 2-value and 3-value BVA. They differ in terms of coverage items per boundary that need to be exercised to achieve 100% coverage.",
+  "score": 14.14
+ },
+ "B:22": {
+  "section": "4.2.3",
+  "page": 41,
+  "text": "In decision table testing, the coverage items are the columns containing feasible combinations of conditions. To achieve 100% coverage with this technique, test cases must exercise all these columns. Coverage is measured as the number of exercised columns, divided by the total number of feasible columns, and is expressed as a percentage.",
+  "score": 9.69
+ },
+ "B:23": {
+  "section": "4.2.4",
+  "page": 41,
+  "text": "A test case based on a state diagram or state table is usually represented as a sequence of events, which results in a sequence of state changes (and actions, if needed). One test case may, and usually will, cover several transitions between states.",
+  "score": 11.74
+ },
+ "B:24": {
+  "section": "4.3.1",
+  "page": 42,
+  "text": "When 100% statement coverage is achieved, it ensures that all executable statements in the code have been exercised at least once. In particular, this means that each statement with a defect will be executed, which may cause a failure demonstrating the presence of the defect. However, exercising a statement with a test case will not detect defects in all cases. For example, it may not detect defects that are data dependent (e.g., a division by zero that only fails when a denominator is set to zero). Also, 100% statement coverage does not ensure that all the decision logic has been tested as, for instance, it may not exercise all the branches (see chapter 4.3.2) in the code.",
+  "score": 5.73
+ },
+ "B:25": {
+  "section": "4.3.2",
+  "page": 43,
+  "text": "A branch is a transfer of control between two nodes in the control flow graph, which shows the possible sequences in which source code statements are executed in the test object. Each transfer of control can be either unconditional (i.e., straight-line code) or conditional (i.e., a decision outcome).",
+  "score": 35.91
+ },
+ "B:26": {
+  "section": "4.4.2",
+  "page": 44,
+  "text": "Exploratory testing is useful when there are few or inadequate specifications or there is significant time pressure on the testing. Exploratory testing is also useful to complement other more formal test techniques. Exploratory testing will be more effective if the tester is experienced, has domain knowledge and has a high degree of essential skills, like analytical skills, curiosity and creativeness (see section 1.5.1).",
+  "score": 38.97
+ },
+ "B:27": {
+  "section": "4.4.3",
+  "page": 44,
+  "text": "In checklist-based testing, a tester designs, implements, and executes tests to cover test conditions from a checklist. Checklists can be built based on experience, knowledge about what is important for the user, or an understanding of why and how software fails. Checklists should not contain items that can be checked automatically, items better suited as entry criteria, exit criteria, or items that are too general (Brykczynski 1999).",
+  "score": 5.47
+ },
+ "B:28": {
+  "section": "4.5.2",
+  "page": 46,
+  "text": "Scenario-oriented (e.g., Given/When/Then format used in BDD, see section 2.1.3)",
+  "score": 9.24
+ },
+ "B:29": {
+  "section": "4.5.3",
+  "page": 46,
+  "text": "ATDD is a test-first approach (see section 2.1.3). Test cases are created prior to implementing the user story. The test cases are created by team members with different perspectives, e.g., customers, developers, and testers (Adzic 2009). Test cases may be executed manually or automated.",
+  "score": 6.12
+ },
+ "B:30": {
+  "section": "5.1.3",
+  "page": 49,
+  "text": "In Agile software development, exit criteria are often called Definition of Done, defining the team’s objective metrics for a releasable item. Entry criteria that a user story must fulfill to start the development and/or testing activities are called Definition of Ready.",
+  "score": 1.5
+ },
+ "B:31": {
+  "section": "5.1.4",
+  "page": 49,
+  "text": "Estimation based on ratios. In this metrics-based technique, figures are collected from previous projects within the organization, which makes it possible to derive “standard” ratios for similar projects. The ratios of an organization’s own projects (e.g., taken from historical data) are generally the best source to use in the estimation process. These standard ratios can then be used to estimate the test effort for the new project. For example, if in the previous project the development-to-test effort ratio was 3:2, and in the current project the development effort is expected to be 600 person-days, the test effort can be estimated to be 400 person-days.",
+  "score": 10.09
+ },
+ "B:32": {
+  "section": "5.1.5",
+  "page": 50,
+  "text": "Ideally, test cases would be ordered to run based on their priority levels, using, for example, one of the above-mentioned prioritization strategies. However, this practice may not work if the test cases or the features being tested have dependencies. If a test case with a higher priority is dependent on a test case with a lower priority, the lower priority test case must be executed first.",
+  "score": 16.19
+ },
+ "B:33": {
+  "section": "5.1.7",
+  "page": 51,
+  "text": "Quadrant Q1 (technology facing, support the team). This quadrant contains component tests and component integration tests. These tests should be automated and included in the CI process.",
+  "score": 13.03
+ },
+ "B:34": {
+  "section": "5.2.4",
+  "page": 53,
+  "text": "With respect to product risk control, once a risk has been analyzed, several response options to risk are possible, e.g., risk mitigation by testing, risk acceptance, risk transfer, or a contingency plan (Veenendaal 2012). Actions that can be taken to mitigate the product risks by testing are as follows:",
+  "score": 6.64
+ },
+ "B:35": {
+  "section": "5.3.1",
+  "page": 54,
+  "text": "Product quality metrics (e.g., availability, response time, mean time to failure)",
+  "score": 11.52
+ },
+ "B:36": {
+  "section": "5.3.3",
+  "page": 55,
+  "text": "One or more of these options can be used. More formal communication may be more appropriate for distributed teams where direct face-to-face communication is not always possible due to geographical distance or time differences. Typically, different stakeholders are interested in different types of information, so communication should be tailored accordingly.",
+  "score": 5.36
+ },
+ "B:37": {
+  "section": "5.4",
+  "page": 56,
+  "text": "For a complex configuration item (e.g., a test environment), CM records the items it consists of, their relationships, and versions. If the configuration item is approved for testing, it becomes a baseline and can only be changed through a formal change control process.",
+  "score": 9.87
+ },
+ "B:38": {
+  "section": "5.5",
+  "page": 57,
+  "text": "Context of the defect (e.g., test case being run, test activity being performed, SDLC phase, and other relevant information such as the test technique, checklist or test data being used)",
+  "score": 2.88
+ },
+ "B:39": {
+  "section": "6.1",
+  "page": 59,
+  "text": "Tools supporting scalability and deployment standardization (e.g., virtual machines, containerization tools)",
+  "score": 17.42
+ },
+ "B:40": {
+  "section": "6.2",
+  "page": 59,
+  "text": "More objective assessment (e.g., coverage) and providing measures that are too complicated for humans to determine",
+  "score": 9.48
+ },
+ "C:1": {
+  "section": "1.1.1",
+  "page": 15,
+  "text": "Causing failures and finding defects Ensuring required coverage of a test object",
+  "score": 5.75
+ },
+ "C:2": {
+  "section": "1.1.2",
+  "page": 16,
+  "text": "Testing and debugging are separate activities. Testing can trigger failures that are caused by defects in the software (dynamic testing) or can directly find defects in the test object (static testing). When dynamic testing (see chapter 4) triggers a failure, debugging is concerned with finding causes of this failure (defects), analyzing these causes, and eliminating them. The typical debugging process in this case involves:",
+  "score": 14.6
+ },
+ "C:3": {
+  "section": "1.3",
+  "page": 18,
+  "text": "7. Absence-of-defects fallacy. It is a fallacy (i.e., a misconception) to expect that software verification will ensure the success of a system. Thoroughly testing all the specified requirements and fixing all the defects found could still produce a system that does not fulfill the users’ needs and expectations, that does not help in achieving the customer’s business goals, and that is inferior compared to other competing systems. In addition to verification, validation should also be carried out (Boehm 1981).",
+  "score": 8.9
+ },
+ "C:4": {
+  "section": "1.4.1",
+  "page": 19,
+  "text": "Test monitoring and test control. Test monitoring involves the ongoing checking of all test activities and the comparison of actual progress against the plan. Test control involves taking the actions necessary to meet the test objectives. Test monitoring and test control are further explained in section 5.3. Test analysis includes analyzing the test basis to identify testable features. Associated test conditions are defined and prioritized, taking the related risks and risk levels into account (see section 5.2). The test basis and the test object are also evaluated to identify defects they may contain and to assess their testability. Test analysis is often supported by the use of test techniques (see chapter 4). Test analysis answers the question “what to test?” in terms of measurable coverage criteria.",
+  "score": 13.61
+ },
+ "C:5": {
+  "section": "1.4.3",
+  "page": 20,
+  "text": "Test implementation work products include: test procedures, manual and automated test scripts, test suites, test data, test execution schedule, and test environment items. Examples of test environment items include: stubs, drivers, simulators, and service virtualizations.",
+  "score": 27.24
+ },
+ "C:6": {
+  "section": "1.4.5",
+  "page": 21,
+  "text": "The test management role takes overall responsibility for the test process, test team and leadership of the test activities. The test management role is mainly focused on the activities of test planning, test monitoring, test control and test completion. The way in which the test management role is carried out varies depending on the context. For example, in Agile software development, some of the test management tasks may be handled by the Agile team. Tasks that span multiple teams or the entire organization may be performed by test managers outside of the development team.",
+  "score": 16.57
+ },
+ "C:7": {
+  "section": "1.5.2",
+  "page": 22,
+  "text": "In the whole team approach any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality. The team members share the same workspace (physical or virtual), as co-location facilitates communication and interaction. The whole team approach improves team dynamics, enhances communication and collaboration within the team, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project.",
+  "score": 14.1
+ },
+ "C:8": {
+  "section": "1.5.3",
+  "page": 23,
+  "text": "However, there are also some drawbacks. Independent testers may be isolated from the development team, which may lead to a lack of collaboration, communication problems, or an adversarial relationship with the development team. Developers may lose a sense of responsibility for quality. Independent testers may be seen as a bottleneck or be blamed for delays in release.",
+  "score": 29.28
+ },
+ "C:9": {
+  "section": "2.1.2",
+  "page": 25,
+  "text": "For every software development activity, there is a corresponding test activity, so that all development activities are subject to quality control",
+  "score": 13.49
+ },
+ "C:10": {
+  "section": "2.1.3",
+  "page": 26,
+  "text": "Acceptance Test-Driven Development (ATDD) (see section 4.5.3): Derives tests from acceptance criteria as part of the system design process (Gärtner 2011)",
+  "score": 9.99
+ },
+ "C:11": {
+  "section": "2.1.5",
+  "page": 27,
+  "text": "Shift left might result in extra training, effort and/or costs earlier in the process but is expected to save efforts and/or costs later in the process.",
+  "score": 14.53
+ },
+ "C:12": {
+  "section": "2.1.6",
+  "page": 28,
+  "text": "Retrospectives are often held at the end of a project or an iteration, at a release milestone, or can be held when needed. The timing and organization of the retrospectives depend on the particular SDLC model being followed. In these meetings the participants (not only testers, but also e.g., developers, architects, product owner, business analysts) discuss:",
+  "score": 17.09
+ },
+ "C:13": {
+  "section": "2.2.1",
+  "page": 29,
+  "text": "Acceptance testing focuses on validation and on demonstrating readiness for deployment, which means that the system fulfills the user’s business needs. Ideally, acceptance testing should be performed by the intended users. The main forms of acceptance testing are: user acceptance testing (UAT), operational acceptance testing, contractual acceptance testing and regulatory acceptance testing, alpha testing and beta testing.",
+  "score": 11.67
+ },
+ "C:14": {
+  "section": "2.2.3",
+  "page": 31,
+  "text": "Confirmation testing and/or regression testing for the test object are needed on all test levels if defects are fixed and/or changes are made on these test levels.",
+  "score": 5.8
+ },
+ "C:15": {
+  "section": "3.1.3",
+  "page": 34,
+  "text": "Static testing may more easily detect defects that lay on paths through the code that are rarely executed or hard to reach using dynamic testing",
+  "score": 6.02
+ },
+ "C:16": {
+  "section": "3.2.1",
+  "page": 35,
+  "text": "Frequent stakeholder feedback throughout the SDLC can prevent misunderstandings about requirements and ensure that changes to requirements are understood and implemented earlier. This helps the development team to improve their understanding of what they are building. It allows them to focus on those features that deliver the most value to the stakeholders and that have the most positive impact on identified risks.",
+  "score": 13.93
+ },
+ "C:17": {
+  "section": "3.2.4",
+  "page": 36,
+  "text": "Walkthrough. A walkthrough, which is led by the author, can serve many objectives, such as evaluating quality and building confidence in the work product, educating reviewers, gaining consensus, generating new ideas, motivating and enabling authors to improve and detecting anomalies. Reviewers might perform an individual review before the walkthrough, but this is not required.",
+  "score": 37.54
+ },
+ "C:18": {
+  "section": "3.2.5",
+  "page": 37,
+  "text": "Performing reviews on small chunks, so that reviewers do not lose concentration during an individual review and/or the review meeting (when held)",
+  "score": 10.33
+ },
+ "C:19": {
+  "section": "4.1",
+  "page": 39,
+  "text": "Black-box test techniques (also known as specification-based techniques) are based on an analysis of the specified behavior of the test object without reference to its internal structure. Therefore, the test cases are independent of how the software is implemented. Consequently, if the implementation changes, but the required behavior stays the same, then the test cases are still useful.",
+  "score": 13.97
+ },
+ "C:20": {
+  "section": "4.2.1",
+  "page": 40,
+  "text": "Many test items include multiple sets of partitions (e.g., test items with more than one input parameter), which means that a test case will cover partitions from different sets of partitions. The simplest coverage criterion in the case of multiple sets of partitions is called Each Choice coverage (Ammann 2016). Each Choice coverage requires test cases to exercise each partition from each set of partitions at least once. Each Choice coverage does not take into account combinations of partitions.",
+  "score": 5.92
+ },
+ "C:21": {
+  "section": "4.2.2",
+  "page": 40,
+  "text": "In 2-value BVA (Craig 2002, Myers 2011), for each boundary value there are two coverage items: this boundary value and its closest neighbor belonging to the adjacent partition. To achieve 100% coverage with 2-value BVA, test cases must exercise all coverage items, i.e., all identified boundary values. Coverage is measured as the number of boundary values that were exercised, divided by the total number of identified boundary values, and is expressed as a percentage.",
+  "score": 23.2
+ },
+ "C:22": {
+  "section": "4.2.3",
+  "page": 41,
+  "text": "The strength of decision table testing is that it provides a systematic approach to identify all the combinations of conditions, some of which might otherwise be overlooked. It also helps to find any gaps or contradictions in the requirements. If there are many conditions, exercising all the decision rules may be time consuming, since the number of rules grows exponentially with the number of conditions. In such a case, to reduce the number of rules that need to be exercised, a minimized decision table or a risk- based approach may be used.",
+  "score": 5.3
+ },
+ "C:23": {
+  "section": "4.2.4",
+  "page": 42,
+  "text": "In all transitions coverage, the coverage items are all the transitions shown in a state table. To achieve 100% all transitions coverage, test cases must exercise all the valid transitions and attempt to execute invalid transitions. Testing only one invalid transition in a single test case helps to avoid defect masking, i.e., a situation in which one defect prevents the detection of another. Coverage is measured as the number of valid and invalid transitions exercised or attempted to be covered by executed test cases, divided by the total number of valid and invalid transitions, and is expressed as a percentage.",
+  "score": 5.95
+ },
+ "C:24": {
+  "section": "4.3.2",
+  "page": 43,
+  "text": "A branch is a transfer of control between two nodes in the control flow graph, which shows the possible sequences in which source code statements are executed in the test object. Each transfer of control can be either unconditional (i.e., straight-line code) or conditional (i.e., a decision outcome).",
+  "score": 7.67
+ },
+ "C:25": {
+  "section": "4.3.3",
+  "page": 43,
+  "text": "Performing only black-box testing does not provide a measure of actual code coverage. White-box coverage measures provide an objective measurement of coverage and the necessary information to allow additional tests to be generated to increase this coverage, and subsequently increase confidence in the code.",
+  "score": 31.37
+ },
+ "C:26": {
+  "section": "4.4.1",
+  "page": 44,
+  "text": "Fault attacks are a way to implement error guessing. This test technique requires the tester to create or acquire a list of possible errors, defects and failures, and to design tests that will identify defects associated with the errors, expose the defects, or cause the failures. These lists can be built based on experience, defect and failure data, or from common knowledge about why software fails.",
+  "score": 22.66
+ },
+ "C:27": {
+  "section": "4.4.3",
+  "page": 45,
+  "text": "In the absence of detailed test cases, checklist-based testing can provide guidelines and some degree of consistency for the testing. If the checklists are high-level, some variability in the actual testing is likely to occur, resulting in potentially greater coverage but less repeatability.",
+  "score": 22.31
+ },
+ "C:28": {
+  "section": "4.5.2",
+  "page": 46,
+  "text": "Describe both positive and negative scenarios Serve as a basis for the user story acceptance testing (see section 4.5.3)",
+  "score": 3.98
+ },
+ "C:29": {
+  "section": "4.5.2",
+  "page": 46,
+  "text": "There are several ways to write acceptance criteria for a user story. The two most common formats are:",
+  "score": 4.07
+ },
+ "C:30": {
+  "section": "5.1.1",
+  "page": 48,
+  "text": "More details about the test plan and its content can be found in the ISO/IEC/IEEE 29119-3 standard.",
+  "score": 4.22
+ },
+ "C:31": {
+  "section": "5.1.4",
+  "page": 49,
+  "text": "Extrapolation. In this metrics-based technique, measurements are made as early as possible in the current project to gather the data. Having enough observations, the effort required for the remaining work can be approximated by extrapolating this data (usually by applying a mathematical model). This method is very suitable in iterative SDLCs. For example, the team may extrapolate the test effort in the forthcoming iteration as the averaged effort from the last three iterations.",
+  "score": 4.37
+ },
+ "C:32": {
+  "section": "5.1.5",
+  "page": 50,
+  "text": "Ideally, test cases would be ordered to run based on their priority levels, using, for example, one of the above-mentioned prioritization strategies. However, this practice may not work if the test cases or the features being tested have dependencies. If a test case with a higher priority is dependent on a test case with a lower priority, the lower priority test case must be executed first.",
+  "score": 14.16
+ },
+ "C:33": {
+  "section": "5.1.6",
+  "page": 50,
+  "text": "The test pyramid is a model showing that different tests may have different granularity. The test pyramid model supports the team in test automation and in test effort allocation by showing that different test objectives are supported by different levels of test automation. The pyramid layers represent groups of tests. The higher the layer, the lower the test granularity, the lower the test isolation (i.e., the degree of dependency on other elements of the system) and the higher the test execution time. Tests in the bottom layer are small, isolated, fast, and check a small piece of functionality, so usually a lot of them are needed to achieve a reasonable coverage. The top layer represents complex, high-level, end-to-end tests. These high-level tests are generally slower than the tests from the lower layers, and they typically check a large piece of functionality, so usually just a few of them are needed to achieve a reasonable level of coverage.",
+  "score": 6.54
+ },
+ "C:34": {
+  "section": "5.1.7",
+  "page": 51,
+  "text": "In this model, tests can be business facing or technology facing. Tests can also support the team (i.e., guide the development) or critique the product (i.e., measure its behavior against the expectations). The combination of these two viewpoints determines the four quadrants:",
+  "score": 32.12
+ },
+ "C:35": {
+  "section": "5.2.3",
+  "page": 53,
+  "text": "Product risk analysis may influence the thoroughness and test scope. Its results are used to:",
+  "score": 10.43
+ },
+ "C:36": {
+  "section": "5.3.2",
+  "page": 55,
+  "text": "A test completion report is prepared during test completion, when a project, test level, or test type is complete and when, ideally, its exit criteria have been met. This report uses test progress reports and other data. Typical test completion reports include:",
+  "score": 22.86
+ },
+ "C:37": {
+  "section": "5.4",
+  "page": 56,
+  "text": "All configuration items, including test items (individual parts of the test object), are uniquely identified, version controlled, tracked for changes, and related to other configuration items so that traceability can be maintained throughout the test process",
+  "score": 2.79
+ },
+ "C:38": {
+  "section": "5.5",
+  "page": 56,
+  "text": "Provide those responsible for handling and resolving reported defects with sufficient information to resolve the issue",
+  "score": 4.45
+ },
+ "C:39": {
+  "section": "6.1",
+  "page": 59,
+  "text": "Test management tools – increase the test process efficiency by facilitating management of the SDLC, requirements, tests, defects, configuration",
+  "score": 12.31
+ },
+ "C:40": {
+  "section": "6.2",
+  "page": 59,
+  "text": "Prevention of simple human errors through greater consistency and repeatability (e.g., tests are consistently derived from requirements, test data is created in a systematic manner, and tests are executed by a tool in the same order with the same frequency)",
+  "score": 21.7
+ },
+ "D:1": {
+  "section": "1.1.1",
+  "page": 15,
+  "text": "Building confidence in the quality of the test object Validating whether the test object is complete and works as expected by the stakeholders",
+  "score": 8.91
+ },
+ "D:2": {
+  "section": "1.2.3",
+  "page": 17,
+  "text": "A root cause is a fundamental reason for the occurrence of a problem (e.g., a situation that leads to an error). Root causes are identified through root cause analysis, which is typically performed when a failure occurs or a defect is identified. It is believed that further similar failures or defects can be prevented or their frequency reduced by addressing the root cause, such as by removing it.",
+  "score": 7.57
+ },
+ "D:3": {
+  "section": "1.3",
+  "page": 18,
+  "text": "5. Tests wear out. If the same tests are repeated many times, they become increasingly ineffective in detecting new defects (Beizer 1990). To overcome this effect, existing tests and test data may need to be modified, and new tests may need to be written. However, in some cases, repeating the same tests can have a beneficial outcome, e.g., in automated regression testing (see section 2.2.3).",
+  "score": 5.3
+ },
+ "D:4": {
+  "section": "1.4.1",
+  "page": 19,
+  "text": "Test completion usually occurs at project milestones (e.g., release, end of iteration, test level completion). For any unresolved defects, change requests or product backlog items are created. Any testware that may be useful in the future is identified and archived or handed over to the appropriate teams. The test environment is shut down to an agreed state. The test activities are analyzed to identify lessons learned and improvements for future iterations, releases, or projects (see section 2.1.6). A test completion report is created and communicated to the stakeholders.",
+  "score": 28.69
+ },
+ "D:5": {
+  "section": "1.4.3",
+  "page": 20,
+  "text": "Test implementation work products include: test procedures, manual and automated test scripts, test suites, test data, test execution schedule, and test environment items. Examples of test environment items include: stubs, drivers, simulators, and service virtualizations.",
+  "score": 26.45
+ },
+ "D:6": {
+  "section": "1.4.5",
+  "page": 21,
+  "text": "The test management role takes overall responsibility for the test process, test team and leadership of the test activities. The test management role is mainly focused on the activities of test planning, test monitoring, test control and test completion. The way in which the test management role is carried out varies depending on the context. For example, in Agile software development, some of the test management tasks may be handled by the Agile team. Tasks that span multiple teams or the entire organization may be performed by test managers outside of the development team.",
+  "score": 9.28
+ },
+ "D:7": {
+  "section": "1.5.2",
+  "page": 22,
+  "text": "In the whole team approach any team member with the necessary knowledge and skills can perform any task, and everyone is responsible for quality. The team members share the same workspace (physical or virtual), as co-location facilitates communication and interaction. The whole team approach improves team dynamics, enhances communication and collaboration within the team, and creates synergy by allowing the various skill sets within the team to be leveraged for the benefit of the project.",
+  "score": 8.29
+ },
+ "D:8": {
+  "section": "1.5.3",
+  "page": 23,
+  "text": "The main benefit of independence of testing is that independent testers are likely to recognize different kinds of failures and defects compared to developers because of their different backgrounds, technical perspectives, and biases. Moreover, an independent tester can verify, challenge, or disprove assumptions made by stakeholders during specification and implementation of the system.",
+  "score": 6.48
+ },
+ "D:9": {
+  "section": "2.1.2",
+  "page": 25,
+  "text": "Different test levels (see chapter 2.2.1) have specific and different test objectives, which allows for testing to be appropriately comprehensive while avoiding redundancy",
+  "score": 6.42
+ },
+ "D:10": {
+  "section": "2.1.3",
+  "page": 26,
+  "text": "Behavior-Driven Development (BDD): Expresses the desired behavior of an application with test cases written in a simple form of natural language, which is easy to understand by stakeholders – usually using the Given/When/Then format (Chelimsky 2010)",
+  "score": 8.29
+ },
+ "D:11": {
+  "section": "2.1.4",
+  "page": 27,
+  "text": "The DevOps delivery pipeline must be defined and established CI / CD tools must be introduced and maintained",
+  "score": 11.04
+ },
+ "D:12": {
+  "section": "2.1.6",
+  "page": 28,
+  "text": "How to incorporate the improvements and retain the successes in the future?",
+  "score": 8.27
+ },
+ "D:13": {
+  "section": "2.2.2",
+  "page": 29,
+  "text": "Functional testing evaluates the functions that a component or system should perform. The functions are “what” the test object should do. The main objective of functional testing is checking the functional completeness, functional correctness and functional appropriateness.",
+  "score": 10.99
+ },
+ "D:14": {
+  "section": "2.3",
+  "page": 31,
+  "text": "Modifications, such as planned enhancements (i.e., release-based), corrective changes or hot fixes.",
+  "score": 6.38
+ },
+ "D:15": {
+  "section": "3.1.1",
+  "page": 33,
+  "text": "Work products that are not appropriate for static testing include those that are difficult to interpret by human beings and that should not be analyzed by tools (e.g., 3rd party executable code due to legal reasons).",
+  "score": 8.99
+ },
+ "D:16": {
+  "section": "3.1.2",
+  "page": 33,
+  "text": "Static testing can detect defects in the earliest phases of the SDLC, fulfilling the principle of early testing (see section 1.3). It can also identify defects which cannot be detected by dynamic testing (e.g., unreachable code, design patterns not implemented as desired, defects in non-executable work products).",
+  "score": 19.04
+ },
+ "D:17": {
+  "section": "3.2.2",
+  "page": 35,
+  "text": "Individual review. Every reviewer performs an individual review to assess the quality of the work product under review, and to identify anomalies, recommendations, and questions by applying one or more review techniques (e.g., checklist-based reviewing, scenario-based reviewing). The ISO/IEC 20246 standard provides more depth on different review techniques. The reviewers log all their identified anomalies, recommendations, and questions.",
+  "score": 10.3
+ },
+ "D:18": {
+  "section": "3.2.3",
+  "page": 36,
+  "text": "Moderator (also known as the facilitator) – ensures the effective running of review meetings, including mediation, time management, and a safe review environment in which everyone can speak freely",
+  "score": 23.53
+ },
+ "D:19": {
+  "section": "4.1",
+  "page": 39,
+  "text": "Black-box test techniques (also known as specification-based techniques) are based on an analysis of the specified behavior of the test object without reference to its internal structure. Therefore, the test cases are independent of how the software is implemented. Consequently, if the implementation changes, but the required behavior stays the same, then the test cases are still useful.",
+  "score": 4.62
+ },
+ "D:20": {
+  "section": "4.2.1",
+  "page": 40,
+  "text": "In EP, the coverage items are the equivalence partitions. To achieve 100% coverage with this test technique, test cases must exercise all identified partitions (including invalid partitions) by covering each partition at least once. Coverage is measured as the number of partitions exercised by at least one test case, divided by the total number of identified partitions, and is expressed as a percentage.",
+  "score": 5.63
+ },
+ "D:21": {
+  "section": "4.2.2",
+  "page": 40,
+  "text": "Boundary Value Analysis (BVA) is a test technique based on exercising the boundaries of equivalence partitions. Therefore, BVA can only be used for ordered partitions. The minimum and maximum values of a partition are its boundary values. In the case of BVA, if two elements belong to the same partition, all elements between them must also belong to that partition.",
+  "score": 10.62
+ },
+ "D:22": {
+  "section": "4.2.3",
+  "page": 41,
+  "text": "The strength of decision table testing is that it provides a systematic approach to identify all the combinations of conditions, some of which might otherwise be overlooked. It also helps to find any gaps or contradictions in the requirements. If there are many conditions, exercising all the decision rules may be time consuming, since the number of rules grows exponentially with the number of conditions. In such a case, to reduce the number of rules that need to be exercised, a minimized decision table or a risk- based approach may be used.",
+  "score": 6.71
+ },
+ "D:23": {
+  "section": "4.2.4",
+  "page": 41,
+  "text": "A test case based on a state diagram or state table is usually represented as a sequence of events, which results in a sequence of state changes (and actions, if needed). One test case may, and usually will, cover several transitions between states.",
+  "score": 13.46
+ },
+ "D:24": {
+  "section": "4.3.1",
+  "page": 42,
+  "text": "When 100% statement coverage is achieved, it ensures that all executable statements in the code have been exercised at least once. In particular, this means that each statement with a defect will be executed, which may cause a failure demonstrating the presence of the defect. However, exercising a statement with a test case will not detect defects in all cases. For example, it may not detect defects that are data dependent (e.g., a division by zero that only fails when a denominator is set to zero). Also, 100% statement coverage does not ensure that all the decision logic has been tested as, for instance, it may not exercise all the branches (see chapter 4.3.2) in the code.",
+  "score": 9.22
+ },
+ "D:25": {
+  "section": "4.3.3",
+  "page": 43,
+  "text": "A fundamental strength that all white-box test techniques share is that the entire software implementation is taken into account during testing, which facilitates defect detection even when the software specification is vague, outdated or incomplete. A corresponding weakness is that if the software does not implement one or more requirements, white-box testing may not detect the resulting defects of omission (Watson 1996).",
+  "score": 29.18
+ },
+ "D:26": {
+  "section": "4.4.1",
+  "page": 43,
+  "text": "Error guessing is a test technique used to anticipate the occurrence of errors, defects, and failures, based on the tester’s knowledge, including:",
+  "score": 14.56
+ },
+ "D:27": {
+  "section": "4.4.2",
+  "page": 44,
+  "text": "Exploratory testing is useful when there are few or inadequate specifications or there is significant time pressure on the testing. Exploratory testing is also useful to complement other more formal test techniques. Exploratory testing will be more effective if the tester is experienced, has domain knowledge and has a high degree of essential skills, like analytical skills, curiosity and creativeness (see section 1.5.1).",
+  "score": 5.3
+ },
+ "D:28": {
+  "section": "4.5.1",
+  "page": 45,
+  "text": "Collaborative authorship of the user story can use techniques such as brainstorming and mind mapping. The collaboration allows the team to obtain a shared vision of what should be delivered, by taking into account three perspectives: business, development and testing.",
+  "score": 12.62
+ },
+ "D:29": {
+  "section": "4.5.3",
+  "page": 46,
+  "text": "Typically, the first test cases are positive, confirming the correct behavior without exceptions or error conditions, and comprising the sequence of activities executed if everything goes as expected. After the positive test cases are done, the team should perform negative testing. Finally, the team should cover non-functional quality characteristics (e.g., performance efficiency, usability). Test cases should be expressed in a way that is understandable for the stakeholders. Typically, test cases contain sentences in natural language involving the necessary preconditions (if any), the inputs, and the postconditions. The test cases must cover all the characteristics of the user story and should not go beyond the story. However, the acceptance criteria may detail some of the issues described in the user story. In addition, no two test cases should describe the same characteristics of the user story.",
+  "score": 4.89
+ },
+ "D:30": {
+  "section": "5.1.3",
+  "page": 49,
+  "text": "Running out of time or budget can also be viewed as valid exit criteria. Even without other exit criteria being satisfied, it can be acceptable to end testing under such circumstances, if the stakeholders have reviewed and accepted the risk to go live without further testing.",
+  "score": 10.23
+ },
+ "D:31": {
+  "section": "5.1.4",
+  "page": 50,
+  "text": "Three-point estimation. In this expert-based technique, three estimations are made by the experts: the most optimistic estimation (a), the most likely estimation (m) and the most pessimistic estimation (b). The final estimate (E) is their weighted arithmetic mean. In the most popular version of this technique, the estimate is calculated as E = (a + 4*m + b) / 6. The advantage of this technique is that it allows the experts to calculate the measurement error: SD = (b – a) / 6. For example, if the estimates (in person- hours) are: a=6, m=9 and b=18, then the final estimation is 10±2 person-hours (i.e., between 8 and 12 person-hours), because E = (6 + 4*9 + 18) / 6 = 10 and SD = (18 – 6) / 6 = 2.",
+  "score": 17.92
+ },
+ "D:32": {
+  "section": "5.1.5",
+  "page": 50,
+  "text": "Coverage-based prioritization, where the order of test execution is based on coverage (e.g., statement coverage). Test cases achieving the highest coverage are executed first. In another variant, called additional coverage prioritization, the test case achieving the highest coverage is executed first; each subsequent test case is the one that achieves the highest additional coverage.",
+  "score": 13.31
+ },
+ "D:33": {
+  "section": "5.1.7",
+  "page": 51,
+  "text": "The testing quadrants, defined by Brian Marick (Marick 2003, Crispin 2008), group the test levels with the appropriate test types, activities, test techniques and work products in the Agile software development. The model supports test management in visualizing these to ensure that all appropriate test types and test levels are included in the SDLC and in understanding that some test types are more relevant to certain test levels than others. This model also provides a way to differentiate and describe the test types to all stakeholders, including developers, testers, and business representatives.",
+  "score": 11.15
+ },
+ "D:34": {
+  "section": "5.2.3",
+  "page": 53,
+  "text": "Risk assessment can use a quantitative or qualitative approach, or a mix of them. In the quantitative approach the risk level is calculated as the multiplication of risk likelihood and risk impact. In the qualitative approach the risk level can be determined using a risk matrix.",
+  "score": 17.03
+ },
+ "D:35": {
+  "section": "5.2.2",
+  "page": 52,
+  "text": "Product risks are related to the product quality characteristics (e.g., described in the ISO 25010 quality model). Examples of product risks include: missing or wrong functionality, incorrect calculations, runtime errors, poor architecture, inefficient algorithms, inadequate response time, poor user experience, security vulnerabilities. Product risks, when they occur, may result in various negative consequences, including:",
+  "score": 7.86
+ },
+ "D:36": {
+  "section": "5.3.2",
+  "page": 55,
+  "text": "Different audiences require different information in the reports and influence the degree of formality and the frequency of test reporting. Test progress reporting to others in the same team is often frequent and informal, while test completion reporting follows a set template and occurs only once.",
+  "score": 2.39
+ },
+ "D:37": {
+  "section": "5.4",
+  "page": 56,
+  "text": "Configuration management keeps a record of changed configuration items when a new baseline is created. It is possible to revert to a previous baseline to reproduce previous test results.",
+  "score": 18.7
+ },
+ "D:38": {
+  "section": "5.5",
+  "page": 57,
+  "text": "Description of the failure to enable reproduction and resolution including the test steps that detected the anomaly, and any relevant test logs, database dumps, screenshots, or recordings",
+  "score": 3.28
+ },
+ "D:39": {
+  "section": "6.1",
+  "page": 59,
+  "text": "Test execution and test coverage tools – facilitate automated test execution and coverage measurement",
+  "score": 4.86
+ },
+ "D:40": {
+  "section": "6.2",
+  "page": 60,
+  "text": "The automation tool is not compatible with the development platform.",
+  "score": 4.89
+ }
+}

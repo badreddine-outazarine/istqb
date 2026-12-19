@@ -1,0 +1,129 @@
+{
+ "source": {
+  "file": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+  "pages": [
+   4,
+   5,
+   6
+  ]
+ },
+ "exam": {
+  "questions": 40,
+  "points": 40,
+  "pass65": "26,00",
+  "passScore": 26,
+  "minutes": 60,
+  "minutesPlus25": 75,
+  "page": 4
+ },
+ "kLevels": [
+  {
+   "k": "K1",
+   "questions": 8,
+   "minutesEach": 1,
+   "minutes": 8
+  },
+  {
+   "k": "K2",
+   "questions": 24,
+   "minutesEach": 1,
+   "minutes": 24
+  },
+  {
+   "k": "K3",
+   "questions": 8,
+   "minutesEach": 3,
+   "minutes": 24
+  },
+  {
+   "k": "K4",
+   "questions": 0,
+   "minutesEach": 3,
+   "minutes": 0
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "questions": 8,
+   "k1": 2,
+   "k2": 6,
+   "k3": 0,
+   "points": 8
+  },
+  {
+   "n": 2,
+   "questions": 6,
+   "k1": 2,
+   "k2": 4,
+   "k3": 0,
+   "points": 6
+  },
+  {
+   "n": 3,
+   "questions": 4,
+   "k1": 2,
+   "k2": 2,
+   "k3": 0,
+   "points": 4
+  },
+  {
+   "n": 4,
+   "questions": 11,
+   "k1": 0,
+   "k2": 6,
+   "k3": 5,
+   "points": 11
+  },
+  {
+   "n": 5,
+   "questions": 9,
+   "k1": 1,
+   "k2": 5,
+   "k3": 3,
+   "points": 9
+  },
+  {
+   "n": 6,
+   "questions": 2,
+   "k1": 1,
+   "k2": 1,
+   "k3": 0,
+   "points": 2
+  }
+ ],
+ "kTotal": {
+  "questions": 40,
+  "minutes": 56
+ },
+ "total": {
+  "minutes": 60,
+  "questions": 40
+ },
+ "documents": [
+  {
+   "id": "rules",
+   "file": "ISTQB_Exam-Structures-and-Rules_v1.2.pdf",
+   "title": "Exam Structures and Rules",
+   "about": "Rules for every ISTQB exam: question count, points, passing score, timing."
+  },
+  {
+   "id": "tables",
+   "file": "ISTQB_Exam-Structure-Tables_v1.21.pdf",
+   "title": "Exam Structure Tables",
+   "about": "The exam blueprint for every ISTQB certificate. CTFL v4.0 is on pages 4–6."
+  },
+  {
+   "id": "release",
+   "file": "ISTQB_CTFL_Release-Notes_v4.0_CHzRtzh.pdf",
+   "title": "CTFL v4.0 Release Notes",
+   "about": "What changed when syllabus v4.0 was released."
+  },
+  {
+   "id": "accred",
+   "file": "ISTQB_CTFL_Accreditation-Guidelines_v4.0.pdf",
+   "title": "CTFL Accreditation Guidelines v4.0",
+   "about": "Rules training providers must follow to get a course accredited."
+  }
+ ]
+}
