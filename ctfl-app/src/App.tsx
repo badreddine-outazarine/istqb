@@ -10,6 +10,7 @@ import ExamRun from "./pages/ExamRun";
 import ExamResult from "./pages/ExamResult";
 import Docs from "./pages/Docs";
 import Roadmap from "./pages/Roadmap";
+import Ai from "./pages/Ai";
 import { KeywordCtx, PdfCtx } from "./components/Rich";
 import type { PdfTarget } from "./components/PdfViewer";
 const PdfViewer = lazy(() => import("./components/PdfViewer"));
@@ -35,6 +36,7 @@ function Header() {
           <NavLink to="/keywords">Keywords</NavLink>
           <NavLink to="/exams">Exams</NavLink>
           <NavLink to="/docs">Docs</NavLink>
+          <NavLink to="/ai">AI</NavLink>
         </nav>
         <form className="searchbox" role="search" onSubmit={(e) => { e.preventDefault(); nav("/search?q=" + encodeURIComponent(q)); }}>
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search syllabus…" aria-label="Search the syllabus" />
@@ -70,6 +72,7 @@ function TabBar() {
         <NavLink to="/roadmap">{ico("M6 3v6a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v6M6 3 4 5M6 3l2 2M18 21l-2-2M18 21l2-2")}Roadmap</NavLink>
         <NavLink to={st.last ? `/read/${st.last}` : "/read/ch1"}>{ico("M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z M12 6v14")}Read</NavLink>
         <NavLink to="/exams">{ico("M9 4h6l1 2h3v15H5V6h3zM9 13l2 2 4-4")}Exams</NavLink>
+        <NavLink to="/ai">{ico("M12 2l2.4 5.6L20 10l-5.6 2.4L12 18l-2.4-5.6L4 10l5.6-2.4z")}AI</NavLink>
         <button className={moreActive ? "on" : ""} aria-expanded={more} onClick={() => setMore(!more)}>{ico("M5 12h.01M12 12h.01M19 12h.01")}More</button>
       </nav>
     </>
@@ -130,6 +133,7 @@ export default function App() {
             <Route path="/exams/run" element={<ExamRun />} />
             <Route path="/exams/result/:id" element={<ExamResult />} />
             <Route path="/docs" element={<Docs />} />
+            <Route path="/ai" element={<Ai />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
